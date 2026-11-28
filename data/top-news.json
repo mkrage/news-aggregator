@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:38:35.333453+00:00",
+  "generatedAt": "2026-11-28T22:52:20.822458+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/cd30ad73-f0a4-4cc3-969c-ee63344f69f8/AAABoiMD6s0/AAABnSSvrFg/16x9-big/ukraine-angriff-128.jpg?width=1920",
       "published": "2026-11-28T19:08:12+01:00",
       "category": "Politik",
-      "score": 94.96,
+      "score": 94.83,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -44,19 +44,14 @@
       "image": "https://images.tagesschau.de/image/eb6d0154-0800-4ba0-88c9-109c3942a9ba/AAABoiGKrdA/AAABnSSvrFg/16x9-big/klinik-150.jpg?width=1920",
       "published": "2026-11-28T10:58:16+01:00",
       "category": "Politik",
-      "score": 91.64,
+      "score": 86.83,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Gazastreifen - Unterschiedliche Angaben über durch israelische Armee Getötete",
             "link": "https://www.deutschlandfunk.de/unterschiedliche-angaben-ueber-durch-israelische-armee-getoetete-102.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Israel: Zwei Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
-            "link": "https://www.spiegel.de/ausland/israel-zwei-mitarbeiter-von-aerzte-ohne-grenzen-im-gazastreifen-getoetet-a-b7f92961-db16-4829-947d-77893f9d6ca5#ref=rss"
           }
         ]
       }
@@ -69,9 +64,9 @@
       "link": "https://www.deutschlandfunk.de/netanjahu-bietet-eisenkot-wechselnde-regierungsfuehrung-an-eisenkot-koenne-zuerst-ministerpraesident-100.html",
       "summary": "Vier Wochen nach der Wahl in Israel hat Ministerpräsident Netanjahu dem Oppositionspolitiker Eisenkot ein neues Angebot für eine Regierungsbildung gemacht. In einer möglichen gemeinsamen Einheitsregierung würde er im Zuge einer Rotation zunächst Eisenkot das Amt des Regierungschefs überlassen, erklärte Netanjahu auf X.",
       "image": "https://bilder.deutschlandfunk.de/0c/b2/3b/fd/0cb23bfd-d571-4faf-967a-07fb8cd76d3c/netanjahu-128-1920x1920.jpg",
-      "published": "2026-11-28T21:35:52+01:00",
+      "published": "2026-11-28T23:40:07+01:00",
       "category": "Politik",
-      "score": 85.96,
+      "score": 85.83,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -79,6 +74,28 @@
             "source": "handelsblatt",
             "title": "Regierungsbildung in Israel: Netanjahu: Eisenkot könnte zunächst Regierungschef werden",
             "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-netanjahu-eisenkot-koennte-zunaechst-regierungschef-werden/100273460.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-5ccf09b46eeca20a",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Mahmoud Abbas: Acht Staaten fordern Palästinenserwahl bis Ende März",
+      "link": "https://www.spiegel.de/ausland/mahmoud-abbas-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz-a-275c215b-1f4f-4227-a1a8-0a75867aef44#ref=rss",
+      "summary": "Eigentlich hätten die Palästinenser am Samstag nach 20 Jahren ein neues Parlament wählen sollen. Doch Präsident Mahmoud Abbas verschob die Wahlen erneut. Jetzt fordern mehrere Staaten Neuwahlen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/da7bb3b7-0883-4aa1-a68a-4d8c19cce53f_w1200_r1.778_fpx50_fpy41.jpg",
+      "published": "2026-11-28T22:12:00+01:00",
+      "category": "Politik",
+      "score": 76.61,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Nahost-Konflikte: Acht Staaten fordern Palästinenserwahl bis Ende März",
+            "link": "https://www.handelsblatt.com/politik/international/nahost-konflikte-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz/100273467.html"
           }
         ]
       }
@@ -93,7 +110,7 @@
       "image": "https://images.tagesschau.de/image/e6293935-ae00-4169-9086-9a77602796ef/AAABoiK2x4I/AAABnSSvrFg/16x9-big/hubertus-heil-220.jpg?width=1920",
       "published": "2026-11-28T18:15:17+01:00",
       "category": "Nachrichten",
-      "score": 75.96,
+      "score": 75.83,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -123,9 +140,9 @@
       "link": "https://www.deutschlandfunk.de/viele-tote-nach-angriffen-des-militaers-in-myanmar-100.html",
       "summary": "In Myanmar soll es bei zwei Luftangriffen der Armee laut Berichten von Augenzeugen fast 40 Tote gegeben haben.",
       "image": "https://bilder.deutschlandfunk.de/c5/86/5a/79/c5865a79-063c-4ce7-90d3-4363511d8932/myanmar-moe-bye-hochzeitsort-buergerkrieg-rebellen-militaer-angriff-100-1920x1920.jpg",
-      "published": "2026-11-28T21:35:52+01:00",
+      "published": "2026-11-28T23:40:07+01:00",
       "category": "Nachrichten",
-      "score": 74.96,
+      "score": 74.83,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -138,43 +155,60 @@
       }
     },
     {
-      "id": "tagesschau-104ccd54c42ca1be",
+      "id": "tagesschau-8333aa221243b292",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "US-Militär beschießt Frachter im Golf von Oman",
-      "link": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
-      "summary": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/d4f33ed9-50ca-450e-b1f2-3fac2df5843b/AAABoiAxs5A/AAABnSSvrFg/16x9-big/oman-136.jpg?width=1920",
-      "published": "2026-11-28T04:27:38+01:00",
+      "title": "New York feiert 100. Thanksgiving-Parade nach",
+      "link": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
+      "summary": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/b2006241-9d71-4c8b-a8f7-26240c4e5eb7/AAABoiPGNRY/AAABnSSvrFg/16x9-big/thanksgiving-parade-ny-100.jpg?width=1920",
+      "published": "2026-11-28T21:48:28+01:00",
       "category": "Nachrichten",
-      "score": 72.64,
+      "score": 74.28,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
           {
-            "source": "deutschlandfunk",
-            "title": "Iran-Konflikt - US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-            "link": "https://www.deutschlandfunk.de/us-militaer-meldet-angriff-auf-handelsschiff-im-golf-von-oman-110.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "+++ Iran-Krieg +++: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
-            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html"
+            "source": "deutsche-welle",
+            "title": "Thanksgiving-Sturm in den USA: Hunderttausende ohne Strom",
+            "link": "https://www.dw.com/de/thanksgiving-sturm-in-den-usa-hunderttausende-ohne-strom/a-80073073?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-4a5c5927e006a4c0",
+      "id": "deutschlandfunk-3b1642a015772cf1",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Basketball - Titelverteidiger Deutschland qualifiziert sich für WM in Katar",
-      "link": "https://www.deutschlandfunk.de/titelverteidiger-deutschland-qualifiziert-sich-fuer-wm-in-katar-106.html",
-      "summary": "Die deutsche Basketball-Nationalmannschaft der Männer hat sich für die Weltmeisterschaft im kommenden Jahr qualifiziert. Durch den 78:76-Sieg gegen Lettland in Riga kann die DBB-Auswahl in den letzten drei Spielen nicht mehr von einem Qualifikationsplatz verdrängt werden. Deutschland geht als Titelverteidiger in das Turnier in Katar.",
-      "image": "https://bilder.deutschlandfunk.de/13/4a/a3/0f/134aa30f-cda8-4527-988d-464b4320ba48/andreas-obst-basketball-100-1920x1920.jpg",
-      "published": "2026-11-28T21:35:52+01:00",
+      "title": "Georgien - Zehntausende demonstrieren für Annäherung an EU",
+      "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-fuer-annaeherung-an-eu-102.html",
+      "summary": "In Georgien haben zehntausende Anhänger der Opposition für eine Annäherung des Landes an die EU und gegen die pro-russische Regierung demonstriert.",
+      "image": "https://bilder.deutschlandfunk.de/84/d7/00/e5/84d700e5-58bc-48f4-978d-943923ab8841/georgienprotesteeu-100-1920x1920.jpg",
+      "published": "2026-11-28T23:40:07+01:00",
       "category": "Politik",
-      "score": 69.96
+      "score": 69.83,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Georgien: Zehntausende Menschen demonstrieren für Annäherung an EU",
+            "link": "https://www.spiegel.de/ausland/georgien-zehntausende-menschen-demonstrieren-fuer-annaeherung-an-eu-a-f3fd3c30-c4f0-44ef-a6fb-528af66ca089#ref=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-095ddac0a9a1991e",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Wolodymyr Selenskyj: Ukrainischer Angriff auf russisches Schiff in Libyen war nicht abgesprochen",
+      "link": "https://www.spiegel.de/ausland/wolodymyr-selenskyj-ukrainischer-angriff-auf-russisches-schiff-in-libyen-war-nicht-abgesprochen-a-4aa43e5d-84d5-49a1-90f4-088a91b1d35c#ref=rss",
+      "summary": "Die Attacke auf ein russisches Kriegsschiff in Libyen hat für Kritik gesorgt. Der ukrainische Präsident Selenskyj sagte, die Streitkräfte griffen »niemals an«, ohne sich zuvor mit Partnerländern abzustimmen. Nun hat er seine Aussage revidiert.",
+      "image": "https://cdn.prod.www.spiegel.de/images/bbaec3da-fb1a-4832-a911-da9d9c7d4c2d_w1200_r1.778_fpx50_fpy61.jpg",
+      "published": "2026-11-28T23:34:00+01:00",
+      "category": "Nachrichten",
+      "score": 66.75
     },
     {
       "id": "spiegel-39a408926c068aa7",
@@ -186,7 +220,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/12ec5d4e-9f7e-4e09-9c1e-26de5fea1a6e_w1200_r1.778_fpx50.7_fpy50.jpg",
       "published": "2026-11-28T19:45:00+01:00",
       "category": "Politik",
-      "score": 68.42
+      "score": 66.56
     },
     {
       "id": "handelsblatt-0f95d7970e48c547",
@@ -198,7 +232,7 @@
       "image": "https://images.handelsblatt.com/OYYsTcH6ViDv/cover/900/506/0/0/313/312/0.5/0.5/urnnewsmldpa.com20090101261004-935-1652575.jpg",
       "published": "2026-11-28T09:54:00+00:00",
       "category": "Politik",
-      "score": 68.05,
+      "score": 66.19,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -220,41 +254,7 @@
       "image": "https://images.handelsblatt.com/4y7gYemuKp-p/cover/900/506/0/0/568/19/0.5/0.5/abascal-takes-part-in-a-campaign-event-in-madrid-vox-president-santiago-abascal-speaks-during-a-camp.jpg",
       "published": "2026-11-28T09:52:19+00:00",
       "category": "Politik",
-      "score": 68.02
-    },
-    {
-      "id": "spiegel-27240fd375c43837",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Regierungsbildung in Israel: Benjamin Netanyahu will sich mit Gadi Eisenkot als Ministerpräsident abwechseln",
-      "link": "https://www.spiegel.de/ausland/regierungsbildung-in-israel-benjamin-netanyahu-will-sich-mit-gadi-eisenkot-als-ministerpraesident-abwechseln-a-7c2eef40-4759-479b-808a-2a66d3bb2eed#ref=rss",
-      "summary": "Oppositionsführer Gadi Eisenkot wirft Benjamin Netanyahu vor, die Regierungsbildung in Israel zu behindern. Nun hat sich der Ministerpräsident bereit erklärt, ihm den Chefposten zu überlassen – fürs Erste.",
-      "image": "https://cdn.prod.www.spiegel.de/images/f567a9bf-29d1-4471-a408-86116e27996e_w1200_r1.778_fpx25_fpy46.jpg",
-      "published": "2026-11-28T19:03:00+01:00",
-      "category": "Politik",
-      "score": 67.84
-    },
-    {
-      "id": "spiegel-0faf4b26d8bd7481",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Nach zwei Tagen am Flughafen in Costa Rica: Uno-Sonderberichterstatterin Francesca Albanese reist weiter nach Mexico",
-      "link": "https://www.spiegel.de/ausland/nach-zwei-tagen-am-flughafen-in-costa-rica-uno-sonderberichterstatterin-francesca-albanese-reist-weiter-nach-mexico-a-6b6dd070-ba22-4b62-a353-be765846029f#ref=rss",
-      "summary": "Eigentlich wollte Albanese an der Universität von Costa Rica einen Ehrendoktortitel entgegennehmen. Das Land verweigerte der Sonderberichterstatterin für die besetzten palästinensischen Gebiete aber die Einreise.",
-      "image": "https://cdn.prod.www.spiegel.de/images/eaad030f-8d87-49ec-b8b1-d6fed260532e_w1200_r1.778_fpx55_fpy60.jpg",
-      "published": "2026-11-28T20:53:00+01:00",
-      "category": "Nachrichten",
-      "score": 66.37,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutsche-welle",
-            "title": "Rätselraten um UN-Sonderberichterstatterin Albanese",
-            "link": "https://www.dw.com/de/rätselraten-um-un-sonderberichterstatterin-albanese/a-80084232?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
+      "score": 66.17
     },
     {
       "id": "golem-e820a69905e43506",
@@ -266,7 +266,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=215765&amp;page=1&amp;ts=1795854902",
       "published": "2026-11-28T09:35:02+01:00",
       "category": "Politik",
-      "score": 65.95
+      "score": 64.09
     },
     {
       "id": "deutsche-welle-4c1f4ef786807e7c",
@@ -278,7 +278,7 @@
       "image": "https://static.dw.com/image/80041532_6.jpg",
       "published": "2026-11-28T16:27:00+00:00",
       "category": "Politik",
-      "score": 65.51
+      "score": 63.65
     },
     {
       "id": "handelsblatt-3514ad12f04d1f66",
@@ -290,7 +290,7 @@
       "image": "https://images.handelsblatt.com/BSG2-66X2mMz/cover/900/506/0/0/0/625/0.5/0.5/spains-far-right-leader-says-election-result-will-be-accepted-if-there-is-no-cheating-cornella-de-ll.jpg",
       "published": "2026-11-28T15:34:25+00:00",
       "category": "Politik",
-      "score": 64.78
+      "score": 62.92
     }
   ]
 }
