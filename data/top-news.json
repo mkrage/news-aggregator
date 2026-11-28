@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:29:34.251905+00:00",
+  "generatedAt": "2026-11-28T16:59:55.810966+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,14 +12,82 @@
       "image": "https://images.tagesschau.de/image/eb6d0154-0800-4ba0-88c9-109c3942a9ba/AAABoiGKrdA/AAABnSSvrFg/16x9-big/klinik-150.jpg?width=1920",
       "published": "2026-11-28T10:58:16+01:00",
       "category": "Politik",
-      "score": 86.92,
+      "score": 91.64,
       "coverage": {
-        "sourceCount": 2,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Gazastreifen - Unterschiedliche Angaben über durch israelische Armee Getötete",
             "link": "https://www.deutschlandfunk.de/unterschiedliche-angaben-ueber-durch-israelische-armee-getoetete-102.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "Israel: Zwei Mitarbeiter von Ärzte ohne Grenzen im Gazastreifen getötet",
+            "link": "https://www.spiegel.de/ausland/israel-zwei-mitarbeiter-von-aerzte-ohne-grenzen-im-gazastreifen-getoetet-a-b7f92961-db16-4829-947d-77893f9d6ca5#ref=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-5e4a9afc4a733c67",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Hunderte Drohnen auf dem Weg nach Moskau abgefangen",
+      "link": "https://www.deutschlandfunk.de/hunderte-drohnen-auf-dem-weg-nach-moskau-abgefangen-102.html",
+      "summary": "Die russische Flugabwehr hat in der Nacht nach offizieller Darstellung erneut hunderte Drohnen auf dem Weg nach Moskau abgefangen.",
+      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+      "published": "2026-11-28T17:57:24+01:00",
+      "category": "Politik",
+      "score": 77.96
+    },
+    {
+      "id": "spiegel-f077152187c4b138",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Russland-Ukraine-Krieg: »Russland will gar nicht über die Ukraine verhandeln, sondern über die europäische Sicherheitsordnung«",
+      "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-russland-will-gar-nicht-ueber-die-ukraine-verhandeln-sondern-ueber-die-europaeische-sicherheitsordnung-a-125c335f-0380-478a-a9bf-7e57504655fe#ref=rss",
+      "summary": "Über 600.000 russische Soldaten sind beim Angriffskrieg gegen die Ukraine gestorben – diese Größenordnung hat auch Expertinnen wie Margarete Klein überrascht. Sie erklärt, welche Strategie Russland aktuell verfolgt.",
+      "image": "https://cdn.prod.www.spiegel.de/images/054b4966-cd5b-41fa-80b7-a79cb7e4e830_w1200_r1.778_fpx65_fpy52.jpg",
+      "published": "2026-11-28T17:42:00+01:00",
+      "category": "Politik",
+      "score": 77.75
+    },
+    {
+      "id": "spiegel-a47fb068e5094a20",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg: Bundesregierung befürchtet Ausweitung nach Drohnenangriffen in der Ostsee",
+      "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-bundesregierung-befuerchtet-ausweitung-nach-drohnenangriffen-in-der-ostsee-a-ac8e89c4-798b-4d11-9f1a-6888d2ca92e6#ref=rss",
+      "summary": "Vor Libyen versenkte die Ukraine eine russische Korvette, in der Ostsee brannte ein russisches Transportschiff. Die Bundesregierung und Teile der Koalition schauen mit Sorge auf ein mögliches Übergreifen des Krieges auf Handelsrouten.",
+      "image": "https://cdn.prod.www.spiegel.de/images/33864329-07b6-4ae5-af37-7e2405bb0722_w1200_r1.778_fpx38.66_fpy50.jpg",
+      "published": "2026-11-28T16:05:00+01:00",
+      "category": "Politik",
+      "score": 76.4
+    },
+    {
+      "id": "tagesschau-635ad7c9ac6af1a7",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Jusos wollen Frau ohne Regierungsamt an SPD-Spitze",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-jusos-tuermer-klingbeil-bundeskongress-100.html",
+      "summary": "Regieren und gleichzeitig die Partei führen: Das passt für die Jusos nicht mehr zusammen. Auf seinem Bundeskongress fordert der SPD-Nachwuchs eine klare Trennung der Ämter - und eine Frau an der Spitze. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/143bfba2-c2f4-4606-9f67-fd4dfa31f0a5/AAABoiIFTJs/AAABnSSvrFg/16x9-big/philipp-tuermer-108.jpg?width=1920",
+      "published": "2026-11-28T14:05:47+01:00",
+      "category": "Politik",
+      "score": 75.64,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Juso-Bundeskongress - Heil wirbt um Unterstützung für seine Kandidatur als SPD-Chef - Jusos wollen Frau im Vorsitz",
+            "link": "https://www.deutschlandfunk.de/heil-wirbt-um-unterstuetzung-fuer-seine-kandidatur-als-spd-chef-jusos-wollen-frau-im-vorsitz-100.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "Neuwahl der SPD-Führung: Jusos wollen eine Frau an der SPD-Parteispitze",
+            "link": "https://www.spiegel.de/politik/neuwahl-der-spd-fuehrung-jusos-wollen-eine-frau-an-der-spd-parteispitze-a-9d29f033-6cef-4c60-95fb-d0581908b561#ref=rss"
           }
         ]
       }
@@ -34,75 +102,31 @@
       "image": "https://images.tagesschau.de/image/c2a11229-2b74-4907-8d15-0b22a62e7787/AAABnIpmmuk/AAABnSSvrFg/16x9-big/graeber-russland-100.jpg?width=1920",
       "published": "2026-11-28T13:16:17+01:00",
       "category": "Politik",
-      "score": 78.82
+      "score": 75.06
     },
     {
-      "id": "deutschlandfunk-5e4a9afc4a733c67",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Hunderte Drohnen auf dem Weg nach Moskau abgefangen",
-      "link": "https://www.deutschlandfunk.de/hunderte-drohnen-auf-dem-weg-nach-moskau-abgefangen-102.html",
-      "summary": "Die russische Flugabwehr hat in der Nacht nach offizieller Darstellung erneut hunderte Drohnen auf dem Weg nach Moskau abgefangen.",
-      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
-      "published": "2026-11-28T13:23:38+01:00",
-      "category": "Politik",
-      "score": 77.92
-    },
-    {
-      "id": "tagesschau-a2c4e3fa5d6172af",
+      "id": "tagesschau-104ccd54c42ca1be",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
-      "link": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
-      "summary": "Das BSW berät in Dresden an diesem Wochenende über seinen künftigen Kurs. Der Streit um den Umgang mit der AfD droht die Partei zu entzweien. BSW-Chef de Masi wirbt für mehr Spielraum bei der Zusammenarbeit.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/79297b0d-b059-419f-8656-f45fa9fb3ff5/AAABoiHay84/AAABnSSvrFg/16x9-big/fabio-de-masi-108.jpg?width=1920",
-      "published": "2026-11-28T13:20:29+01:00",
+      "title": "US-Militär beschießt Frachter im Golf von Oman",
+      "link": "https://www.tagesschau.de/ausland/asien/iran-usa-frachter-beschuss-golf-oman-100.html",
+      "summary": "Im Golf von Oman hat das US-Militär nach eigenen Angaben ein Handelsschiff beschossen. Die Besatzung habe versucht, die US-Blockade iranischer Häfen zu durchbrechen. Das Schiff sei manövrierunfähig, die Crew unverletzt.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/d4f33ed9-50ca-450e-b1f2-3fac2df5843b/AAABoiAxs5A/AAABnSSvrFg/16x9-big/oman-136.jpg?width=1920",
+      "published": "2026-11-28T04:27:38+01:00",
       "category": "Nachrichten",
-      "score": 75.96,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "BSW und AfD: Fabio De Masi wirbt für sachbezogene Zusammenarbeit",
-            "link": "https://www.spiegel.de/politik/deutschland/bsw-und-afd-fabio-de-masi-wirbt-fuer-sachbezogene-zusammenarbeit-a-858dd2c9-8a00-41ef-925a-90558ed76c30#ref=rss"
-          },
-          {
-            "source": "deutschlandfunk",
-            "title": "Bundesparteitag in Dresden - BSW-Vorsitzender De Masi wirbt für eine sachbezogene Zusammenarbeit mit der AfD",
-            "link": "https://www.deutschlandfunk.de/bsw-vorsitzender-de-masi-wirbt-fuer-eine-sachbezogene-zusammenarbeit-mit-der-afd-102.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Parteitag: Streit über AfD-Kurs: BSW-Chef De Masi warnt vor Spaltung der Partei",
-            "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-streit-ueber-afd-kurs-de-masi-warnt-bsw-vor-spaltung/100273431.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-45d85d512f30095d",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Durchsuchung bei Le Pens früherem Bürochef",
-      "link": "https://www.tagesschau.de/ausland/europa/frankreich-durchsuchung-ex-mitarbeiter-le-pen-100.html",
-      "summary": "Er soll vertrauliche Informationen aus dem Innenministerium erhalten haben: In Frankreich sind die Parteizentrale des Rassemblement National und die Wohnung des früheren Bürochefs von Präsidentschaftskandidatin Le Pen durchsucht worden.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/f4196419-2393-4935-bab4-434033c5194c/AAABoh_Q1u8/AAABnSSvrFg/16x9-big/le-pen-242.jpg?width=1920",
-      "published": "2026-11-28T02:41:50+01:00",
-      "category": "Politik",
-      "score": 75.6,
+      "score": 72.64,
       "coverage": {
         "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Frankreich - Durchsuchung in Parteizentrale des Rassemblement National",
-            "link": "https://www.deutschlandfunk.de/durchsuchung-in-parteizentrale-des-rassemblement-national-100.html"
+            "title": "Iran-Konflikt - US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
+            "link": "https://www.deutschlandfunk.de/us-militaer-meldet-angriff-auf-handelsschiff-im-golf-von-oman-110.html"
           },
           {
-            "source": "spiegel",
-            "title": "Marine Le Pen: Polizei durchsuchte Büro und Wohnung von Ex-Büroleiter Ambroise de Rancourt",
-            "link": "https://www.spiegel.de/ausland/marine-le-pen-polizei-durchsuchte-wohnung-und-buero-von-ex-bueroleiter-ambroise-de-rancourt-a-7b23f3fc-b6b2-49c6-b056-5862cb945914#ref=rss"
+            "source": "handelsblatt",
+            "title": "+++ Iran-Krieg +++: Verstoß gegen Blockade – US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
+            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-beschiesst-frachter-im-golf-von-oman/100136895.html"
           }
         ]
       }
@@ -117,7 +141,7 @@
       "image": "https://images.handelsblatt.com/OYYsTcH6ViDv/cover/900/506/0/0/313/312/0.5/0.5/urnnewsmldpa.com20090101261004-935-1652575.jpg",
       "published": "2026-11-28T09:54:00+00:00",
       "category": "Politik",
-      "score": 74.84,
+      "score": 71.08,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -139,7 +163,19 @@
       "image": "https://images.handelsblatt.com/4y7gYemuKp-p/cover/900/506/0/0/568/19/0.5/0.5/abascal-takes-part-in-a-campaign-event-in-madrid-vox-president-santiago-abascal-speaks-during-a-camp.jpg",
       "published": "2026-11-28T09:52:19+00:00",
       "category": "Politik",
-      "score": 74.82
+      "score": 71.06
+    },
+    {
+      "id": "deutschlandfunk-4a5c5927e006a4c0",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Basketball - Titelverteidiger Deutschland qualifiziert sich für WM in Katar",
+      "link": "https://www.deutschlandfunk.de/titelverteidiger-deutschland-qualifiziert-sich-fuer-wm-in-katar-106.html",
+      "summary": "Die deutsche Basketball-Nationalmannschaft der Männer hat sich für die Weltmeisterschaft im kommenden Jahr qualifiziert. Durch den 78:76-Sieg gegen Lettland in Riga kann die DBB-Auswahl in den letzten drei Spielen nicht mehr von einem Qualifikationsplatz verdrängt werden. Deutschland geht als Titelverteidiger in das Turnier in Katar.",
+      "image": "https://bilder.deutschlandfunk.de/13/4a/a3/0f/134aa30f-cda8-4527-988d-464b4320ba48/andreas-obst-basketball-100-1920x1920.jpg",
+      "published": "2026-11-28T17:57:24+01:00",
+      "category": "Politik",
+      "score": 69.96
     },
     {
       "id": "spiegel-75d3a7ed9a0b088d",
@@ -151,7 +187,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/c9cc203e-774a-4949-8c83-4cb87eaba3e3_w1200_r1.778_fpx45.95_fpy44.99.jpg",
       "published": "2026-11-28T11:09:00+01:00",
       "category": "Nachrichten",
-      "score": 73.05
+      "score": 69.29
     },
     {
       "id": "golem-e820a69905e43506",
@@ -163,89 +199,53 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=215765&amp;page=1&amp;ts=1795854902",
       "published": "2026-11-28T09:35:02+01:00",
       "category": "Politik",
-      "score": 72.74
+      "score": 68.99
     },
     {
-      "id": "deutschlandfunk-4a5c5927e006a4c0",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Basketball - Titelverteidiger Deutschland qualifiziert sich für WM in Katar",
-      "link": "https://www.deutschlandfunk.de/titelverteidiger-deutschland-qualifiziert-sich-fuer-wm-in-katar-106.html",
-      "summary": "Die deutsche Basketball-Nationalmannschaft der Männer hat sich für die Weltmeisterschaft im kommenden Jahr qualifiziert. Durch den 78:76-Sieg gegen Lettland in Riga kann die DBB-Auswahl in den letzten drei Spielen nicht mehr von einem Qualifikationsplatz verdrängt werden. Deutschland geht als Titelverteidiger in das Turnier in Katar.",
-      "image": "https://bilder.deutschlandfunk.de/13/4a/a3/0f/134aa30f-cda8-4527-988d-464b4320ba48/andreas-obst-basketball-100-1920x1920.jpg",
-      "published": "2026-11-28T13:23:38+01:00",
+      "id": "deutsche-welle-4c1f4ef786807e7c",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Spaniens Parlamentswahlen und die Auswirkungen auf Europa",
+      "link": "https://www.dw.com/de/spaniens-parlamentswahlen-und-die-auswirkungen-auf-europa/a-80075322?maca=de-rss-de-all-1119-rdf",
+      "summary": "In Spanien wird an diesem Sonntag gewählt. Eine Niederlage für Premier Pedro Sánchez könnte das Land nach rechts rücken. Das hätte auch Auswirkungen auf die Politik der EU.",
+      "image": "https://static.dw.com/image/80041532_6.jpg",
+      "published": "2026-11-28T16:27:00+00:00",
       "category": "Politik",
-      "score": 69.92
+      "score": 68.54
     },
     {
-      "id": "deutschlandfunk-a71ea0ca76d1a266",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Sicherheit - Ukraine ⁠will Waffenruhe im Schwarzen Meer zur Sicherung des Lebensmittelexports",
-      "link": "https://www.deutschlandfunk.de/ukraine-will-waffenruhe-im-schwarzen-meer-zur-sicherung-des-lebensmittelexports-104.html",
-      "summary": "Die Ukraine ⁠strebt nach eigenen Angaben eine Waffenruhe im Schwarzen Meer zur Sicherung des Lebensmittelexports an.",
-      "image": "https://bilder.deutschlandfunk.de/61/de/3c/69/61de3c69-bf61-4269-ba41-74d1939a6116/ukraine-aussenminister-andrji-sybiha-krieg-russland-waffen-unterstuetzung-100-1920x1920.jpg",
-      "published": "2026-11-28T13:23:38+01:00",
-      "category": "Politik",
-      "score": 69.92
-    },
-    {
-      "id": "spiegel-f7fc80956a63e085",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "USA nach den Midterms: Kommt jetzt das Aus für neue Mega-Data-Center?",
-      "link": "https://www.spiegel.de/ausland/usa-nach-den-midterms-kommt-jetzt-das-aus-fuer-neue-mega-data-center-a-e42518f5-8ec9-4177-9ac7-a6f2d42e366e#ref=rss",
-      "summary": "Rechenzentren? Nein, danke! Bei diesem Thema sind sich die politisch zerstrittenen Amerikaner einig. Nach den Midterms greifen vielerorts Verbote und Baustopps. Doch Trump rät den Gemeinden: Nehmt das Geld!",
-      "image": "https://cdn.prod.www.spiegel.de/images/444056d7-6acb-4b39-b5af-692dd1cf5799_w1200_r1.778_fpx64_fpy50.jpg",
-      "published": "2026-11-28T12:20:00+01:00",
-      "category": "Politik",
-      "score": 69.03
-    },
-    {
-      "id": "handelsblatt-c5555017febaccb5",
+      "id": "handelsblatt-3514ad12f04d1f66",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Interview: Achim Steiner: „Donald Trump hat der Energiewende einen kräftigen Schub gegeben“",
-      "link": "https://www.handelsblatt.com/politik/deutschland/achim-steiner-donald-trump-hat-der-energiewende-einen-kraeftigen-schub-gegeben/100271994.html",
-      "summary": "Der Vorsitzende der Hamburger Nachhaltigkeitskonferenz fordert eine umfassendere Debatte über globale Sicherheit. Öl, Gas und Kohle sieht Steiner als Auslaufmodell.",
-      "image": "https://images.handelsblatt.com/iPRDXVFSiwLL/cover/900/506/0/0/37/130/0.5/0.5/achim-steiner.jpg",
-      "published": "2026-11-28T12:00:00+00:00",
+      "title": "Neuwahl: Weniger Wachstum und steigendes Defizit? – Was ein Rechtsruck in Spanien bedeuten würde",
+      "link": "https://www.handelsblatt.com/politik/international/neuwahl-was-ein-rechtsruck-fuer-spaniens-wachstumsmodell-bedeuten-wuerde/100270892.html",
+      "summary": "Die Wahl am Sonntag dürfte eine Zäsur markieren. Ein Bündnis rechter Parteien wird wohl die nächste Regierung stellen. Das hätte Folgen für Spaniens Wirtschaft und für Europa.",
+      "image": "https://images.handelsblatt.com/BSG2-66X2mMz/cover/900/506/0/0/0/625/0.5/0.5/spains-far-right-leader-says-election-result-will-be-accepted-if-there-is-no-cheating-cornella-de-ll.jpg",
+      "published": "2026-11-28T15:34:25+00:00",
       "category": "Politik",
-      "score": 68.59
+      "score": 67.81
     },
     {
-      "id": "deutschlandfunk-2426a883898ceddc",
+      "id": "deutschlandfunk-061cfc1d9f8d8bdb",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Jemen - Saudi-Arabien und Huthi-Miliz mit neuen Angriffen",
-      "link": "https://www.deutschlandfunk.de/saudi-arabien-und-huthi-miliz-mit-neuen-angriffen-100.html",
-      "summary": "Saudi-Arabien und die pro-iranische Huthi-Miliz im Jemen haben erneut Angriffe auf die Hauptstädte beider Länder gemeldet.",
-      "image": "https://bilder.deutschlandfunk.de/78/a8/8b/ff/78a88bff-95c8-4d4a-8ca6-e2a37efd4b44/jemen-huthi-miliz-100-1920x1920.jpg",
-      "published": "2026-11-28T13:23:38+01:00",
-      "category": "Nachrichten",
-      "score": 66.92,
+      "title": "Ultras Dynamo - Razzia gegen Fußball-Ultras in Dresden",
+      "link": "https://www.deutschlandfunk.de/razzia-gegen-fussball-ultras-in-dresden-100.html",
+      "summary": "Die sächsische Polizei ist mit einer großangelegten Razzia direkt nach einem Zweitliga-Spiel von Dynamo Dresden gegen mutmaßliche Straftäter vorgegangen.",
+      "image": "https://bilder.deutschlandfunk.de/be/39/f9/c9/be39f9c9-66fd-451c-adfb-b264a5c11bc2/dynamo-ultras-dresden-razzia-polizei-100-1920x1920.jpg",
+      "published": "2026-11-28T17:57:24+01:00",
+      "category": "Panorama",
+      "score": 66.96,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "handelsblatt",
-            "title": "+++ Iran-Krieg +++: Verstoß gegen Blockade – US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-beschiesst-frachter-im-golf-von-oman/100136895.html"
+            "source": "spiegel",
+            "title": "2. Fußball-Bundesliga: Dynamo Dresden gewinnt 2:1 gegen St. Pauli, Hertha BSC und Holstein Kiel siegen",
+            "link": "https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-dynamo-dresden-gewinnt-2-1-gegen-st-pauli-hertha-bsc-und-holstein-kiel-siegen-a-6e047f7f-cd90-429c-ab3a-ebbc50dcd0a2#ref=rss"
           }
         ]
       }
-    },
-    {
-      "id": "spiegel-954d69b48fd772cf",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "El Niño: Dutzende Tote bei Überschwemmungen in Peru und Ecuador",
-      "link": "https://www.spiegel.de/ausland/el-nino-dutzende-tote-bei-ueberschwemmungen-in-peru-und-ecuador-a-45c00905-e7c7-4e59-b5de-a9403f5ba93d#ref=rss",
-      "summary": "Städte sind geflutet mit Schlamm: Fast 50.000 Menschen sind in Peru und Ecuador Opfer von heftigen Überschwemmungen geworden, Dutzende starben.",
-      "image": "https://cdn.prod.www.spiegel.de/images/000f2c1f-96b1-4d53-9a99-315299b55378_w1200_r1.778_fpx55_fpy32.jpg",
-      "published": "2026-11-28T11:10:00+01:00",
-      "category": "Nachrichten",
-      "score": 65.06
     }
   ]
 }
