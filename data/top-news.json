@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-11-28T16:59:55.810966+00:00",
+  "generatedAt": "2026-11-28T20:38:35.333453+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "tagesschau-33307edde922d0ef",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+      "summary": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/cd30ad73-f0a4-4cc3-969c-ee63344f69f8/AAABoiMD6s0/AAABnSSvrFg/16x9-big/ukraine-angriff-128.jpg?width=1920",
+      "published": "2026-11-28T19:08:12+01:00",
+      "category": "Politik",
+      "score": 94.96,
+      "coverage": {
+        "sourceCount": 4,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Ukraine-Krieg - Mindestens zehn Tote bei russischen Drohnenangriffen in der Ukraine",
+            "link": "https://www.deutschlandfunk.de/mindestens-zehn-tote-bei-russischen-drohnenangriffen-in-der-ukraine-100.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "Russland-Ukraine-Krieg: »Russland will gar nicht über die Ukraine verhandeln, sondern über die europäische Sicherheitsordnung«",
+            "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-russland-will-gar-nicht-ueber-die-ukraine-verhandeln-sondern-ueber-die-europaeische-sicherheitsordnung-a-125c335f-0380-478a-a9bf-7e57504655fe#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
+            "link": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html"
+          }
+        ]
+      }
+    },
     {
       "id": "tagesschau-20698e6151c3915d",
       "source": "tagesschau",
@@ -30,54 +62,40 @@
       }
     },
     {
-      "id": "deutschlandfunk-5e4a9afc4a733c67",
+      "id": "deutschlandfunk-bff42d44603ac3ec",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Hunderte Drohnen auf dem Weg nach Moskau abgefangen",
-      "link": "https://www.deutschlandfunk.de/hunderte-drohnen-auf-dem-weg-nach-moskau-abgefangen-102.html",
-      "summary": "Die russische Flugabwehr hat in der Nacht nach offizieller Darstellung erneut hunderte Drohnen auf dem Weg nach Moskau abgefangen.",
-      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
-      "published": "2026-11-28T17:57:24+01:00",
+      "title": "Israel - Netanjahu bietet Eisenkot wechselnde Regierungsführung an - Eisenkot könne zuerst Ministerpräsident werden",
+      "link": "https://www.deutschlandfunk.de/netanjahu-bietet-eisenkot-wechselnde-regierungsfuehrung-an-eisenkot-koenne-zuerst-ministerpraesident-100.html",
+      "summary": "Vier Wochen nach der Wahl in Israel hat Ministerpräsident Netanjahu dem Oppositionspolitiker Eisenkot ein neues Angebot für eine Regierungsbildung gemacht. In einer möglichen gemeinsamen Einheitsregierung würde er im Zuge einer Rotation zunächst Eisenkot das Amt des Regierungschefs überlassen, erklärte Netanjahu auf X.",
+      "image": "https://bilder.deutschlandfunk.de/0c/b2/3b/fd/0cb23bfd-d571-4faf-967a-07fb8cd76d3c/netanjahu-128-1920x1920.jpg",
+      "published": "2026-11-28T21:35:52+01:00",
       "category": "Politik",
-      "score": 77.96
+      "score": 85.96,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Regierungsbildung in Israel: Netanjahu: Eisenkot könnte zunächst Regierungschef werden",
+            "link": "https://www.handelsblatt.com/politik/international/regierungsbildung-in-israel-netanjahu-eisenkot-koennte-zunaechst-regierungschef-werden/100273460.html"
+          }
+        ]
+      }
     },
     {
-      "id": "spiegel-f077152187c4b138",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Russland-Ukraine-Krieg: »Russland will gar nicht über die Ukraine verhandeln, sondern über die europäische Sicherheitsordnung«",
-      "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-russland-will-gar-nicht-ueber-die-ukraine-verhandeln-sondern-ueber-die-europaeische-sicherheitsordnung-a-125c335f-0380-478a-a9bf-7e57504655fe#ref=rss",
-      "summary": "Über 600.000 russische Soldaten sind beim Angriffskrieg gegen die Ukraine gestorben – diese Größenordnung hat auch Expertinnen wie Margarete Klein überrascht. Sie erklärt, welche Strategie Russland aktuell verfolgt.",
-      "image": "https://cdn.prod.www.spiegel.de/images/054b4966-cd5b-41fa-80b7-a79cb7e4e830_w1200_r1.778_fpx65_fpy52.jpg",
-      "published": "2026-11-28T17:42:00+01:00",
-      "category": "Politik",
-      "score": 77.75
-    },
-    {
-      "id": "spiegel-a47fb068e5094a20",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg: Bundesregierung befürchtet Ausweitung nach Drohnenangriffen in der Ostsee",
-      "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-bundesregierung-befuerchtet-ausweitung-nach-drohnenangriffen-in-der-ostsee-a-ac8e89c4-798b-4d11-9f1a-6888d2ca92e6#ref=rss",
-      "summary": "Vor Libyen versenkte die Ukraine eine russische Korvette, in der Ostsee brannte ein russisches Transportschiff. Die Bundesregierung und Teile der Koalition schauen mit Sorge auf ein mögliches Übergreifen des Krieges auf Handelsrouten.",
-      "image": "https://cdn.prod.www.spiegel.de/images/33864329-07b6-4ae5-af37-7e2405bb0722_w1200_r1.778_fpx38.66_fpy50.jpg",
-      "published": "2026-11-28T16:05:00+01:00",
-      "category": "Politik",
-      "score": 76.4
-    },
-    {
-      "id": "tagesschau-635ad7c9ac6af1a7",
+      "id": "tagesschau-d0ee99fecba043b3",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Jusos wollen Frau ohne Regierungsamt an SPD-Spitze",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-jusos-tuermer-klingbeil-bundeskongress-100.html",
-      "summary": "Regieren und gleichzeitig die Partei führen: Das passt für die Jusos nicht mehr zusammen. Auf seinem Bundeskongress fordert der SPD-Nachwuchs eine klare Trennung der Ämter - und eine Frau an der Spitze. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/143bfba2-c2f4-4606-9f67-fd4dfa31f0a5/AAABoiIFTJs/AAABnSSvrFg/16x9-big/philipp-tuermer-108.jpg?width=1920",
-      "published": "2026-11-28T14:05:47+01:00",
-      "category": "Politik",
-      "score": 75.64,
+      "title": "Bundeskongress der Jusos: Heil wirbt um Unterstützung",
+      "link": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
+      "summary": "Die Jusos wollen eine Frau an der Spitze der SPD. Bislang kandidiert aber nur ein Mann: Hubertus Heil. Auf dem Juso-Bundeskongress warb er um Unterstützung. Aber auch eine hoch gehandelte SPD-Frau meldete sich zu Wort. Von N. Kohnert und C. Nagel. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/e6293935-ae00-4169-9086-9a77602796ef/AAABoiK2x4I/AAABnSSvrFg/16x9-big/hubertus-heil-220.jpg?width=1920",
+      "published": "2026-11-28T18:15:17+01:00",
+      "category": "Nachrichten",
+      "score": 75.96,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
@@ -88,21 +106,36 @@
             "source": "spiegel",
             "title": "Neuwahl der SPD-Führung: Jusos wollen eine Frau an der SPD-Parteispitze",
             "link": "https://www.spiegel.de/politik/neuwahl-der-spd-fuehrung-jusos-wollen-eine-frau-an-der-spd-parteispitze-a-9d29f033-6cef-4c60-95fb-d0581908b561#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Juso-Bundeskongress: Hubertus Heil bringt sich bei Juso-Kongress als SPD-Chef in Stellung",
+            "link": "https://www.handelsblatt.com/politik/deutschland/bundeskongress-heil-bringt-sich-bei-jusos-als-spd-chef-in-stellung/100273446.html"
           }
         ]
       }
     },
     {
-      "id": "tagesschau-0804d267fff745fb",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
-      "summary": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/c2a11229-2b74-4907-8d15-0b22a62e7787/AAABnIpmmuk/AAABnSSvrFg/16x9-big/graeber-russland-100.jpg?width=1920",
-      "published": "2026-11-28T13:16:17+01:00",
-      "category": "Politik",
-      "score": 75.06
+      "id": "deutschlandfunk-f3257f5bff12ddbd",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Bürgerkrieg - Viele Tote nach Angriffen des Militärs in Myanmar",
+      "link": "https://www.deutschlandfunk.de/viele-tote-nach-angriffen-des-militaers-in-myanmar-100.html",
+      "summary": "In Myanmar soll es bei zwei Luftangriffen der Armee laut Berichten von Augenzeugen fast 40 Tote gegeben haben.",
+      "image": "https://bilder.deutschlandfunk.de/c5/86/5a/79/c5865a79-063c-4ce7-90d3-4363511d8932/myanmar-moe-bye-hochzeitsort-buergerkrieg-rebellen-militaer-angriff-100-1920x1920.jpg",
+      "published": "2026-11-28T21:35:52+01:00",
+      "category": "Nachrichten",
+      "score": 74.96,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Myanmar: Mindestens 30 Tote bei Luftangriff auf Dorfschule",
+            "link": "https://www.spiegel.de/ausland/myanmar-mindestens-30-tote-bei-luftangriff-auf-dorfschule-a-f323ef48-0825-4ba2-865a-40d87f5476de#ref=rss"
+          }
+        ]
+      }
     },
     {
       "id": "tagesschau-104ccd54c42ca1be",
@@ -125,11 +158,35 @@
           },
           {
             "source": "handelsblatt",
-            "title": "+++ Iran-Krieg +++: Verstoß gegen Blockade – US-Militär meldet Angriff auf Handelsschiff im Golf von Oman",
-            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-beschiesst-frachter-im-golf-von-oman/100136895.html"
+            "title": "+++ Iran-Krieg +++: Netanjahu bietet Eisenkot abwechselnde Regierungsführung an",
+            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-bietet-eisenkot-abwechselnde-regierungsfuehrung-an/100136895.html"
           }
         ]
       }
+    },
+    {
+      "id": "deutschlandfunk-4a5c5927e006a4c0",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Basketball - Titelverteidiger Deutschland qualifiziert sich für WM in Katar",
+      "link": "https://www.deutschlandfunk.de/titelverteidiger-deutschland-qualifiziert-sich-fuer-wm-in-katar-106.html",
+      "summary": "Die deutsche Basketball-Nationalmannschaft der Männer hat sich für die Weltmeisterschaft im kommenden Jahr qualifiziert. Durch den 78:76-Sieg gegen Lettland in Riga kann die DBB-Auswahl in den letzten drei Spielen nicht mehr von einem Qualifikationsplatz verdrängt werden. Deutschland geht als Titelverteidiger in das Turnier in Katar.",
+      "image": "https://bilder.deutschlandfunk.de/13/4a/a3/0f/134aa30f-cda8-4527-988d-464b4320ba48/andreas-obst-basketball-100-1920x1920.jpg",
+      "published": "2026-11-28T21:35:52+01:00",
+      "category": "Politik",
+      "score": 69.96
+    },
+    {
+      "id": "spiegel-39a408926c068aa7",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "USA: Das bizarre Interview von Springer-Chef Döpfner mit Jared Kushner",
+      "link": "https://www.spiegel.de/ausland/usa-das-bizarre-interview-von-springer-chef-doepfner-mit-jared-kushner-a-a2533202-e91e-4b4e-be50-0c6443bd2fe8#ref=rss",
+      "summary": "Trump-Schwiegersohn Jared Kushner ist im Podcast von Springer-Chef Mathias Döpfner zu Gast. Dort nennt er Putin einen »Großmeister der Politik«. Und darf seinen Weg zum Verhandler Trumps als selbstlose Entscheidung nachzeichnen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/12ec5d4e-9f7e-4e09-9c1e-26de5fea1a6e_w1200_r1.778_fpx50.7_fpy50.jpg",
+      "published": "2026-11-28T19:45:00+01:00",
+      "category": "Politik",
+      "score": 68.42
     },
     {
       "id": "handelsblatt-0f95d7970e48c547",
@@ -141,7 +198,7 @@
       "image": "https://images.handelsblatt.com/OYYsTcH6ViDv/cover/900/506/0/0/313/312/0.5/0.5/urnnewsmldpa.com20090101261004-935-1652575.jpg",
       "published": "2026-11-28T09:54:00+00:00",
       "category": "Politik",
-      "score": 71.08,
+      "score": 68.05,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -163,31 +220,41 @@
       "image": "https://images.handelsblatt.com/4y7gYemuKp-p/cover/900/506/0/0/568/19/0.5/0.5/abascal-takes-part-in-a-campaign-event-in-madrid-vox-president-santiago-abascal-speaks-during-a-camp.jpg",
       "published": "2026-11-28T09:52:19+00:00",
       "category": "Politik",
-      "score": 71.06
+      "score": 68.02
     },
     {
-      "id": "deutschlandfunk-4a5c5927e006a4c0",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Basketball - Titelverteidiger Deutschland qualifiziert sich für WM in Katar",
-      "link": "https://www.deutschlandfunk.de/titelverteidiger-deutschland-qualifiziert-sich-fuer-wm-in-katar-106.html",
-      "summary": "Die deutsche Basketball-Nationalmannschaft der Männer hat sich für die Weltmeisterschaft im kommenden Jahr qualifiziert. Durch den 78:76-Sieg gegen Lettland in Riga kann die DBB-Auswahl in den letzten drei Spielen nicht mehr von einem Qualifikationsplatz verdrängt werden. Deutschland geht als Titelverteidiger in das Turnier in Katar.",
-      "image": "https://bilder.deutschlandfunk.de/13/4a/a3/0f/134aa30f-cda8-4527-988d-464b4320ba48/andreas-obst-basketball-100-1920x1920.jpg",
-      "published": "2026-11-28T17:57:24+01:00",
-      "category": "Politik",
-      "score": 69.96
-    },
-    {
-      "id": "spiegel-75d3a7ed9a0b088d",
+      "id": "spiegel-27240fd375c43837",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Toxische Pommes: Wie lustig ist Österreich? – Podcast",
-      "link": "https://www.spiegel.de/ausland/toxische-pommes-wie-lustig-ist-oesterreich-podcast-a-bae722f1-a9fd-47fc-909b-e63d23d30936#ref=rss",
-      "summary": "Sie nennt sich Toxische Pommes: Die österreichische Satirikerin hatte mit Kurzvideos während der Coronapandemie ihren Durchbruch. Bei der Buchmesse in Wien spricht sie über österreichischen Humor und deutsche Brutalität.",
-      "image": "https://cdn.prod.www.spiegel.de/images/c9cc203e-774a-4949-8c83-4cb87eaba3e3_w1200_r1.778_fpx45.95_fpy44.99.jpg",
-      "published": "2026-11-28T11:09:00+01:00",
+      "title": "Regierungsbildung in Israel: Benjamin Netanyahu will sich mit Gadi Eisenkot als Ministerpräsident abwechseln",
+      "link": "https://www.spiegel.de/ausland/regierungsbildung-in-israel-benjamin-netanyahu-will-sich-mit-gadi-eisenkot-als-ministerpraesident-abwechseln-a-7c2eef40-4759-479b-808a-2a66d3bb2eed#ref=rss",
+      "summary": "Oppositionsführer Gadi Eisenkot wirft Benjamin Netanyahu vor, die Regierungsbildung in Israel zu behindern. Nun hat sich der Ministerpräsident bereit erklärt, ihm den Chefposten zu überlassen – fürs Erste.",
+      "image": "https://cdn.prod.www.spiegel.de/images/f567a9bf-29d1-4471-a408-86116e27996e_w1200_r1.778_fpx25_fpy46.jpg",
+      "published": "2026-11-28T19:03:00+01:00",
+      "category": "Politik",
+      "score": 67.84
+    },
+    {
+      "id": "spiegel-0faf4b26d8bd7481",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Nach zwei Tagen am Flughafen in Costa Rica: Uno-Sonderberichterstatterin Francesca Albanese reist weiter nach Mexico",
+      "link": "https://www.spiegel.de/ausland/nach-zwei-tagen-am-flughafen-in-costa-rica-uno-sonderberichterstatterin-francesca-albanese-reist-weiter-nach-mexico-a-6b6dd070-ba22-4b62-a353-be765846029f#ref=rss",
+      "summary": "Eigentlich wollte Albanese an der Universität von Costa Rica einen Ehrendoktortitel entgegennehmen. Das Land verweigerte der Sonderberichterstatterin für die besetzten palästinensischen Gebiete aber die Einreise.",
+      "image": "https://cdn.prod.www.spiegel.de/images/eaad030f-8d87-49ec-b8b1-d6fed260532e_w1200_r1.778_fpx55_fpy60.jpg",
+      "published": "2026-11-28T20:53:00+01:00",
       "category": "Nachrichten",
-      "score": 69.29
+      "score": 66.37,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "Rätselraten um UN-Sonderberichterstatterin Albanese",
+            "link": "https://www.dw.com/de/rätselraten-um-un-sonderberichterstatterin-albanese/a-80084232?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
     },
     {
       "id": "golem-e820a69905e43506",
@@ -199,7 +266,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=215765&amp;page=1&amp;ts=1795854902",
       "published": "2026-11-28T09:35:02+01:00",
       "category": "Politik",
-      "score": 68.99
+      "score": 65.95
     },
     {
       "id": "deutsche-welle-4c1f4ef786807e7c",
@@ -211,7 +278,7 @@
       "image": "https://static.dw.com/image/80041532_6.jpg",
       "published": "2026-11-28T16:27:00+00:00",
       "category": "Politik",
-      "score": 68.54
+      "score": 65.51
     },
     {
       "id": "handelsblatt-3514ad12f04d1f66",
@@ -223,29 +290,7 @@
       "image": "https://images.handelsblatt.com/BSG2-66X2mMz/cover/900/506/0/0/0/625/0.5/0.5/spains-far-right-leader-says-election-result-will-be-accepted-if-there-is-no-cheating-cornella-de-ll.jpg",
       "published": "2026-11-28T15:34:25+00:00",
       "category": "Politik",
-      "score": 67.81
-    },
-    {
-      "id": "deutschlandfunk-061cfc1d9f8d8bdb",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ultras Dynamo - Razzia gegen Fußball-Ultras in Dresden",
-      "link": "https://www.deutschlandfunk.de/razzia-gegen-fussball-ultras-in-dresden-100.html",
-      "summary": "Die sächsische Polizei ist mit einer großangelegten Razzia direkt nach einem Zweitliga-Spiel von Dynamo Dresden gegen mutmaßliche Straftäter vorgegangen.",
-      "image": "https://bilder.deutschlandfunk.de/be/39/f9/c9/be39f9c9-66fd-451c-adfb-b264a5c11bc2/dynamo-ultras-dresden-razzia-polizei-100-1920x1920.jpg",
-      "published": "2026-11-28T17:57:24+01:00",
-      "category": "Panorama",
-      "score": 66.96,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "2. Fußball-Bundesliga: Dynamo Dresden gewinnt 2:1 gegen St. Pauli, Hertha BSC und Holstein Kiel siegen",
-            "link": "https://www.spiegel.de/sport/fussball/2-fussball-bundesliga-dynamo-dresden-gewinnt-2-1-gegen-st-pauli-hertha-bsc-und-holstein-kiel-siegen-a-6e047f7f-cd90-429c-ab3a-ebbc50dcd0a2#ref=rss"
-          }
-        ]
-      }
+      "score": 64.78
     }
   ]
 }
