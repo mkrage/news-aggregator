@@ -1,25 +1,106 @@
 {
-  "generatedAt": "2026-12-04T08:42:08.034242+00:00",
+  "generatedAt": "2026-12-04T15:07:45.393649+00:00",
   "count": 15,
   "articles": [
     {
-      "id": "spiegel-a470f06f1ba3bef6",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg: Marco Rubio zweifelt an Russlands Friedensbereitschaft",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-marco-rubio-zweifelt-an-russlands-friedensbereitschaft-a-ca938165-0407-4d1a-b74f-51b2ddee1dcd#ref=rss",
-      "summary": "US-Außenminister Marco Rubio warnt bei einem Nato-Treffen vor einer Ausweitung des Ukrainekriegs. Hinter verschlossenen Türen soll er laut einem Medienbericht noch etwas anderes gesagt haben.",
-      "image": "https://cdn.prod.www.spiegel.de/images/d326f5e0-bfd4-4e4f-8438-13182e0dd0f9_w1200_r1.778_fpx48_fpy38.jpg",
-      "published": "2026-12-04T06:40:00+01:00",
+      "id": "tagesschau-61e809cf2baefd9c",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+      "link": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+      "summary": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/58f3ba3b-8cc9-439c-8cc0-db63557765ca/AAABokE52OI/AAABnSSvrFg/16x9-big/schattenflotte-162.jpg?width=1920",
+      "published": "2026-12-04T15:25:54+01:00",
       "category": "Politik",
-      "score": 83.47,
+      "score": 91.1,
       "coverage": {
-        "sourceCount": 2,
+        "sourceCount": 3,
         "others": [
           {
+            "source": "deutschlandfunk",
+            "title": "Konferenz in Paris - Europäische Staaten weiten Sanktionen gegen russische Schattenflotte aus",
+            "link": "https://www.deutschlandfunk.de/europaeische-staaten-weiten-sanktionen-gegen-russische-schattenflotte-aus-100.html"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Ukraine-Krieg: Westen will härtere Gangart gegen Russlands Schattenflotte",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-westen-will-haertere-gangart-gegen-russlands-schattenflotte/100274977.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-563986ac845f8f6b",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+      "summary": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/f9401978-bea2-4fa5-9226-a0299084e01c/AAABodPof7M/AAABnSSvrFg/16x9-big/huang-trump-102.jpg?width=1920",
+      "published": "2026-12-04T15:27:31+01:00",
+      "category": "Politik",
+      "score": 89.02,
+      "coverage": {
+        "sourceCount": 5,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Befragung Huangs im Senat - Clüver-Ashbrook: Nationale Sicherheitsbefugnisse nicht verstanden",
+            "link": "https://www.deutschlandfunk.de/cluever-ashbrook-nationale-sicherheitsbefugnisse-nicht-verstanden-100.html"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "USA: Trump geht nach Kongressbefragung auf Distanz zu Nvidia-Chef Huang",
+            "link": "https://www.handelsblatt.com/video/politik/usa-trump-geht-nach-kongressbefragung-auf-distanz-zu-nvidia-chef-huang/100275082.html"
+          },
+          {
             "source": "deutsche-welle",
-            "title": "USA warnen vor Übergreifen des Ukraine-Krieges auf NATO-Staaten",
-            "link": "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-all-1119-rdf"
+            "title": "Trump rückt in Spionage-Affäre von Nvidia-Chef Huang ab",
+            "link": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
+          },
+          {
+            "source": "golem",
+            "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
+            "link": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-c24289d0de032cc8",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Trump schmiss Hunderte Meteorologen raus. Jetzt treffen die Sturmfluten des Super-El-Niño auf die US-Westküste",
+      "link": "https://www.spiegel.de/wissenschaft/trump-schmiss-hunderte-meteorologen-raus-jetzt-treffen-die-sturmfluten-des-super-el-nino-auf-die-us-westkueste-a-172d63a8-f7b2-4ca8-a628-4966e159cd05#ref=rss",
+      "summary": "Kommt die Flut, retten gute Vorhersagen Leben. Doch ausgerechnet jetzt, da ein starker El Niño weltweit Extremwetter bringt, fehlt Geld für die Überwachung der Meere. Was bedeutet das für die Menschen an den Küsten?",
+      "image": "https://cdn.prod.www.spiegel.de/images/58b81540-2acd-4098-bc30-70ef144c2b23_w1200_r1.778_fpx72_fpy43.jpg",
+      "published": "2026-12-04T14:40:00+01:00",
+      "category": "Politik",
+      "score": 84.78
+    },
+    {
+      "id": "tagesschau-2fa7d7ee8ed7f8fe",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Koalition einigt sich auf Änderungen an Pflegereform",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+      "summary": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/82ac5e3f-5053-4d08-b912-445e86ca3fcd/AAABokC1Prk/AAABnSSvrFg/16x9-big/pflege-798.jpg?width=1920",
+      "published": "2026-12-04T13:45:29+01:00",
+      "category": "Politik",
+      "score": 82.91,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Sozialpolitik - Koalition einigt sich auf Änderungen an Pflegereform",
+            "link": "https://www.deutschlandfunk.de/koalition-einigt-sich-auf-aenderungen-an-pflegereform-100.html"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Pflege: Koalition einigt sich auf Änderungen der Pflegereform",
+            "link": "https://www.handelsblatt.com/politik/deutschland/pflege-koalition-einigt-sich-auf-aenderungen-der-pflegereform/100275097.html"
           }
         ]
       }
@@ -34,36 +115,19 @@
       "image": "https://images.tagesschau.de/image/f7b64fbc-cb65-4980-ae39-2b9f4bb0080f/AAABoj_XDAA/AAABnSSvrFg/16x9-big/gonzalez-urrutia-100.jpg?width=1920",
       "published": "2026-12-04T08:49:50+01:00",
       "category": "Politik",
-      "score": 78.82,
+      "score": 82.91,
       "coverage": {
-        "sourceCount": 2,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Caracas - Oppositionspolitiker Edmundo González zurück in Venezuela",
             "link": "https://www.deutschlandfunk.de/oppositionspolitiker-edmundo-gonz-lez-zurueck-in-venezuela-100.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-9046866869b8e086",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
-      "link": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
-      "summary": "Nach der schweren Niederlage bei der Parlamentswahl will Serbiens frühere Regierungspartei SNS keinen Kandidaten ins Rennen ums Präsidentenamt schicken. Ex-Präsident Vucic rief dazu auf, am Wahltag zu Hause zu bleiben.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/a99847b6-c96c-4010-8c50-00ff739657f4/AAABoj_E1Kg/AAABnSSvrFg/16x9-big/vucic-156.jpg?width=1920",
-      "published": "2026-12-04T07:36:33+01:00",
-      "category": "Politik",
-      "score": 78.82,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
+          },
           {
-            "source": "deutschlandfunk",
-            "title": "Serbien - Ex-Präsident Vucic ruft zu Boykott bei Präsidentschaftswahl im Dezember auf",
-            "link": "https://www.deutschlandfunk.de/ex-praesident-vucic-ruft-zu-boykott-bei-praesidentschaftswahl-im-dezember-auf-108.html"
+            "source": "deutsche-welle",
+            "title": "Venezuelas Oppositioneller González kehrt aus Exil zurück",
+            "link": "https://www.dw.com/de/venezuelas-oppositioneller-gonzález-kehrt-aus-exil-zurück/a-80139133?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
@@ -76,16 +140,16 @@
       "link": "https://www.deutschlandfunk.de/trump-unterzeichnet-gesetz-zur-beschleunigung-von-energieprojekten-102.html",
       "summary": "US-Präsident Trump hat ein Gesetz zur Beschleunigung von Genehmigungsverfahren für Energie- und Infrastrukturprojekte unterzeichnet.",
       "image": "https://bilder.deutschlandfunk.de/NO/VA/_e/6a/NOVA_e6a9cda97534a369ece00eb2ee68718a/craft-13523270-asset-100-1920x1920.jpg",
-      "published": "2026-12-04T09:29:25+01:00",
+      "published": "2026-12-04T15:12:34+01:00",
       "category": "Politik",
-      "score": 77.82,
+      "score": 77.23,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "+++ USA unter Trump +++: Trump unterzeichnet Gesetz zur Beschleunigung von Energieprojekten",
-            "link": "https://www.handelsblatt.com/politik/international/usa-trump-unterzeichnet-gesetz-zur-beschleunigung-von-energieprojekten/29669594.html"
+            "title": "+++ USA unter Trump +++: Trump sieht in Huangs Aussage vor Senat „nichts Kriminelles“",
+            "link": "https://www.handelsblatt.com/politik/international/usa-trump-sieht-in-huangs-aussage-vor-senat-nichts-kriminelles/29669594.html"
           }
         ]
       }
@@ -98,149 +162,115 @@
       "link": "https://www.deutschlandfunk.de/ukraine-krieg-usa-beraten-mit-vertretern-aus-berlin-london-und-paris-102.html",
       "summary": "Vertreter der USA, Deutschlands, Großbritanniens und Frankreichs haben in Washington über ein Ende des Ukraine-Krieges beraten. Der US-Sondergesandte Witkoff teilte auf der Plattform X mit, der Austausch mit den nationalen Sicherheitsberatern sei produktiv gewesen.",
       "image": "https://bilder.deutschlandfunk.de/NO/VA/_b/ac/NOVA_bacdad42946bb3afc427e7964fd2cf5c/craft-12861888-asset-100-1920x1920.jpg",
-      "published": "2026-12-04T09:29:25+01:00",
+      "published": "2026-12-04T15:12:34+01:00",
       "category": "Politik",
-      "score": 77.82
+      "score": 77.23
     },
     {
-      "id": "tagesschau-563986ac845f8f6b",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-      "link": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-      "summary": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/f9401978-bea2-4fa5-9226-a0299084e01c/AAABodPof7M/AAABnSSvrFg/16x9-big/huang-trump-102.jpg?width=1920",
-      "published": "2026-12-04T08:01:05+01:00",
+      "id": "spiegel-8af46d44a9b9509d",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Pete Hegseth: Pentagon-Chef provoziert mit Erschießungskommando",
+      "link": "https://www.spiegel.de/ausland/pete-hegseth-pentagon-chef-provoziert-mit-erschiessungskommando-a-4b4efcd2-fcf4-4c3a-a52f-5ba47ee6de32#ref=rss",
+      "summary": "Eine Ex-Fox-News-Journalistin plant die Gästeliste, acht Soldaten sollen um 13 Uhr anlegen: Pete Hegseth macht die erste Erschießung eines Straftäters durch die Armee seit 1945 zum Event. Dabei fragt Präsident Trump angeblich schon nach Nachfolgern für seinen »Kriegsminister«.",
+      "image": "https://cdn.prod.www.spiegel.de/images/036b4208-4484-4021-86ad-5856caa0bfb5_w1200_r1.778_fpx34.33_fpy50.jpg",
+      "published": "2026-12-04T14:57:00+01:00",
       "category": "Politik",
-      "score": 77.6,
+      "score": 77.02
+    },
+    {
+      "id": "deutschlandfunk-2166b2a3faab4e1f",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nahost - Israelische Siedler nach Brandanschlag im Westjordanland festgenommen",
+      "link": "https://www.deutschlandfunk.de/israelische-siedler-nach-brandanschlag-im-westjordanland-festgenommen-102.html",
+      "summary": "Israelische Sicherheitskräfte haben einen Tag nach einem Brandanschlag im Westjordanland drei jüdische Siedler festgenommen.",
+      "image": "https://bilder.deutschlandfunk.de/70/1a/db/cf/701adbcf-a550-41f5-931f-556cc733bb32/westjordanland-israel-hawara-siedler-100-1920x1920.jpg",
+      "published": "2026-12-04T15:12:34+01:00",
+      "category": "Politik",
+      "score": 69.23
+    },
+    {
+      "id": "spiegel-334b6ed59027cf38",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Autobahn GmbH: Wissenschaftlicher Dienst äußert Zweifel Schuldenkonstrukt",
+      "link": "https://www.spiegel.de/wirtschaft/autobahn-gmbh-wissenschaftlicher-dienst-aeussert-zweifel-schuldenkonstrukt-a-d8d87c05-463d-4272-99c3-6d7ea65ea241#ref=rss",
+      "summary": "Die Kritik an der geplanten Finanzreform für die Autobahn GmbH reißt nicht ab. Nach SPIEGEL-Informationen äußert nun auch der Wissenschaftliche Dienst des Bundestages Zweifel daran, dass die geplanten Schulden nicht dem Bund zuzurechnen wären.",
+      "image": "https://cdn.prod.www.spiegel.de/images/3c38a5f0-28f9-4404-ba8c-1ac0d9599a0e_w1200_r1.778_fpx66.6_fpy49.88.jpg",
+      "published": "2026-12-04T14:29:00+01:00",
+      "category": "Politik",
+      "score": 68.63
+    },
+    {
+      "id": "handelsblatt-f01c489080c2cc67",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Diplomatie: Trump rechnet nicht mit Putin bei G20-Gipfel",
+      "link": "https://www.handelsblatt.com/politik/international/diplomatie-trump-rechnet-nicht-mit-putin-bei-g20-gipfel/100275179.html",
+      "summary": "Seit Jahren schon war Kremlchef Putin nicht mehr beim G20-Gipfel. Die USA hatten ihn zum Treffen in Florida eingeladen. Doch Präsident Trump geht davon aus, dass Russland jemand anderen schickt.",
+      "image": "https://images.handelsblatt.com/thOqZ0iDWfCG/cover/900/506/0/0/107/106/0.5/0.5/putin-und-trump.jpg",
+      "published": "2026-12-04T14:29:08+00:00",
+      "category": "Politik",
+      "score": 68.46
+    },
+    {
+      "id": "deutsche-welle-0a42d6ef592c191e",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Gündogan, Götze, Özil: Fußballprofis wollen bei der FIFA mitreden",
+      "link": "https://www.dw.com/de/gündogan-götze-özil-fußballprofis-wollen-bei-der-fifa-mitreden/a-80141407?maca=de-rss-de-all-1119-rdf",
+      "summary": "Ein neuer Spielerrat will in der FIFA mitentscheiden und fordert zwei Sitze im FIFA-Rat, mit echtem Stimmrecht. Der Vorstoß kommt kurz vor der FIFA-Präsidentenwahl und bringt Amtsinhaber Infantino zusätzlich unter Druck.",
+      "image": "https://static.dw.com/image/80127538_6.jpg",
+      "published": "2026-12-04T14:06:00+00:00",
+      "category": "Politik",
+      "score": 68.14
+    },
+    {
+      "id": "handelsblatt-526d869005be3678",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Schattenflotte: „Bedrohung der Sicherheit Europas“: 18 westliche Staaten wollen Russlands Tanker gemeinsam stoppen",
+      "link": "https://www.handelsblatt.com/politik/international/schattenflotte-18-westliche-staaten-wollen-russlands-tanker-gemeinsam-stoppen/100273881.html",
+      "summary": "Ukraine-Unterstützer demonstrieren in Paris Entschlossenheit im Kampf gegen die Schattenflotte. Deutschland zeigte sich dabei zuletzt zögerlich, hat nun aber zugestimmt.",
+      "image": "https://images.handelsblatt.com/qvRUC6cXXuq1/cover/900/506/0/0/433/433/0.5/0.5/archiv-13.03.2026-schweden-trelleborg-die-schwedische-polizei-national-task-force-ni-und-die.jpg",
+      "published": "2026-12-04T13:56:36+00:00",
+      "category": "Politik",
+      "score": 68.01
+    },
+    {
+      "id": "heise-d7ef14be5cd3a9df",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "Amazon entfernt gefährliche KI-Spielzeuge aus dem Sortiment",
+      "link": "https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "KI-Spielzeuge bei Amazon gaben Tipps zum Streichholzanzünden oder plauderten über Sex-Praktiken. Viele wurden nun aus dem Sortiment entfernt.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/0/4/shutterstock_2679884749-452bf230f3372e06.jpeg",
+      "published": "2026-12-03T17:04:00+01:00",
+      "category": "Technologie",
+      "score": 65.7,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "golem",
-            "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
-            "link": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html"
+            "title": "Reaktion auf Kritik: Bei Amazon gibt es kein KI-Spielzeug mehr",
+            "link": "https://www.golem.de/news/reaktion-auf-kritik-bei-amazon-gibt-es-kein-ki-spielzeug-mehr-2612-216033.html"
           }
         ]
       }
     },
     {
-      "id": "deutsche-welle-ec18417a9027b449",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "News kompakt: Deutschland bremst Asylbewerber aus",
-      "link": "https://www.dw.com/de/news-kompakt-deutschland-bremst-asylbewerber-aus/a-80137568?maca=de-rss-de-all-1119-rdf",
-      "summary": "Deutschland will keine zusätzlichen Asylbewerber mehr aufnehmen, Trump rückt von Nvidia-Chef Huang ab und die EU will nachhaltigen Treibstoff fördern. Der DW-Nachrichtenüberblick.",
-      "image": "https://static.dw.com/image/79795157_6.jpg",
-      "published": "2026-12-04T07:59:00+00:00",
-      "category": "Politik",
-      "score": 76.4,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Jensen Huang: „Ich will, dass die Wahrheit herauskommt“: Trump rückt von Nvidia-Chef ab",
-            "link": "https://www.handelsblatt.com/politik/international/nvidia-trump-signalisiert-grenzen-fuer-unterstuetzung-von-huang/100274941.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-7a6da38c527e0242",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Estland will Ostsee bei russischem Angriff abriegeln",
-      "link": "https://www.spiegel.de/ausland/estland-will-ostsee-bei-russischem-angriff-abriegeln-a-f18205c3-4f19-4db0-a3c8-bceec0c3d648#ref=rss",
-      "summary": "Will Moskau den Konflikt mit den Ukraineunterstützern eskalieren? Der estnische Außenminister droht Russland mit empfindlichen Konsequenzen, sollte es seinen Angriffskrieg ausweiten. Zugleich kritisierte er das Vorgehen der Ukraine.",
-      "image": "https://cdn.prod.www.spiegel.de/images/cf15b976-e143-4928-a027-7f0a5f0869d7_w1200_r1.778_fpx32.66_fpy54.99.jpg",
-      "published": "2026-12-04T03:48:00+01:00",
-      "category": "Politik",
-      "score": 73.08
-    },
-    {
-      "id": "deutschlandfunk-796640cc59db0dbc",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Eisenkot - Weitere Schritte Richtung Regierungsbildung in Israel",
-      "link": "https://www.deutschlandfunk.de/weitere-schritte-richtung-regierungsbildung-in-israel-102.html",
-      "summary": "In Israel haben sich Oppositionspolitiker Eisenkot und Vertreter weiterer Parteien auf Grundsätze zur Bildung einer Regierung geeinigt.",
-      "image": "https://bilder.deutschlandfunk.de/01/37/e8/e7/0137e8e7-bd39-4650-9b0a-4e910ba54b18/israel-eisenkot-100-1920x1920.jpg",
-      "published": "2026-12-04T09:29:25+01:00",
-      "category": "Politik",
-      "score": 69.82
-    },
-    {
-      "id": "handelsblatt-a34e6d1953445e81",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "+++ Politik +++: SPD-Frau tritt bei Ministerpräsidentenwahl in Magdeburg an",
-      "link": "https://www.handelsblatt.com/politik/deutschland/politik-spd-frau-tritt-bei-ministerpraesidentenwahl-in-magdeburg-an/100137034.html",
-      "summary": "Sachsen-Anhalt: Schulze stellt sich auf Opposition ein +++ Banaszak schließt Koalition mit der Linken nicht aus +++ Union warnt SPD vor Abkehr von politischer Mitte +++ Der Newsblog.",
-      "image": "https://images.handelsblatt.com/ugqnnlEKKDWl/cover/900/506/0/0/0/580/0.5/0.5/20.05.2026-sachsen-anhalt-magdeburg-petra-grimm-benne-spd-ministerin-fuer-arbeit-soziales-ges.jpg",
-      "published": "2026-12-04T08:30:00+00:00",
-      "category": "Politik",
-      "score": 68.83
-    },
-    {
-      "id": "handelsblatt-93094bd084cc2f4a",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Rentnerparadies: Rente im Ausland: Dieses Tool zeigt, wohin Sie auswandern sollten",
-      "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/altersvorsorge-welches-land-passt-am-besten-fuer-ihren-ruhestand/100168299.html",
-      "summary": "Den Lebensabend im Ausland verbringen, davon träumen viele. Doch wie finden Sie zum Beispiel heraus, in welchem Land am Meer es sonnig und sicher ist? Das Handelsblatt hilft bei der Auswahl.",
-      "image": "https://images.handelsblatt.com/aqNLFTYn9usL/cover/900/506/0/0/67/196/0.5/0.5/auswandern-im-alter.jpg",
-      "published": "2026-12-04T08:22:00+00:00",
-      "category": "Politik",
-      "score": 68.72
-    },
-    {
-      "id": "handelsblatt-af180ce7ca07c4d3",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Investorenlegende: „Ängstlich sein, wenn andere gierig sind“ – Was die Welt von Warren Buffett lernen kann",
-      "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/warren-buffett-das-kann-die-welt-vom-starinvestor-lernen/100047312.html",
-      "summary": "Der Berkshire-Chef war nicht nur einer der erfolgreichsten Investoren der heutigen Zeit. Seine Fans liebten auch seine prägnanten Ratschläge. Hier eine Auswahl.",
-      "image": "https://images.handelsblatt.com/hS-Wb9tUw8vr/cover/900/506/0/0/0/421/0.5/0.5/warren-buffett.jpg",
-      "published": "2026-12-04T08:15:00+00:00",
-      "category": "Politik",
-      "score": 68.62
-    },
-    {
-      "id": "spiegel-52b73fe73e69b578",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Serbien: Ex-Regierungspartei SNS boykottiert Präsidentenwahl",
-      "link": "https://www.spiegel.de/ausland/serbien-ex-regierungspartei-sns-boykottiert-praesidentenwahl-a-0a9bb409-7f8f-446f-b24d-22136e5e24dc#ref=rss",
-      "summary": "Nach der Wahlniederlage seiner Partei spricht Aleksandar Vučić von einer »Revolution« und verweigert der Präsidentenwahl die Legitimität. Seine Partei will keinen Kandidaten aufstellen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/a7ea898a-14b3-4d99-8a4e-f09c3051a606_w1200_r1.778_fpx67.34_fpy55.01.jpg",
-      "published": "2026-12-04T06:52:00+01:00",
-      "category": "Politik",
-      "score": 67.64
-    },
-    {
-      "id": "golem-c107d16da2668885",
+      "id": "golem-76654cdf04d9c2f9",
       "source": "golem",
       "sourceWeight": 0.85,
-      "title": "Heimnetz: Speicherkrise macht Fritzboxen noch teurer",
-      "link": "https://www.golem.de/news/heimnetz-speicherkrise-macht-fritzboxen-noch-teurer-2612-216003.html",
-      "summary": "Sieben Fritzboxen und weitere Geräte erhalten höhere Preisempfehlungen. Fritz verweist auf teuren Arbeitsspeicher. ( Fritzbox , Netzwerk )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216003&amp;page=1&amp;ts=1796372641",
-      "published": "2026-12-04T09:24:01+01:00",
+      "title": "Smartphones und Computer: Speicherkrise mit steigenden Preisen soll noch zwei Jahre anhalten",
+      "link": "https://www.golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html",
+      "summary": "Die Speicherkrise drückt auf Absatz und Preise. Marktforscher erwarten 2027 einen Verkaufsrückgang bei Smartphones unter den Wert von 2012. ( PC & Notebooks , Smartphone )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216029&amp;page=1&amp;ts=1796392021",
+      "published": "2026-12-04T14:47:01+01:00",
       "category": "Technologie",
-      "score": 64.75
-    },
-    {
-      "id": "deutsche-welle-a9de8208bba0f1d0",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Deutschlandtrend: Finanzhilfen für die Ukraine ohne Mehrheit",
-      "link": "https://www.dw.com/de/deutschlandtrend-finanzhilfen-für-die-ukraine-ohne-mehrheit/a-80127896?maca=de-rss-de-all-1119-rdf",
-      "summary": "Wie andere Umfragen auch bestätigt der ARD-Deutschlandtrend: Die deutsche Unterstützung für die Ukraine sehen immer mehr Bürger skeptisch. Die Wahl eines AfD-Ministerpräsidenten findet eine Mehrheit beunruhigend.",
-      "image": "https://static.dw.com/image/79992008_6.jpg",
-      "published": "2026-12-03T17:00:00+00:00",
-      "category": "Politik",
-      "score": 63.91
+      "score": 63.88
     }
   ]
 }
