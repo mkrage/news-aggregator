@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-06T04:30:05.223513+00:00",
+  "generatedAt": "2026-12-06T13:45:21.943402+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "tagesschau-20449f3ec87befe1",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+      "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+      "summary": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/58a2c32a-0f2f-4c3d-ab96-c6051244376a/AAABokrvUfI/AAABnSSvrFg/16x9-big/beerdigung-130.jpg?width=1920",
+      "published": "2026-12-06T12:57:09+01:00",
+      "category": "Politik",
+      "score": 97.5,
+      "coverage": {
+        "sourceCount": 5,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Nahost - Israel tötet Militärchef der Hamas im Gazastreifen",
+            "link": "https://www.deutschlandfunk.de/israel-toetet-militaerchef-der-hamas-im-gazastreifen-108.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "Gaza: Israel meldet Tötung von Hamas-Militärchef Nafas Sabih",
+            "link": "https://www.spiegel.de/ausland/gaza-israel-meldet-toetung-von-hamas-militaerchef-nafas-sabih-a-22a6f89e-1c1a-4b64-81be-99cd34745a33#ref=rss"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Israel meldet Tötung des Hamas-Militärchefs im Gazastreifen",
+            "link": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Gaza-Krieg: Israel: Militärchef der Hamas in Gaza getötet",
+            "link": "https://www.handelsblatt.com/politik/international/gaza-krieg-israel-militaerchef-der-hamas-in-gaza-getoetet/100275399.html"
+          }
+        ]
+      }
+    },
     {
       "id": "deutschlandfunk-7132359406f15ea8",
       "source": "deutschlandfunk",
@@ -10,9 +47,9 @@
       "link": "https://www.deutschlandfunk.de/russland-nennt-gespraeche-mit-europa-sinnlos-106.html",
       "summary": "Die russische Regierung stellt eine europäische Beteiligung an Gesprächen über den Ukrainekrieg erneut infrage.",
       "image": "https://bilder.deutschlandfunk.de/44/e6/7b/aa/44e67baa-3f1e-4311-9458-92fa4132e460/dimitri-peskow-sprecher-russland-100-1920x1920.jpg",
-      "published": "2026-12-06T05:25:45+01:00",
+      "published": "2026-12-06T14:39:54+01:00",
       "category": "Politik",
-      "score": 85.94,
+      "score": 85.92,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -25,131 +62,67 @@
       }
     },
     {
-      "id": "spiegel-609bd2eff7b9623e",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg: Russland greift laut Wolodymyr Selenskyj vor Weihnachtsbaum in Saporischschja an",
-      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-greift-laut-wolodymyr-selenskyj-vor-weihnachtsbaum-in-saporischschja-an-a-f22130ed-e1a0-44a2-864c-16ffb7793631#ref=rss",
-      "summary": "Der ukrainische Präsident spricht von einem »äußerst zynischen russischen Angriff«: In Saporischschja schlug demnach eine Kampfdrohne ein, als Menschen vor einem Weihnachtsbaum posierten. Unter den Verletzten sollen Kinder sein.",
-      "image": "https://cdn.prod.www.spiegel.de/images/5d7d38cc-0a2b-4c2e-8cf1-18252406e739_w1200_r1.778_fpx55_fpy63.jpg",
-      "published": "2026-12-06T03:24:00+01:00",
-      "category": "Politik",
-      "score": 84.25,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Ukraine-Krieg: Kiew: Tote und Verletzte bei neuen russischen Angriffen",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-tote-und-verletzte-bei-neuen-russischen-angriffen/100275268.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-97db7c994bdd6823",
+      "id": "tagesschau-84f8621ef2f2f91c",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
-      "summary": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/65324a89-45e1-4c85-ab05-bb34d47bf71c/AAABlg3i42I/AAABnSSvrFg/16x9-big/militaerfahrzeuge-russland-101.jpg?width=1920",
-      "published": "2026-12-05T16:27:46+01:00",
+      "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
+      "link": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "summary": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/9d79da65-ca2d-4ed1-b813-489c6300fd81/AAABoTWXxtM/AAABnSSvrFg/16x9-big/landtag-sachsen-anhalt-348.jpg?width=1920",
+      "published": "2026-12-06T09:38:29+01:00",
       "category": "Politik",
-      "score": 81.64,
+      "score": 83.6,
       "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Kreml nennt Gespräche mit den Europäern sinnlos",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-kreml-nennt-gespraeche-mit-den-europaeern-sinnlos/27982126.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-871b6fd3d1a25b9b",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "summary": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?[ mehr ]",
-      "image": "https://images.tagesschau.de/image/54a01eb4-b336-4d73-8b88-51df854cc8b9/AAABoK5E5BE/AAABnSSvrFg/16x9-big/mercedes-230.jpg?width=1920",
-      "published": "2026-12-05T18:24:38+01:00",
-      "category": "Wirtschaft",
-      "score": 78.94,
-      "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Autoindustrie - Einigung bei Mercedes-Benz: Werke bleiben erhalten, 2,5 Stunden Mehrarbeit pro Woche",
-            "link": "https://www.deutschlandfunk.de/einigung-bei-mercedes-benz-werke-bleiben-erhalten-2-5-stunden-mehrarbeit-pro-woche-102.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Mercedes schafft die 35-Stunden-Woche befristet ab und schließt dafür keine deutschen Werke",
-            "link": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-schafft-die-35-stunden-woche-befristet-ab-und-schliesst-dafuer-keine-deutschen-werke-a-2f3c5300-7e8d-43ed-a409-51c042c1a8ae#ref=rss"
+            "title": "Vor Wahl in Sachsen-Anhalt - Reporter ohne Grenzen sagt ARD, ZDF und Deutschlandradio Unterstützung zu",
+            "link": "https://www.deutschlandfunk.de/reporter-ohne-grenzen-sagt-ard-zdf-und-deutschlandradio-unterstuetzung-zu-100.html"
           },
           {
             "source": "handelsblatt",
-            "title": "Neue Analyse: Deutsche Autobauer verlieren weiter den Anschluss",
-            "link": "https://www.handelsblatt.com/politik/deutschland/neue-analyse-deutsche-autobauer-verlieren-weiter-den-anschluss/100275387.html"
+            "title": "Deep Read: Magdeburger Zeitenwende",
+            "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-afd-vor-regierungsuebernahme-magdeburger-zeitenwende/100274211.html"
           }
         ]
       }
     },
     {
-      "id": "spiegel-7c7b41e40090c809",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Sachsen-Anhalt: CDU-Generalsekretärin Franziska Hoppermann droht Siegmund-Unterstützern",
-      "link": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-cdu-generalsekretaerin-franziska-hoppermann-droht-siegmund-unterstuetzern-a-bf0912c7-aa1f-4f0c-81de-e26bcb3f17ee#ref=rss",
-      "summary": "Helfen Christdemokraten einem AfD-Politiker an die Macht? Vor der Ministerpräsidentenwahl in Sachsen-Anhalt wendet sich CDU-Generalsekretärin Franziska Hoppermann an ihre Parteikollegen – mit einer deutlichen Warnung.",
-      "image": "https://cdn.prod.www.spiegel.de/images/22ed056d-c6a0-4adf-aa3b-48fb19c5038c_w1200_r1.778_fpx37_fpy54.jpg",
-      "published": "2026-12-06T00:08:00+01:00",
-      "category": "Politik",
-      "score": 78.93,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "AfD: CDU-Spitze warnt Magdeburger Abgeordnete vor Wahl Siegmunds",
-            "link": "https://www.handelsblatt.com/politik/deutschland/afd-cdu-spitze-warnt-magdeburger-abgeordnete-vor-wahl-siegmunds/100275370.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Sachsen-Anhalt: Verhelfen BSW- und CDU-Politiker der AfD zur Macht?",
-            "link": "https://www.dw.com/de/sachsen-anhalt-verhelfen-bsw-und-cdu-politiker-der-afd-zur-macht/a-80072605?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-8aec0111faa13399",
+      "id": "tagesschau-a2807633ff26cf18",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
-      "summary": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/5129803c-ff6c-4688-8e3b-819fa352ddfa/AAABokZjuWc/AAABnSSvrFg/16x9-big/mueller-576.jpg?width=1920",
-      "published": "2026-12-05T15:08:03+01:00",
-      "category": "Politik",
-      "score": 78.29,
+      "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+      "link": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+      "summary": "Überflutete Straßen, zwei Tote : Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/b80dc191-7fae-41fc-81e3-6bc3d59c9994/AAABokqIDgY/AAABnSSvrFg/16x9-big/unwetter-kalifornien-100.jpg?width=1920",
+      "published": "2026-12-06T10:56:44+01:00",
+      "category": "Nachrichten",
+      "score": 80.82
+    },
+    {
+      "id": "deutschlandfunk-b87b16db7779211a",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Wadephul in Pakistan - Chance für Diplomatie im Iran-Krieg",
+      "link": "https://www.deutschlandfunk.de/chance-fuer-diplomatie-im-iran-krieg-100.html",
+      "summary": "Deutschland und Pakistan wollen sich für eine diplomatische Lösung des Iran-Kriegs einsetzen.",
+      "image": "https://bilder.deutschlandfunk.de/6a/cf/9d/fc/6acf9dfc-99a2-444e-9362-5eb07d85cfa7/wadephul-pakistand-100-1920x1920.jpg",
+      "published": "2026-12-06T14:39:54+01:00",
+      "category": "Technologie",
+      "score": 79.6,
       "coverage": {
         "sourceCount": 3,
         "others": [
           {
             "source": "spiegel",
-            "title": "CDU in Sachsen-Anhalt: Und dann fordert jemand die Abwahl von Friedrich Merz",
-            "link": "https://www.spiegel.de/politik/deutschland/sepp-mueller-neuer-cdu-chef-in-sachsen-anhalt-kann-er-seine-partei-retten-a-b9b42a01-248f-4ddc-b59c-088657d468d4#ref=rss"
+            "title": "Johann Wadephul: Warum der deutsche Außenminister auf Pakistan als Partner setzt",
+            "link": "https://www.spiegel.de/politik/deutschland/johann-wadephul-warum-der-deutsche-aussenminister-auf-pakistan-als-partner-setzt-a-28433713-ec7d-4c70-9c2f-77c78b96a6a2#ref=rss"
           },
           {
             "source": "handelsblatt",
-            "title": "+++ Politik +++: FDP wählt Henning Höne in NRW zum Spitzenkandidaten",
-            "link": "https://www.handelsblatt.com/politik/deutschland/politik-fdp-waehlt-henning-hoene-in-nrw-zum-spitzenkandidaten/100137034.html"
+            "title": "Krisendiplomatie: Wadephul in Pakistan: Chance für Diplomatie im Iran-Krieg",
+            "link": "https://www.handelsblatt.com/politik/international/krisendiplomatie-wadephul-in-pakistan-chance-fuer-diplomatie-im-iran-krieg/100275415.html"
           }
         ]
       }
@@ -164,9 +137,9 @@
       "image": "https://images.tagesschau.de/image/4003fab3-dfdf-41b9-a2d1-0a65c71dada0/AAABoklO_Xo/AAABnSSvrFg/16x9-big/pakistan-soldaten-104.jpg?width=1920",
       "published": "2026-12-06T04:04:03+01:00",
       "category": "Politik",
-      "score": 75.62,
+      "score": 78.92,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
@@ -174,125 +147,147 @@
             "link": "https://www.deutschlandfunk.de/nach-angriff-auf-kupfer-und-goldmine-angreifer-toeten-acht-geiseln-106.html"
           },
           {
+            "source": "spiegel",
+            "title": "Pakistan: Acht Geiseln bei Angriff auf Mine in Balochistan getötet",
+            "link": "https://www.spiegel.de/ausland/pakistan-acht-geiseln-bei-angriff-auf-mine-in-balochistan-getoetet-a-aa84c416-ddc6-4b02-aa25-3c0297363b34#ref=rss"
+          },
+          {
             "source": "handelsblatt",
-            "title": "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
-            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html"
+            "title": "Terrorangriff in Unruheregion: Armee beendet Geiselnahme in Pakistan: acht Arbeiter getötet",
+            "link": "https://www.handelsblatt.com/politik/international/terrorangriff-in-unruheregion-armee-beendet-geiselnahme-in-pakistan-acht-arbeiter-getoetet/100275277.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-324870bbd81c059d",
+      "id": "deutschlandfunk-661e413a45e06cd5",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Geteilte Insel - Parlamentswahl in Nordzypern: Opposition vor Wahlsieg - möglicher Rückenwind für Befürworter einer Wiedervereinigung",
-      "link": "https://www.deutschlandfunk.de/parlamentswahl-in-nordzypern-opposition-vor-wahlsieg-moeglicher-rueckenwind-fuer-befuerworter-einer--100.html",
-      "summary": "In der Türkischen Republik Nordzypern wählen die Menschen heute ein neues Parlament.",
-      "image": "https://bilder.deutschlandfunk.de/FI/LE/_1/72/FILE_172b6be0e20796617b944455034f9e1e/49382076-jpg-100-768x768.jpg",
-      "published": "2026-12-06T05:25:45+01:00",
+      "title": "Naher Osten - Bundespräsident Steinmeier: Krieg gegen den Iran war \"unklug und vermeidbar\"",
+      "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-krieg-gegen-den-iran-war-unklug-und-vermeidbar-100.html",
+      "summary": "Bundespräsident Steinmeier hat zum Auftakt seiner Reise in die Golfregion den von den USA und Israel geführten Krieg gegen den Iran kritisiert.",
+      "image": "https://bilder.deutschlandfunk.de/9a/fb/32/6e/9afb326e-d5f9-41e5-9253-0d7548af56bf/steinmeier-doha-100-1920x1920.jpg",
+      "published": "2026-12-06T14:39:54+01:00",
       "category": "Politik",
-      "score": 69.94
+      "score": 77.92
     },
     {
-      "id": "deutschlandfunk-c5848f9f7bd09116",
-      "source": "deutschlandfunk",
+      "id": "spiegel-c272ec7d94ecba1a",
+      "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Vor Wahl in Sachsen-Anhalt: Reporter ohne Grenzen sagt ARD, ZDF und Deutschlandradio Unterstützung zu",
-      "link": "https://www.deutschlandfunk.de/vor-wahl-in-sachsen-anhalt-reporter-ohne-grenzen-sagt-ard-zdf-und-deutschlandradio-unterstuetzung-zu-100.html",
-      "summary": "Der Generalsekretär von Reporter ohne Grenzen, Thibaut Bruttin, hat der ARD, dem ZDF und dem Deutschlandradio vor der Ministerpräsidentenwahl in Sachsen-Anhalt in der kommenden Woche Unterstützung zugesagt.",
-      "image": "https://bilder.deutschlandfunk.de/5f/84/4a/f7/5f844af7-a899-4e60-bcf3-ebce9cf9ba87/thibaut-bruttin-100-1920x1920.jpg",
-      "published": "2026-12-06T05:25:45+01:00",
+      "title": "Frankreich halbiert Zahl der Touristenvisa für russische Staatsbürger",
+      "link": "https://www.spiegel.de/ausland/frankreich-aussenminister-halbiert-touristenvisa-fuer-russische-staatsbuerger-a-6f8bd3ee-9b34-4af4-93a6-6bd2a7cc3af0#ref=rss",
+      "summary": "Shoppen in Paris, Baden an der Côte d’Azur: Frankreich ist bei russischen Urlaubern beliebt. Wegen Putins Krieg gegen die Ukraine will der französische Außenminister nun deutlich weniger russische Touristen ins Land lassen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/31b830d1-2a67-4619-94ee-3b1ffb68df16_w1200_r1.778_fpx44.65_fpy54.99.jpg",
+      "published": "2026-12-06T12:53:00+01:00",
       "category": "Politik",
-      "score": 69.94
+      "score": 76.44
     },
     {
-      "id": "handelsblatt-7d45b2310f179290",
+      "id": "handelsblatt-3b51cff822feaf7b",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Klimawandel: Weiße Weihnacht: Ein Wunschtraum, der wegtaut",
-      "link": "https://www.handelsblatt.com/technik/forschung-innovation/klimawandel-weisse-weihnacht-ein-wunschtraum-der-wegtaut/100275386.html",
-      "summary": "Kaum eine Weihnachtskarte kommt ohne Schneemotiv aus. Dabei gab es in Deutschland selbst früher eher selten Schnee zum Fest. Und künftig? Ein Klimaforscher wagt einen konkreten Blick in die Zukunft.",
-      "image": "https://images.handelsblatt.com/dIps8Aoc5Ui3/cover/900/506/0/0/107/106/0.5/0.5/weisse-weihnacht-ein-wunschtraum-der-wegtaut.jpg",
-      "published": "2026-12-06T04:00:30+00:00",
-      "category": "Wirtschaft",
-      "score": 68.59
+      "title": "Swetlana Tichanowskaja: „Natürlich hängt das Schicksal von Belarus vom Ausgang des Ukraine-Kriegs ab“",
+      "link": "https://www.handelsblatt.com/politik/international/belarus-natuerlich-haengt-das-schicksal-vom-ausgang-des-ukraine-kriegs-ab/100274240.html",
+      "summary": "Die belarussische Oppositionsführerin spricht im Interview über die Rolle ihres Landes im Ukraine-Krieg, die Haltung der USA und die Frage, warum Europa weiter Druck auf Machthaber Lukaschenko ausüben sollte.",
+      "image": "https://images.handelsblatt.com/6x0RdIkb631r/cover/900/506/0/0/314/313/0.5/0.5/swetlana-tichanowskaja.jpg",
+      "published": "2026-12-06T11:09:13+00:00",
+      "category": "Politik",
+      "score": 74.83
     },
     {
-      "id": "handelsblatt-d710f43a59ebdf27",
+      "id": "handelsblatt-584333561c1eef34",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Prognose: Säule Europa: Deutsche Exporte steuern 2026 auf Rekord zu",
-      "link": "https://www.handelsblatt.com/politik/deutschland/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275385.html",
-      "summary": "Deutschen Unternehmen winkt dieses Jahr ein historisch starkes Geschäft im Ausland. Vor allem der heimische Kontinent erweist sich als Säule. Aber auch mit den USA unter Trump läuft es wieder besser.",
-      "image": "https://images.handelsblatt.com/jS5WjBei7ye1/cover/900/506/0/0/38/38/0.5/0.5/export-container.jpg",
-      "published": "2026-12-06T04:00:05+00:00",
+      "title": "+++ Iran-Krieg +++: Medien: US-Militär prüft Eigenbeschuss bei F-16-Absturz",
+      "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-prueft-offenbar-eigenbeschuss-bei-f-16-absturz/100136895.html",
+      "summary": "Israel: Militärchef der Hamas in Gaza ins Visier genommen +++ Erneut Zusammenstöße bei Hisbollah-Protesten in Beirut +++ Irans Außenminister warnt: Lage könnte außer Kontrolle geraten +++ Der Newsblog.",
+      "image": "https://images.handelsblatt.com/6u1mC6DXE0I9/cover/900/506/0/0/151/150/0.5/0.5/in-this-us-air-force-handout-photo-released-by-the-us-central-command-public-affairs-a-us-air-force.jpg",
+      "published": "2026-12-05T23:30:00+00:00",
       "category": "Politik",
-      "score": 68.58
+      "score": 73.12
     },
     {
-      "id": "deutschlandfunk-4111fe6efc917774",
+      "id": "spiegel-f18e3f9cbd22fe98",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Russland-Ukraine-Krieg: CIA-Chef glaubt offenbar nicht an baldigen Friedenswillen Putins",
+      "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-john-ratcliffe-glaubt-offenbar-nicht-an-baldigen-friedenswillen-putins-a-407a6a43-a034-42d6-bf0e-758849a8b6c0#ref=rss",
+      "summary": "Der Kreml ist laut CIA-Chef John Ratcliffe darauf eingestellt, den Winter über weiterzukämpfen. Putin könne aber mit weiteren Attacken auf große russische Städte an den Verhandlungstisch gezwungen werden.",
+      "image": "https://cdn.prod.www.spiegel.de/images/054149c3-289f-40b7-a48b-ef0f7cfa04f7_w1200_r1.778_fpx61.34_fpy49.99.jpg",
+      "published": "2026-12-06T08:02:00+01:00",
+      "category": "Politik",
+      "score": 72.4
+    },
+    {
+      "id": "deutschlandfunk-fa495c5da6f17705",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Tausende protestieren in New York - Sorge über Hassverbrechen in den USA nach tödlicher U-Bahn-Attacke und Moschee-Angriffen wächst",
-      "link": "https://www.deutschlandfunk.de/sorge-ueber-hassverbrechen-in-den-usa-nach-toedlicher-u-bahn-attacke-und-moschee-angriffen-waechst-100.html",
-      "summary": "In New York hat ein tödlicher Angriff von Jugendlichen auf einen chinesischen Einwanderer in der U-Bahn Empörung und Protest ausgelöst.",
-      "image": "https://bilder.deutschlandfunk.de/65/13/0f/2a/65130f2a-7a4f-4b59-b8f8-55d1f5a7bb97/proteste-new-york-100-1920x1920.jpg",
-      "published": "2026-12-06T05:25:45+01:00",
-      "category": "Nachrichten",
-      "score": 66.94,
+      "title": "Social Media-Verbot - Meta sperrt in Australien mehr als 1,5 Millionen Konten von Kinder und Jugendlichen unter 16 Jahren",
+      "link": "https://www.deutschlandfunk.de/meta-sperrt-in-australien-mehr-als-1-5-millionen-konten-von-kinder-und-jugendlichen-unter-16-jahren-102.html",
+      "summary": "In Australien hat der Facebook- und Instagram-Konzern Meta nach eigenen Angaben mehr als eineinhalb Millionen Konten von Jugendlichen unter 16 Jahren gesperrt.",
+      "image": "https://bilder.deutschlandfunk.de/1e/6d/91/72/1e6d9172-df8e-4659-8c20-2edbed1a4a26/facebook-mutterkonzern-meta-100-1920x1920.jpg",
+      "published": "2026-12-06T14:39:54+01:00",
+      "category": "Technologie",
+      "score": 71.6,
       "coverage": {
-        "sourceCount": 2,
+        "sourceCount": 3,
         "others": [
           {
             "source": "spiegel",
-            "title": "New York City: Proteste nach tödlicher U-Bahn-Attacke auf Chinesen Jie Cai Liang",
-            "link": "https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422#ref=rss"
+            "title": "Australien: Meta sperrt mehr als 1,5 Millionen Accounts von unter 16-Jährigen",
+            "link": "https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Social Media: Meta sperrt in Australien mehr als 1,5 Millionen Teenager-Konten",
+            "link": "https://www.handelsblatt.com/politik/international/social-media-meta-sperrt-in-australien-mehr-als-15-millionen-teenager-konten/100275403.html"
           }
         ]
       }
     },
     {
-      "id": "spiegel-d33d24c5708f578a",
+      "id": "spiegel-4d1add1e65f97b2e",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Gambia wählt – mit Glasmurmeln",
-      "link": "https://www.spiegel.de/ausland/gambia-waehlt-mit-glasmurmeln-a-ad152f39-c7da-4be7-b612-a91dd18cca88#ref=rss",
-      "summary": "Seit seiner Unabhängigkeit von Großbritannien wählt Gambia barrierefrei mit Glasmurmeln. Jugendarbeitslosigkeit, hohe Lebenshaltungskosten und marode Infrastruktur haben den Wahlkampf bestimmt.",
-      "image": "https://cdn.prod.www.spiegel.de/images/43ec3fb8-7c80-4d90-9b25-dd6f8406d218_w1200_r1.778_fpx33_fpy46.jpg",
-      "published": "2026-12-05T22:27:00+01:00",
+      "title": "G20-Gipfel in den USA: Wolodymyr Selenskyj nach eigenen Angaben nicht eingeladen",
+      "link": "https://www.spiegel.de/ausland/g20-gipfel-in-den-usa-wolodymyr-selenskyj-nach-eigenen-angaben-nicht-eingeladen-a-c94dfbe9-2ea7-4026-aeb3-6f6436f22c02#ref=rss",
+      "summary": "»Er hat Putin eingeladen. Und Putin kommt nicht.« Der ukrainische Präsident Wolodymyr Selenskyj wird nicht zum Gipfeltreffen der G20-Länder reisen – und kann sich eine Spitze gegen US-Präsident Trump nicht verkneifen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/4c00d971-92b3-4436-87d6-11bc83b5989d_w1200_r1.778_fpx65_fpy45.jpg",
+      "published": "2026-12-06T13:51:00+01:00",
       "category": "Politik",
-      "score": 64.12
+      "score": 69.24
     },
     {
-      "id": "handelsblatt-e5fdbc75118495a3",
+      "id": "spiegel-1f080fe4c8979b74",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "USA: Demokrat Chuck Schumer kündigt Ruhestand für 2028 an",
+      "link": "https://www.spiegel.de/ausland/usa-demokrat-chuck-schumer-kuendigt-ruhestand-fuer-2028-an-a-575ec3fd-82fa-4862-b975-51a7fa9a43e6#ref=rss",
+      "summary": "Gerade erst wurde er zum Mehrheitsführer im US-Senat gewählt, nun hat er sein Amtsende angekündigt: Chuck Schumer wird 2028 nicht zur Wiederwahl antreten. Das bestätigte der Demokrat der »New York Times«.",
+      "image": "https://cdn.prod.www.spiegel.de/images/96808e21-04f1-4dc3-8b15-391d956b89a6_w1200_r1.778_fpx55.34_fpy51.jpg",
+      "published": "2026-12-06T13:04:00+01:00",
+      "category": "Politik",
+      "score": 68.59
+    },
+    {
+      "id": "handelsblatt-5f94a241154f24c0",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "BSW-Krise: Mehrere namhafte BSW-Mitglieder erklären Austritt – Auch Millionenspender verlassen die Partei",
-      "link": "https://www.handelsblatt.com/politik/deutschland/bsw-krise-mehrere-namhafte-bsw-mitglieder-erklaeren-austritt/100275323.html",
-      "summary": "Die Austrittswelle beim BSW geht weiter: Vier Mitglieder mit wichtigen Rollen sehen sich vor die Wahl gestellt, mit ihren Anti-AfD-Überzeugungen zu brechen – oder mit ihrer Partei.",
-      "image": "https://images.handelsblatt.com/2FAbPsFlbMBu/cover/900/506/0/0/209/208/0.5/0.5/07122025-sachsen-anhalt-magdeburg-das-praesidium-der-partei-buendnis-sahra-wagenknecht-bsw-st.jpg",
-      "published": "2026-12-05T12:45:39+00:00",
-      "category": "Politik",
-      "score": 63.88
-    },
-    {
-      "id": "spiegel-6fdee9e322377cb7",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Grünen-Parteitag in Berlin: Ein bisschen links",
-      "link": "https://www.spiegel.de/politik/deutschland/gruenen-parteitag-in-berlin-ein-bisschen-links-a-eb0d52f0-2585-4095-9bf2-52e489bb072b#ref=rss",
-      "summary": "Franziska Brantner und Felix Banaszak bleiben Chefs der Grünen. In Berlin wollen sie die Partei als neue Wirtschaftskraft inszenieren. Doch eine Abstimmung sorgt für Ärger.",
-      "image": "https://cdn.prod.www.spiegel.de/images/b73efbf1-17fc-493b-b371-aa25469f626d_w1200_r1.778_fpx58.67_fpy49.99.jpg",
-      "published": "2026-12-05T21:03:00+01:00",
-      "category": "Wirtschaft",
-      "score": 63.46,
+      "title": "Künstliche Intelligenz: OpenAI und Anthropic wollen zügiger quantensicher werden",
+      "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-wollen-zuegiger-quantensicher-werden/100275362.html",
+      "summary": "Bis Mitte des neuen Jahres werden die Sicherheitsvorkehrungen der KI-Entwickler verschärft. Zuvor hatten Forscher Schwächen in der Verschlüsselung gefunden.",
+      "image": "https://images.handelsblatt.com/ulubn8IMXDU7/cover/900/506/0/0/107/107/0.5/0.5/ki-apps-smartphone.jpg",
+      "published": "2026-12-06T13:02:11+00:00",
+      "category": "Technologie",
+      "score": 65.4,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "handelsblatt",
-            "title": "Parteitag: Brantner und Banaszak bleiben Grünen-Chefs",
-            "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-brantner-und-banaszak-bleiben-gruenen-chefs/100275252.html"
+            "source": "golem",
+            "title": "Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung",
+            "link": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html"
           }
         ]
       }
