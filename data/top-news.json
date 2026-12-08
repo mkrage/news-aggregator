@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:51:43.173521+00:00",
+  "generatedAt": "2026-12-08T05:13:14.150359+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/babbe193-a0e8-4675-b06e-01c1a79df650/AAABolOxnrY/AAABnSSvrFg/16x9-big/trump-5468.jpg?width=1920",
       "published": "2026-12-08T04:36:10+01:00",
       "category": "Politik",
-      "score": 91.46,
+      "score": 90.33,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -39,19 +39,19 @@
       "image": "https://images.tagesschau.de/image/90f54f70-07e1-4123-8444-3b1cd796bc57/AAABoivYs60/AAABnSSvrFg/16x9-big/landtag-magdeburg-168.jpg?width=1920",
       "published": "2026-12-08T04:00:21+01:00",
       "category": "Politik",
-      "score": 86.96,
+      "score": 86.37,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
+            "source": "spiegel",
+            "title": "News: Ministerpräsidentenwahl in Sachsen-Anhalt, Chinas Übermacht wächst, künftiger Kita-Personalbedarf",
+            "link": "https://www.spiegel.de/politik/deutschland/news-ministerpraesidentenwahl-in-sachsen-anhalt-chinas-uebermacht-waechst-kuenftiger-kita-personalbedarf-a-b46d9dcc-c713-4fe6-8edd-a1638204a9b5#ref=rss"
+          },
+          {
             "source": "deutschlandfunk",
             "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
             "link": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-104.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "AfD in Sachsen-Anhalt: Strenge Einlasskontrollen bei Ministerpräsidentenwahl",
-            "link": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-strenge-einlasskontrollen-bei-ministerpraesidentenwahl-a-deb47546-1e0c-4216-bd42-db60eb5295dc#ref=rss"
           },
           {
             "source": "handelsblatt",
@@ -71,7 +71,7 @@
       "image": "https://images.tagesschau.de/image/2b903dde-960c-403a-8c90-6bd296a69b8d/AAABok89DV4/AAABnSSvrFg/16x9-big/wadephul-china-118.jpg?width=1920",
       "published": "2026-12-07T07:42:11+01:00",
       "category": "Politik",
-      "score": 83.64,
+      "score": 82.99,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -98,7 +98,7 @@
       "image": "https://images.tagesschau.de/image/f0ee00b6-6ee3-47ca-b6ec-6c9f60b52724/AAABok1qpd4/AAABnSSvrFg/16x9-big/zieschang-144.jpg?width=1920",
       "published": "2026-12-07T20:39:30+01:00",
       "category": "Politik",
-      "score": 78.96,
+      "score": 78.31,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -128,9 +128,9 @@
       "link": "https://www.deutschlandfunk.de/miersch-und-frei-zu-sachsen-anhalt-es-gibt-die-moeglichkeit-einen-afd-ministerpraesidenten-zu-verhin-100.html",
       "summary": "Die Fraktionschefs von Union und SPD im Bundestag, Frei und Miersch, haben vor einer Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewarnt.",
       "image": "https://bilder.deutschlandfunk.de/8c/74/df/00/8c74df00-52d7-4e74-9d6f-bbe040def548/miersch-frei-fraktionsvorsitzende-100-1920x1920.jpg",
-      "published": "2026-12-08T04:48:51+01:00",
+      "published": "2026-12-08T05:23:21+01:00",
       "category": "Politik",
-      "score": 77.96
+      "score": 77.31
     },
     {
       "id": "deutschlandfunk-cc2e8673e623dc6c",
@@ -140,9 +140,9 @@
       "link": "https://www.deutschlandfunk.de/grossbritannien-liefert-weitere-marschflugkoerper-mit-grosser-reichweite-an-die-ukraine-108.html",
       "summary": "Großbritannien will weitere Marschflugkörper mit großer Reichweite an die Ukraine liefern.",
       "image": "https://bilder.deutschlandfunk.de/18/eb/8e/71/18eb8e71-7195-43ce-ac54-873fa9dba225/burnham-selenskyj-100-1920x1920.jpg",
-      "published": "2026-12-08T04:48:51+01:00",
+      "published": "2026-12-08T05:23:21+01:00",
       "category": "Politik",
-      "score": 77.96
+      "score": 77.31
     },
     {
       "id": "handelsblatt-330eb2a032bd900a",
@@ -154,7 +154,34 @@
       "image": "https://images.handelsblatt.com/8qkpeTPXUex-/cover/900/506/0/0/234/235/0.5/0.5/globus-russland-supermarkt-einkaufszentrum.jpg",
       "published": "2026-12-08T03:03:35+00:00",
       "category": "Politik",
-      "score": 76.33
+      "score": 75.2
+    },
+    {
+      "id": "deutschlandfunk-d8a87e8c44a18802",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Mitteilung der Regierung - Großbritannien verbietet soziale Medien ab Mai 2027 für Jugendliche unter 16",
+      "link": "https://www.deutschlandfunk.de/grossbritannien-verbietet-soziale-medien-ab-mai-2027-fuer-jugendliche-unter-106.html",
+      "summary": "In Großbritannien soll im Mai 2027 ein Verbot der meisten sozialen Medien für Jugendliche unter 16 Jahren in Kraft treten.",
+      "image": "https://bilder.deutschlandfunk.de/NO/VA/_2/66/NOVA_266fce7b5dec3797e0f9bd7c88aa47d4/craft-13140565-asset-100-1920x1920.jpg",
+      "published": "2026-12-08T05:23:21+01:00",
+      "category": "Politik",
+      "score": 73.99,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Großbritannien verbietet soziale Medien für unter 16-Jährige",
+            "link": "https://www.spiegel.de/netzwelt/grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-a-ce512cbd-1500-4b98-9a22-3876829ceb9a#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Tiktok, Twitch & Co.: Großbritannien verbietet soziale Medien für unter 16-Jährige ab Mai 2027",
+            "link": "https://www.handelsblatt.com/politik/international/tiktok-twitch-co.-grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-ab-mai-2027/100275822.html"
+          }
+        ]
+      }
     },
     {
       "id": "deutschlandfunk-aebc073091d31bf3",
@@ -164,9 +191,9 @@
       "link": "https://www.deutschlandfunk.de/aufnahmen-des-carinanebels-nasa-veroeffentlicht-erste-bilder-von-neuem-weltraumteleskop-nancy-grace--102.html",
       "summary": "Die US-Raumfahrtbehörde NASA hat drei Monate nach dem Start des Weltraumteleskops \"Nancy Grace Roman\" erste Aufnahmen veröffentlicht.",
       "image": "https://bilder.deutschlandfunk.de/c2/78/cb/ab/c278cbab-51c8-4267-8a69-98dca66e709d/teleskop-nancy-grace-roman-100-1920x1920.jpg",
-      "published": "2026-12-08T04:48:51+01:00",
+      "published": "2026-12-08T05:23:21+01:00",
       "category": "Nachrichten",
-      "score": 71.64,
+      "score": 70.99,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -193,7 +220,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/1aa115b7-740f-4dc6-94dc-dbe9c71d72e3_w1200_r1.778_fpx43_fpy34.jpg",
       "published": "2026-12-07T20:08:00+01:00",
       "category": "Politik",
-      "score": 70.73,
+      "score": 69.59,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -206,16 +233,16 @@
       }
     },
     {
-      "id": "deutschlandfunk-6da258c205f449df",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Finanzen  - Designierter EZB-Chef Hernández de Cos will Preis- und Finanzstabilität bewahren",
-      "link": "https://www.deutschlandfunk.de/designierter-ezb-chef-hern-ndez-de-cos-will-preis-und-finanzstabilitaet-bewahren-108.html",
-      "summary": "Der designierte Präsident der Europäischen Zentralbank, Hernández de Cos, will sich gegen die Inflation und für die Stabilität des Bankensystems einsetzen.",
-      "image": "https://bilder.deutschlandfunk.de/bd/e4/3c/98/bde43c98-d342-4efb-8df3-d2495cbf6140/designierter-ezb-chef-100-1920x1920.jpg",
-      "published": "2026-12-08T04:48:51+01:00",
+      "id": "handelsblatt-9369b548003eed51",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Iran-Krieg: Warum Tanker trotz Gefahren die Hormus-Meerenge durchfahren",
+      "link": "https://www.handelsblatt.com/politik/international/iran-krieg-warum-tanker-trotz-gefahren-die-hormus-meerenge-durchfahren/100275872.html",
+      "summary": "Fast täglich kommt es zu Angriffen in der Straße von Hormus - Seeleute sterben, Schiffe explodieren. Warum entscheiden sich Reeder dennoch für die riskante Passage?",
+      "image": "https://images.handelsblatt.com/1-57CeAHq1ou/cover/900/506/0/0/107/106/0.5/0.5/handelsschiffe-in-der-strasse-von-hormus.jpg",
+      "published": "2026-12-08T04:31:30+00:00",
       "category": "Wirtschaft",
-      "score": 69.96
+      "score": 68.42
     },
     {
       "id": "spiegel-f4cd7a8bef13fa49",
@@ -227,7 +254,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/f64e6d04-0783-426e-ae44-98a54c63df67_w1200_r1.778_fpx40.66_fpy54.99.jpg",
       "published": "2026-12-08T01:59:00+01:00",
       "category": "Politik",
-      "score": 69.28,
+      "score": 68.15,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -249,29 +276,7 @@
       "image": "https://images.handelsblatt.com/x3MCjFhkVuyQ/cover/900/506/0/0/192/192/0.5/0.5/tourismus-in-kuba.jpg",
       "published": "2026-12-08T03:35:05+00:00",
       "category": "Politik",
-      "score": 68.77
-    },
-    {
-      "id": "handelsblatt-4a1640f8b6625160",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Autobauer: Audi-Vorstand will bis zu 12.500 Stellen zusätzlich streichen – Betriebsrat spricht von „Operation Kahlschlag“",
-      "link": "https://www.handelsblatt.com/unternehmen/industrie/audi-operation-kahlschlag-vorstand-will-bis-zu-12.500-stellen-streichen/100275635.html",
-      "summary": "Die kriselnde VW-Tochter legt einen Sparkatalog vor. Neben zusätzlichen Stellenstreichungen will der Vorstand die Grundgehälter um 20 Prozent senken. Arbeitnehmer kündigen Widerstand an.",
-      "image": "https://images.handelsblatt.com/b59h7TRO5Moi/cover/900/506/0/0/0/772/0.5/0.5/ceo-of-german-carmaker-audi-gernot-doellner-attends-the-launch-of-the-audi-revolut-f1-car-set-to-com.jpg",
-      "published": "2026-12-07T16:00:06+00:00",
-      "category": "Wirtschaft",
-      "score": 68.7,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "golem",
-            "title": "\"Operation Kahlschlag\": Audi-Vorstand will bis zu 12.500 Stellen streichen",
-            "link": "https://www.golem.de/news/operation-kahlschlag-audi-vorstand-will-bis-zu-12-500-stellen-streichen-2612-216102.html"
-          }
-        ]
-      }
+      "score": 67.64
     },
     {
       "id": "deutsche-welle-086e518bc9cdde44",
@@ -283,19 +288,29 @@
       "image": "https://static.dw.com/image/79837268_6.jpg",
       "published": "2026-12-07T17:17:00+00:00",
       "category": "Politik",
-      "score": 68.18
+      "score": 67.05
     },
     {
-      "id": "handelsblatt-039a94a7750ef4cf",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Krisendiplomatie: Wadephul mahnt China zu Verantwortung bei Krieg und Handel",
-      "link": "https://www.handelsblatt.com/politik/international/krisendiplomatie-wadephul-mahnt-china-zu-verantwortung-bei-krieg-und-handel/100275536.html",
-      "summary": "Handelsstreit und Kriege: Bundesaußenminister Wadephul hat große Themen auf seiner Agenda beim Besuch in China. An Peking stellt er klare Forderungen.",
-      "image": "https://images.handelsblatt.com/yjyjRemoywKg/cover/900/506/0/0/107/107/0.5/0.5/aussenminister-wadephul-in-china.jpg",
-      "published": "2026-12-07T15:09:44+00:00",
-      "category": "Politik",
-      "score": 66.42
+      "id": "spiegel-e4cf36448b9f4ebe",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Bildung in der Kita: Warum Einrichtungen ihr Personal nicht abbauen sollten",
+      "link": "https://www.spiegel.de/panorama/bildung/bildung-in-der-kita-warum-einrichtungen-ihr-personal-nicht-abbauen-sollten-a-cb8cf4f3-7a7f-49cc-9d56-755221be5d65#ref=rss",
+      "summary": "Die Zahl der Geburten in Deutschland sinkt. Kitas bekommen finanzielle Probleme, es droht Stellenabbau. Expertinnen der Bertelsmann Stiftung rechnen nun vor, warum trotzdem mehr Personal benötigt wird.",
+      "image": "https://cdn.prod.www.spiegel.de/images/90940718-dc4c-4c55-ad24-5f82941ba885_w1200_r1.778_fpx43.32_fpy44.99.jpg",
+      "published": "2026-12-08T05:48:00+01:00",
+      "category": "Technologie",
+      "score": 66.65,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Personal für Bildung: Studie: Kitas könnten von sinkenden Kinderzahlen profitieren",
+            "link": "https://www.handelsblatt.com/politik/deutschland/personal-fuer-bildung-studie-kitas-koennten-von-sinkenden-kinderzahlen-profitieren/100275856.html"
+          }
+        ]
+      }
     }
   ]
 }
