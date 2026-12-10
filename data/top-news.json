@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:47:36.619078+00:00",
+  "generatedAt": "2026-12-10T06:59:17.559841+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,19 +12,14 @@
       "image": "https://images.tagesschau.de/image/02f78990-1bea-4093-a2fd-313396ae55c2/AAABolyKbRI/AAABnSSvrFg/16x9-big/warsh-fed-100.jpg?width=1920",
       "published": "2026-12-09T21:41:45+01:00",
       "category": "Politik",
-      "score": 94.8,
+      "score": 91.63,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Wirtschaft - US-Notenbank Fed erhöht Leitzins zum zweiten Mal in diesem Jahr",
             "link": "https://www.deutschlandfunk.de/us-notenbank-fed-erhoeht-leitzins-zum-zweiten-mal-in-diesem-jahr-106.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "USA – Notenbank: Fed hebt US-Leitzins um 0,25 Prozentpunkte an",
-            "link": "https://www.spiegel.de/wirtschaft/usa-notenbank-fed-hebt-us-leitzins-um-0-25-prozentpunkte-an-a-0cdb9f92-7238-4a8e-89d9-ace3d948e4cc#ref=rss"
           },
           {
             "source": "handelsblatt",
@@ -35,50 +30,92 @@
       }
     },
     {
-      "id": "handelsblatt-3f5d9dbe9852179b",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "+++ Ukraine-Krieg +++: Rubio rechnet nicht mit baldigem Durchbruch bei Ukraine-Gesprächen",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-rubio-rechnet-nicht-mit-baldigem-durchbruch-bei-ukraine-gespraechen/27982126.html",
-      "summary": "Moskau verkündet Sturm auf Saporischschja – erwartet Einnahme +++ Ukraine will Drohnenproduktion 2027 ausweiten +++ Nato: Gespräche über Sicherheitsvereinbarungen für Ukraine +++ Der Newsblog.",
-      "image": "https://images.handelsblatt.com/Px94v4t8TEAq/cover/900/506/0/0/105/104/0.5/0.5/marco-rubio.jpg",
-      "published": "2026-12-10T03:11:00+00:00",
-      "category": "Politik",
-      "score": 83.66
-    },
-    {
-      "id": "spiegel-838f77f282a8b869",
-      "source": "spiegel",
+      "id": "deutschlandfunk-c2028ebbe1b83519",
+      "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "News: Manuela Schwesig kandidiert für SPD-Vorsitz, Ulrich Siegmund bei Ministerpräsidentenkonferenz, Knesset stimmt über neue Regierung ab",
-      "link": "https://www.spiegel.de/politik/deutschland/news-manuela-schwesig-kandidiert-fuer-spd-vorsitz-ulrich-siegmund-bei-ministerpraesidentenkonferenz-knesset-stimmt-ueber-neue-regierung-ab-a-21a212ff-1b3e-4124-999a-43e772ee4a81#ref=rss",
-      "summary": "Manuela Schwesig will SPD-Vorsitzende werden. Ministerpräsidenten und Kanzler treffen erstmals auf den neuen Kollegen von der AfD. Und Israel könnte eine neue Regierung bekommen. Das ist die Lage am Donnerstagmorgen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/85e97a17-553a-4623-94e9-b13ea93c80a1_w1200_r1.778_fpx53.88_fpy44.98.jpg",
-      "published": "2026-12-10T05:36:00+01:00",
+      "title": "Krieg in der Ukraine - Rubio rechnet nicht mit baldigem Durchbruch bei Gesprächen",
+      "link": "https://www.deutschlandfunk.de/rubio-rechnet-nicht-mit-baldigem-durchbruch-bei-gespraechen-102.html",
+      "summary": "US-Außenminister Rubio geht nicht von einem baldigen Ende des Kriegs in der Ukraine durch Verhandlungen aus.",
+      "image": "https://bilder.deutschlandfunk.de/2d/5a/2c/2e/2d5a2c2e-9c72-4a2c-900d-aaaa32807844/marco-rubio-us-aussenminister-104-1920x1920.jpg",
+      "published": "2026-12-10T07:55:51+01:00",
       "category": "Politik",
-      "score": 77.84,
+      "score": 85.95,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "deutschlandfunk",
-            "title": "Nahost - Israel stimmt über neue Regierung unter Eisenkot ab",
-            "link": "https://www.deutschlandfunk.de/israel-stimmt-ueber-neue-regierung-unter-eisenkot-ab-100.html"
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Rubio rechnet nicht mit baldigem Durchbruch bei Ukraine-Gesprächen",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-rubio-rechnet-nicht-mit-baldigem-durchbruch-bei-ukraine-gespraechen/27982126.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-667555e84635da21",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Tote und Verletzte durch Angriffe auf Südrussland",
-      "link": "https://www.deutschlandfunk.de/tote-und-verletzte-durch-angriffe-auf-suedrussland-106.html",
-      "summary": "Bei einem ukrainischen Luftangriff auf die südrussische Stadt Taganrog am Asowschen Meer sind nach Behördenangaben mindestens acht Menschen getötet worden.",
-      "image": "https://bilder.deutschlandfunk.de/11/2c/04/41/112c0441-3c3e-4f8e-bfac-b5ccb7ccdb04/taganrog-russland-rakete-100-1280x1280.jpg",
-      "published": "2026-12-10T05:33:00+01:00",
+      "id": "tagesschau-09afde3ac97e832e",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
+      "summary": "Premier Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meier. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/d7c72d40-c5eb-40df-a121-a415a1ce91bc/AAABol4hIaA/AAABnSSvrFg/16x9-big/eisenkot-netanjahu-104.jpg?width=1920",
+      "published": "2026-12-10T05:05:59+01:00",
       "category": "Politik",
-      "score": 77.8
+      "score": 78.95,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Israel - Knesset stimmt über neue Regierung unter Eisenkot ab",
+            "link": "https://www.deutschlandfunk.de/knesset-stimmt-ueber-neue-regierung-unter-eisenkot-ab-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-12fd43a8f7123748",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Organspende: Patientenschützer nennen Widerspruchs-Beschluss Pseudosieg",
+      "link": "https://www.spiegel.de/politik/deutschland/organspende-patientenschuetzer-nennen-widerspruchs-beschluss-pseudosieg-a-33c31851-6fa6-41d7-a550-3c4853c4ead8#ref=rss",
+      "summary": "Wer nicht explizit widerspricht, ist künftig automatisch Organspender: So hat es nun der Bundestag beschlossen. Doch Patientenschützer warnen vor der Widerspruchsregel – und erwarten nur marginale Effekte.",
+      "image": "https://cdn.prod.www.spiegel.de/images/a75eb122-eada-4e64-8b8f-c6a364806a72_w1200_r1.778_fpx49_fpy51.jpg",
+      "published": "2026-12-10T07:29:00+01:00",
+      "category": "Politik",
+      "score": 77.58,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Regeländerung beschlossen: Patientenschützer nennt Organspende-Beschluss „Pseudosieg“",
+            "link": "https://www.handelsblatt.com/politik/deutschland/regelaenderung-beschlossen-patientenschuetzer-nennt-organspende-beschluss-pseudosieg/100276565.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-86f2a29e8d60437c",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "US-Leitzins: Fed erhöht trotz Druck von Donald Trump die Zinsen",
+      "link": "https://www.spiegel.de/wirtschaft/us-leitzins-fed-erhoeht-trotz-druck-von-donald-trump-die-zinsen-a-a878b2d2-c7ad-4006-9e22-9d62ce0580d6#ref=rss",
+      "summary": "Die US-Notenbank hat die Zinsen erhöht und will im kommenden Jahr noch zweimal nachlegen. Zuvor hatte US-Präsident Trump auf eine Senkung gedrängt. Für die Notenbanker ein »Zeichen der Machtlosigkeit«.",
+      "image": "https://cdn.prod.www.spiegel.de/images/6ac12958-9b74-4b2a-9ed6-6eae5d12a570_w1200_r1.778_fpx76_fpy31.jpg",
+      "published": "2026-12-09T23:05:00+01:00",
+      "category": "Politik",
+      "score": 76.47,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Morning Briefing Podcast: SPD: Manuela Schwesig will Chefin werden / Geldpolitik: Fed erhöht Leitzins trotz Trumps Einspruch",
+            "link": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-spd-manuela-schwesig-will-chefin-werden---geldpolitik-fed-erhoeht-leitzins-trotz-trumps-einspruch/100276600.html"
+          }
+        ]
+      }
     },
     {
       "id": "handelsblatt-f06400b8d2d47f84",
@@ -90,7 +127,7 @@
       "image": "https://images.handelsblatt.com/o5oHmhia4wzJ/cover/900/506/0/0/107/106/0.5/0.5/ministerpraesidentenwahl-sachsen-anhalt.jpg",
       "published": "2026-12-10T03:00:29+00:00",
       "category": "Politik",
-      "score": 75.51,
+      "score": 73.68,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -98,28 +135,6 @@
             "source": "deutsche-welle",
             "title": "Siegmund wird erster AfD-Ministerpräsident in Deutschland",
             "link": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-93db787e8818eb91",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will  Rundfunkstaatsverträge kündigen +",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-      "summary": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".[ mehr ]",
-      "image": "https://images.tagesschau.de/image/701bfea8-5b1d-46a0-b60f-f8d0e755d104/AAABokDRP7g/AAABnSSvrFg/16x9-big/afd-logo-194.jpg?width=1920",
-      "published": "2026-12-09T22:27:33+01:00",
-      "category": "Politik",
-      "score": 72.89,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutsche-welle",
-            "title": "AfD-Regierung in Sachsen-Anhalt: Wie radikal ist sie?",
-            "link": "https://www.dw.com/de/afd-regierung-in-sachsen-anhalt-wie-radikal-ist-sie/a-80178644?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
@@ -134,7 +149,7 @@
       "image": "https://images.tagesschau.de/image/64327f64-15f4-4e48-a999-8cf27be0ba6e/AAABolx6A-4/AAABnSSvrFg/16x9-big/sendungsbild-1840604.jpg?width=1920",
       "published": "2026-12-09T22:12:25+01:00",
       "category": "Nachrichten",
-      "score": 72.48,
+      "score": 72.63,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -159,45 +174,55 @@
       "link": "https://www.deutschlandfunk.de/verband-sachsen-anhalts-schulen-drohen-durch-lehrer-abwanderung-nach-siegmund-wahl-noch-groessere-pe-100.html",
       "summary": "Nach dem Regierungswechsel in Sachsen-Anhalt droht dem Bildungssystem des Bundeslandes laut dem Deutschen Lehrerverband ein noch größerer Personalengpass.",
       "image": "https://bilder.deutschlandfunk.de/75/60/f1/80/7560f180-c858-4ca6-a30c-da9bf7703b00/stefan-duell-lehrerverband-100-1920x1920.jpg",
-      "published": "2026-12-10T05:33:00+01:00",
+      "published": "2026-12-10T07:55:51+01:00",
       "category": "Politik",
-      "score": 69.8
+      "score": 69.95
     },
     {
-      "id": "deutschlandfunk-26da148631a5b760",
+      "id": "deutschlandfunk-628971eac819b8d0",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Berlin - Bundestag stimmt für die Einführung der Widerspruchsregelung bei der Organspende",
-      "link": "https://www.deutschlandfunk.de/bundestag-stimmt-fuer-die-einfuehrung-der-widerspruchsregelung-bei-der-organspende-110.html",
-      "summary": "Der Bundestag hat für die Einführung der Widerspruchsregelung bei der Organspende gestimmt. Eine Mehrheit von 355 Abgeordneten stimmte nach dritter Lesung für einen fraktionsübergreifenden Gesetzentwurf. 211 stimmten dagegen. Ziel ist es, die Zahl der Spender-Organe zu erhöhen. Das neue Gesetz soll ab 2030 in Kraft treten.",
-      "image": "https://bilder.deutschlandfunk.de/FI/LE/_7/1b/FILE_71bacfb2a42c1724a6a94bfe55138fd2/34036844-jpg-100-768x768.jpg",
-      "published": "2026-12-10T05:33:00+01:00",
+      "title": "Ökostromförderung - Bundestag entscheidet über Reiches (CDU) umstrittene Energiereformen",
+      "link": "https://www.deutschlandfunk.de/bundestag-entscheidet-ueber-reiches-cdu-umstrittene-energiereformen-100.html",
+      "summary": "Der Bundestag will heute eine umstrittene Reform der Ökostromförderung beschließen.",
+      "image": "https://bilder.deutschlandfunk.de/b8/ff/c4/8d/b8ffc48d-4956-494b-a285-fbeb4dc79bb0/katherina-reiche-108-1920x1920.jpg",
+      "published": "2026-12-10T07:55:51+01:00",
       "category": "Politik",
-      "score": 69.8
+      "score": 69.95
     },
     {
-      "id": "handelsblatt-4e5aa5a4e9ca3e65",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Made in Berlin: Weniger Fachkräfte, weniger Wohlstand? Was eine AfD-Landesregierung für unsere Wirtschaft bedeutet",
-      "link": "https://www.handelsblatt.com/audio/made-in-berlin-podcast/weniger-fachkraefte-weniger-wohlstand-was-eine-afd-landesregierung-fuer-unsere-wirtschaft-bedeutet/100276593.html",
-      "summary": "Mit Ulrich Siegmund wurde zum ersten Mal ein AfD-Politiker zum Ministerpräsidenten eines Bundeslandes gewählt. Kanzler Merz spricht von einer Zäsur. Doch was bedeutet die Wahl für den Standort Deutschland?",
-      "image": "https://images.handelsblatt.com/F1ftqWBMje8Y/cover/900/506/0/0/394/394/0.5/0.5/made-in-berlin-podcast-cover.jpg",
-      "published": "2026-12-10T04:00:00+00:00",
-      "category": "Politik",
-      "score": 68.34
-    },
-    {
-      "id": "spiegel-b13fd45751df68ae",
+      "id": "spiegel-a40119cd8cb8eea4",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Rekordsumme für US-Militär – Trump-Pläne gestrichen",
-      "link": "https://www.spiegel.de/ausland/rekordsumme-fuer-us-militaer-trump-plaene-gestrichen-a-366defaf-c208-4dba-81a8-3563820ae7dc#ref=rss",
-      "summary": "US-Repräsentantenhaus und Senat planen im kommenden Jahr Rekordausgaben von 1,15 Billionen Dollar fürs Pentagon. Bei Donald Trump dürften die Vorschläge nicht gut ankommen: Zwei seiner Lieblingsprojekte haben es nicht in den Gesetzentwurf geschafft.",
-      "image": "https://cdn.prod.www.spiegel.de/images/f8eeab5a-147e-47d8-9853-ffcd61a6771d_w1200_r1.778_fpx34.62_fpy50.jpg",
-      "published": "2026-12-10T03:32:00+01:00",
+      "title": "Nvidia: Jensen Huang erhält nach Affären nur noch ein Dollar Jahresgehalt",
+      "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-jensen-huang-erhaelt-nach-affaeren-nur-noch-ein-dollar-jahresgehalt-a-014528c0-5a42-495e-95fc-c02352acb9d5#ref=rss",
+      "summary": "Jensen Huang ist nach mehreren Affären zwar zurück an der Nvidia-Spitze. Im kommenden Jahr soll er aber kaum Gehalt, keine neuen Aktienzuteilungen und keine Boni bekommen. Er wird es wohl verschmerzen können.",
+      "image": "https://cdn.prod.www.spiegel.de/images/569dcb5c-e7b8-455a-a921-81accbdf412e_w1200_r1.778_fpx38_fpy62.jpg",
+      "published": "2026-12-10T01:20:00+01:00",
+      "category": "Wirtschaft",
+      "score": 69.3,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "golem",
+            "title": "Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen US-Dollar",
+            "link": "https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "handelsblatt-0037ce31c8a51b34",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Ende einer politischen Ära?: Israel vor möglichem Machtwechsel: Was jetzt wichtig ist",
+      "link": "https://www.handelsblatt.com/politik/international/ende-einer-politischen-aera-israel-vor-moeglichem-machtwechsel-was-jetzt-wichtig-ist/100276581.html",
+      "summary": "Nach Jahren an der Macht könnte für Benjamin Netanjahu heute der letzte Tag als israelischer Ministerpräsident anbrechen. Doch die von Gadi Eisenkot angestrebte Machtübernahme ist noch nicht sicher.",
+      "image": "https://images.handelsblatt.com/s28n95zT0rfa/cover/900/506/0/0/107/106/0.5/0.5/regierungsbildung-in-israel.jpg",
+      "published": "2026-12-10T05:24:04+00:00",
       "category": "Politik",
-      "score": 68.12
+      "score": 67.68
     },
     {
       "id": "deutsche-welle-ac176271f518695b",
@@ -209,7 +234,7 @@
       "image": "https://static.dw.com/image/80135088_6.jpg",
       "published": "2026-12-09T14:30:00+00:00",
       "category": "Politik",
-      "score": 65.09
+      "score": 63.26
     },
     {
       "id": "golem-eec32e3b5611ed98",
@@ -221,7 +246,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216184&amp;page=1&amp;ts=1796820721",
       "published": "2026-12-09T13:52:01+01:00",
       "category": "Politik",
-      "score": 62.73
+      "score": 60.9
     },
     {
       "id": "deutsche-welle-19d83d1551cf5348",
@@ -233,7 +258,7 @@
       "image": "https://static.dw.com/image/44591224_6.jpg",
       "published": "2026-12-09T19:24:00+00:00",
       "category": "Politik",
-      "score": 61.17
+      "score": 59.34
     },
     {
       "id": "golem-4c0572c1f55acecb",
@@ -245,7 +270,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216138&amp;page=1&amp;ts=1796814002",
       "published": "2026-12-09T12:00:02+01:00",
       "category": "Politik",
-      "score": 61.17
+      "score": 59.34
     }
   ]
 }
