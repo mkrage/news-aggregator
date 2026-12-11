@@ -1,35 +1,101 @@
 {
-  "generatedAt": "2026-12-11T00:24:39.033012+00:00",
+  "generatedAt": "2026-12-11T10:40:32.615682+00:00",
   "count": 15,
   "articles": [
     {
-      "id": "tagesschau-9ed25fa86c05a4a0",
+      "id": "spiegel-3155a8a70d203816",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel: Neue Regierung eröffnet Chancen für deutschen Kurswechsel",
+      "link": "https://www.spiegel.de/ausland/israel-neue-regierung-eroeffnet-chancen-fuer-deutschen-kurswechsel-a-7c13e397-723c-4b4b-ac2e-a174be36e2ba#ref=rss",
+      "summary": "Während des Gazakriegs verfolgt die deutsche Politik einen Schlingerkurs gegenüber Israel. Nun hat die Bundesregierung die Möglichkeit, Fehler der Vergangenheit zu korrigieren.",
+      "image": "https://cdn.prod.www.spiegel.de/images/81f146c1-3b7f-472a-8647-2f49dccb246e_w1200_r1.778_fpx50_fpy63.jpg",
+      "published": "2026-12-11T09:19:00+01:00",
+      "category": "Politik",
+      "score": 84.03
+    },
+    {
+      "id": "tagesschau-c6f822d8b8c1a1a9",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
-      "link": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
-      "summary": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef und bisherige Oppositionsführer löst damit Benjamin Netanjahu als Premierminister ab.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/52e3ed6a-5873-4db6-aff5-b22dfaade16e/AAABomGwCTk/AAABnSSvrFg/16x9-big/eisenkot-vertrauensfrage-100.jpg?width=1920",
-      "published": "2026-12-11T01:12:56+01:00",
+      "title": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+      "summary": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/9515f520-e0a6-49e1-acc3-1cf623d0121d/AAABomOZiD8/AAABnSSvrFg/16x9-big/israel-1430.jpg?width=1920",
+      "published": "2026-12-11T05:15:44+01:00",
       "category": "Politik",
-      "score": 86.84,
+      "score": 83.35,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Israel: Netanjahu abgelöst: Eisenkot ist neuer Ministerpräsident",
+            "link": "https://www.handelsblatt.com/video/politik/israel-netanjahu-abgeloest-eisenkot-ist-neuer-ministerpraesident/100277045.html"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Israels neue Regierung: Fünf Parteien, fünf politische Welten",
+            "link": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-5fd9cdb31295952a",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Gesellschaft für deutsche Sprache - Wort des Jahres ist \"Anpassungskrise\"",
+      "link": "https://www.deutschlandfunk.de/wort-des-jahres-ist-anpassungskrise-102.html",
+      "summary": "Das Wort des Jahres ist \"Anpassungskrise\".",
+      "image": "https://bilder.deutschlandfunk.de/bb/b4/d9/39/bbb4d939-cb25-4c30-80ce-23d30de8191a/wort-des-jahres-gesellschaft-fuer-deutsche-sprache-anpassungskrise-joch-baer-100-1920x1920.jpg",
+      "published": "2026-12-11T11:20:21+01:00",
+      "category": "Nachrichten",
+      "score": 79.4,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "»Anpassungskrise« ist das Wort des Jahres",
+            "link": "https://www.spiegel.de/kultur/anpassungskrise-ist-das-wort-des-jahres-a-bb570bda-64c1-4ee0-a845-09b70c5b81df#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Sprache: „Anpassungskrise“ ist „Wort des Jahres“ 2026",
+            "link": "https://www.handelsblatt.com/politik/deutschland/sprache-anpassungskrise-ist-wort-des-jahres-2026/100277036.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-2c5833f5dff9caa5",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
+      "summary": "Der CDU-Bundesvorstand hat den Parteiausschluss des früheren Thüringer CDU-Landeschefs Mohring beschlossen. Mohring ist seit dieser Woche Mitglied der AfD-Minderheitsregierung in Sachsen-Anhalt. Nun befasst sich ein Parteigericht mit dem Fall.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/757e1f73-fcba-4cdf-acb2-dd7573923062/AAABolZSeUo/AAABnSSvrFg/16x9-big/mike-mohring-208.jpg?width=1920",
+      "published": "2026-12-11T10:53:53+01:00",
+      "category": "Politik",
+      "score": 78.72,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab",
-            "link": "https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-104.html"
+            "title": "Posten unter der AfD-Regierung in Sachsen-Anhalt - CDU-Vorstand für Parteiausschluss von Mike Mohring",
+            "link": "https://www.deutschlandfunk.de/cdu-vorstand-fuer-parteiausschluss-von-mike-mohring-100.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "Mike Mohring: CDU-Vorstand stimmt für Parteiausschluss",
+            "link": "https://www.spiegel.de/politik/mike-mohring-cdu-vorstand-stimmt-fuer-parteiausschluss-a-992d9dab-2eb8-4c19-a9f0-2b98fdfe9790#ref=rss"
           },
           {
             "source": "handelsblatt",
-            "title": "Machtwechsel in Israel: Regierungschefs aus aller Welt gratulieren Eisenkot",
-            "link": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-regierungschefs-aus-aller-welt-gratulieren-eisenkot/100276917.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Eisenkot bereitet Machtübernahme in Israel vor",
-            "link": "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530?maca=de-rss-de-all-1119-rdf"
+            "title": "+++ Bundespolitik +++: CDU-Bundesvorstand beschließt Parteiausschluss von Mike Mohring",
+            "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cdu-entzieht-mike-mohring-die-mitgliedsrechte/100137034.html"
           }
         ]
       }
@@ -44,228 +110,177 @@
       "image": "https://images.tagesschau.de/image/4a3583a2-9625-4fae-a17d-7cdaec283b1f/AAABomDuhgM/AAABnSSvrFg/16x9-big/nobelpreis-hegemann-100.jpg?width=1920",
       "published": "2026-12-10T19:26:09+01:00",
       "category": "Politik",
-      "score": 82.03,
+      "score": 78.72,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Stockholm/Oslo - Nobelpreise für Literatur und Wissenschaftskategorien vergeben - Völkerrechtlerin Pillay mit Friedensnobelpreis geehrt",
             "link": "https://www.deutschlandfunk.de/nobelpreise-fuer-literatur-und-wissenschaftskategorien-vergeben-voelkerrechtlerin-pillay-mit-frieden-104.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Nobelpreis-Verleihung: Nobelpreise in Stockholm und Oslo verliehen",
-            "link": "https://www.handelsblatt.com/technik/forschung-innovation/nobelpreis-verleihung-nobelpreise-in-stockholm-und-oslo-verliehen/100276875.html"
           }
         ]
       }
     },
     {
-      "id": "spiegel-2d4228dbf8509a99",
-      "source": "spiegel",
+      "id": "deutschlandfunk-a233b925a41f4a17",
+      "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Peter Altmaier: Früherer Wirtschaftsminister sieht Deutschland nach Siegmund-Wahl in einer »Staatskrise«",
-      "link": "https://www.spiegel.de/politik/peter-altmaier-frueherer-wirtschaftsminister-sieht-deutschland-nach-siegmund-wahl-in-einer-staatskrise-a-567a2011-241c-45c4-afe8-45c92a94f930#ref=rss",
-      "summary": "Mit der Wahl in Magdeburg ist aus Sicht von Peter Altmaier »schwerer Schaden« für das Ansehen Sachsen-Anhalts und Deutschlands entstanden. Die demokratische Mitte könne »scheitern«.",
-      "image": "https://cdn.prod.www.spiegel.de/images/ab8ff146-4ef6-43c6-8e01-90f2a910dff4_w1200_r1.778_fpx56_fpy42.jpg",
-      "published": "2026-12-10T20:04:00+01:00",
+      "title": "Ukraine - Tote und Verletzte nach Angriffen auf Kiew und Dnipro",
+      "link": "https://www.deutschlandfunk.de/tote-und-verletzte-nach-angriffen-auf-kiew-und-dnipro-102.html",
+      "summary": "Die Ukraine berichtet über neue russische Luftangriffe.",
+      "image": "https://bilder.deutschlandfunk.de/67/80/65/c2/678065c2-4712-4df2-bf2b-4004e033ca59/ukraine-russland-krieg-angriff-raketen-drohnen-dnipro-106-1280x1280.jpg",
+      "published": "2026-12-11T11:20:21+01:00",
       "category": "Politik",
-      "score": 81.55,
+      "score": 77.88,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "Interview: Peter Altmaier zur Siegmund-Wahl: „Ich fürchte, wir müssen heute von einer Staatskrise sprechen“",
-            "link": "https://www.handelsblatt.com/politik/deutschland/interview-die-mitte-ist-nicht-gescheitert-aber-sie-kann-scheitern/100276453.html"
+            "title": "+++ Ukraine-Krieg +++: Finnland schränkt Luftraum über Finnischem Meerbusen ein",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-finnland-schraenkt-luftraum-ueber-finnischem-meerbusen-ein/27982126.html"
           }
         ]
       }
     },
     {
-      "id": "spiegel-28683771ef59acc0",
+      "id": "deutschlandfunk-38a289a060e40a83",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nahost - Eisenkot löst Netanjahu als israelischer Ministerpräsident ab",
+      "link": "https://www.deutschlandfunk.de/eisenkot-loest-netanjahu-als-israelischer-ministerpraesident-ab-104.html",
+      "summary": "Der frühere israelische Militärchef Eisenkot ist neuer Ministerpräsident des Landes. In einer Abstimmung im Parlament in Jerusalem votierten 58 Abgeordnete für und 50 gegen seine Koalition. Kurz darauf wurde er vereidigt.",
+      "image": "https://bilder.deutschlandfunk.de/82/9b/f8/be/829bf8be-e772-473d-be85-153ac1f68c85/israel-eiskot-vereidigung-100-1920x1920.jpg",
+      "published": "2026-12-11T11:20:21+01:00",
+      "category": "Politik",
+      "score": 77.72,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "+++ Iran-Krieg +++: Netanjahu ruft zu Protest gegen neue israelische Regierung auf",
+            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-netanjahu-ruft-zu-protest-gegen-neue-israelische-regierung-auf/100136895.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-9fbc94a4bf6c00bb",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "USA - Repräsentantenhaus dringt auf Ende des Iran-Kriegs",
+      "link": "https://www.deutschlandfunk.de/repraesentantenhaus-dringt-auf-ende-des-iran-kriegs-100.html",
+      "summary": "Das US-Repräsentantenhaus hat Präsident Trump erneut zu einem Ende des Iran-Kriegs aufgerufen.",
+      "image": "https://bilder.deutschlandfunk.de/60/d1/a4/10/60d1a410-682b-4c97-b0ec-835af37b9898/capitol-washington-kongress-usa-100-1920x1920.jpg",
+      "published": "2026-12-11T11:20:21+01:00",
+      "category": "Politik",
+      "score": 77.72
+    },
+    {
+      "id": "spiegel-cc0b230606ed3b7c",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Israel: Eisenkot wird nach Knesset-Abstimmung neuer Ministerpräsident",
-      "link": "https://www.spiegel.de/ausland/israel-eisenkot-wird-nach-knesset-abstimmung-neuer-ministerpraesident-a-bbb87718-9ff0-46f9-ae03-61e9fec50384#ref=rss",
-      "summary": "In der Vertrauensabstimmung über eine neue Regierung hat Gadi Eisenkot das Parlament hinter sich und wird neuer Ministerpräsident. Es bedeutet das vorläufige Ende der Ära Netanyahu.",
-      "image": "https://cdn.prod.www.spiegel.de/images/fdb5a5ba-1e55-4ae5-8614-d43762aaf13d_w1200_r1.778_fpx45.98_fpy44.96.jpg",
-      "published": "2026-12-10T21:16:00+01:00",
+      "title": "Ukraine: Was Friedrich Merz von Donald Trump noch erwarten kann",
+      "link": "https://www.spiegel.de/politik/deutschland/ukraine-was-friedrich-merz-von-donald-trump-noch-erwarten-kann-a-2369f7ce-04e2-4f95-9944-bdc0cfaf75fc#ref=rss",
+      "summary": "Vor dem G20-Gipfel in Florida kann es sich der Kanzler nicht leisten, die Amerikaner bei den Ukraineverhandlungen zu verprellen. Dabei gibt es an deren Diplomatie große Zweifel.",
+      "image": "https://cdn.prod.www.spiegel.de/images/8016bf4b-83c1-4252-a96d-9843308c7bf6_w1200_r1.778_fpx35_fpy51.jpg",
+      "published": "2026-12-11T09:24:00+01:00",
       "category": "Politik",
-      "score": 75.28,
+      "score": 76.1
+    },
+    {
+      "id": "spiegel-bc363c543f2e2b43",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel: Gadi Eisenkot will »neues Kapitel aufschlagen«, telefoniert mit Donald Trump",
+      "link": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-will-neues-kapitel-aufschlagen-telefoniert-mit-donald-trump-a-cdf7c5a5-d358-4f32-8d9e-db711417fda6#ref=rss",
+      "summary": "Israels Ministerpräsident Gadi Eisenkot hat einen Neustart für Israel angekündigt. Er wolle »Wunden heilen« und das Kapitel der Spaltung abschließen, auch in der internationalen Zusammenarbeit.",
+      "image": "https://cdn.prod.www.spiegel.de/images/2bf381b9-406e-4b72-a5ef-821bd219f719_w1200_r1.778_fpx50_fpy48.jpg",
+      "published": "2026-12-11T07:27:00+01:00",
+      "category": "Politik",
+      "score": 74.48
+    },
+    {
+      "id": "handelsblatt-0f42bc4de212add2",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Deep Read: „Wir kämpfen von Monat zu Monat“ – warum Deutschlands älteste Familienbäckerei ans Aufgeben denkt",
+      "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/familienunternehmen-gegen-billigbroetchen-fuer-19-cent-kann-ich-nicht-mithalten/100270533.html",
+      "summary": "Stefan Krauß führt den „Bäcker Adl“ in 14. Generation. Seit August steht er allein in der Backstube, der Umsatz sinkt – so wie bei vielen Handwerksbäckern. Gibt es noch Hoffnung für sie?",
+      "image": "https://images.handelsblatt.com/6DPQ9Pkn1NcF/cover/900/506/0/0/0/0/0.5/0.5/wir-kaempfen-von-monat-zu-monat-warum-deutschlands-aelteste-familienbaeckerei-ans-aufgeben-denkt.jpg",
+      "published": "2026-12-11T09:14:00+00:00",
+      "category": "Wirtschaft",
+      "score": 67.8,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "deutsche-welle",
-            "title": "Israels neue Regierung: Fünf Parteien, fünf politische Welten",
-            "link": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
+            "title": "Menschenrechte in Deutschland: Es steht viel auf dem Spiel",
+            "link": "https://www.dw.com/de/menschenrechte-in-deutschland-es-steht-viel-auf-dem-spiel/a-80193264?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
     },
     {
-      "id": "handelsblatt-74ea1ef3f1febc0d",
+      "id": "handelsblatt-b90bc374b67bcf4c",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Trump Watch: Vance rüstet sich für Präsidentschaftswahlen – die Trump-News der Woche",
-      "link": "https://www.handelsblatt.com/audio/trump-watch-podcast/trump-watch-vance-ruestet-sich-fuer-praesidentschaftswahlen-us-regierung-ringt-um-haushalt-die-trump-news-der-woche/100276891.html",
-      "summary": "Der Vizepräsident positioniert sich bewusst als Sozialpolitiker. Die demokratische Abgeordnete Alexandria Ocasio-Cortez (AOC) entscheidet sich gegen die Präsidentschaftswahlen und für eine Senatskandidatur.",
-      "image": "https://images.handelsblatt.com/hBbfA12DRxk5/cover/1440/810/0/0/315/315/0.5/0.5/.jpg",
-      "published": "2026-12-10T21:38:57+00:00",
+      "title": "Stellantis: Warum der Jeep Avenger als Hybrid die bessere Wahl ist",
+      "link": "https://www.handelsblatt.com/mobilitaet/motor/stellantis-warum-der-jeep-avenger-als-hybrid-die-bessere-wahl-ist/100277018.html",
+      "summary": "Der kleine Jeep ist auch rein elektrisch zu haben. Doch das rechnet sich nur mit Prämie. Wer sich für den Hybrid entscheidet, kann bis zu 10.000 Euro sparen.",
+      "image": "https://images.handelsblatt.com/I9oM7idvam4S/cover/900/506/20/479/319/482/0.5/0.5/jeep-avenger.jpg",
+      "published": "2026-12-11T08:40:48+00:00",
       "category": "Politik",
-      "score": 74.7
+      "score": 67.34
     },
     {
-      "id": "tagesschau-2ea7ccbca023672e",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
-      "summary": "EU-Kommissionspräsidentin Ursula von der Leyen will nach eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen. Für eine dritte Amtszeit stehe sie nicht zur Verfügung, sagt sie jetzt. Also wäre 2029 Schluss.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/a2d40e90-34c9-4221-a31b-2142743e7bd7/AAABomF5oes/AAABnSSvrFg/16x9-big/von-der-leyen-764.jpg?width=1920",
-      "published": "2026-12-10T21:43:01+01:00",
-      "category": "Technologie",
-      "score": 74.35,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "EU-Kommissionspräsidentin - Ursula von der Leyen strebt keine dritte Amtszeit an",
-            "link": "https://www.deutschlandfunk.de/ursula-von-der-leyen-strebt-keine-dritte-amtszeit-an-104.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Ursula von der Leyen: Keine dritte Amtszeit als EU-Kommissionspräsidentin",
-            "link": "https://www.spiegel.de/politik/ursula-von-der-leyen-keine-dritte-amtszeit-als-eu-kommissionspraesidentin-a-759749c0-ab77-432a-9130-785930b0e5a3#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "EU: Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
-            "link": "https://www.handelsblatt.com/politik/international/eu-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren/100276902.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-ae413c5651582410",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Wladimir Putin: TV-Show im Faktencheck - so redet er sich den Ukrainekrieg schön",
-      "link": "https://www.spiegel.de/ausland/wladimir-putin-tv-show-im-faktencheck-so-redet-er-sich-den-ukrainekrieg-schoen-a-eab02148-28ee-4e8d-b715-14d7e44134dc#ref=rss",
-      "summary": "Russlands Machthaber Wladimir Putin beantwortete stundenlang handverlesene Fragen von Bürgern und Journalisten. Der SPIEGEL ordnet seine wichtigsten Aussagen ein.",
-      "image": "https://cdn.prod.www.spiegel.de/images/db74fe8a-7b42-47ed-a814-d85cbfbb23c3_w1200_r1.778_fpx50.66_fpy49.99.jpg",
-      "published": "2026-12-10T19:27:00+01:00",
-      "category": "Politik",
-      "score": 73.03
-    },
-    {
-      "id": "handelsblatt-08bb4109008f7c04",
+      "id": "handelsblatt-82ac5c43f9738a10",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Extrarunde für Neubaupläne: Audi-Werk in den USA – VW will vor Weihnachten entscheiden",
-      "link": "https://www.handelsblatt.com/politik/deutschland/extrarunde-fuer-neubauplaene-audi-werk-in-den-usa-vw-will-vor-weihnachten-entscheiden/100276862.html",
-      "summary": "Unter dem Jubel seiner Anhänger hat US-Präsident Trump im Wahlkampf den Bau einer neuen Audi-Fabrik angekündigt. Mittendrin: Vorstandschef Döllner. Nun verzögert sich die Entscheidung in Wolfsburg.",
-      "image": "https://images.handelsblatt.com/w80e38qTZGN1/cover/900/506/0/0/107/106/0.5/0.5/volkswagen.jpg",
-      "published": "2026-12-10T17:12:08+00:00",
-      "category": "Politik",
-      "score": 70.99
-    },
-    {
-      "id": "deutschlandfunk-90dc185c4b505ba5",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Pflegeversicherung - Bundestag stimmt über Pflegereform ab",
-      "link": "https://www.deutschlandfunk.de/bundestag-stimmt-ueber-pflegereform-ab-100.html",
-      "summary": "Der Bundestag entscheidet heute über eine Reform der Pflegeversicherung.",
-      "image": "https://bilder.deutschlandfunk.de/9c/ac/04/b7/9cac04b7-3f99-4685-9007-02dbf3441715/pflege-haeusliche-zuhause-angehoerige-100-1920x1920.jpg",
-      "published": "2026-12-10T23:26:00+01:00",
-      "category": "Politik",
-      "score": 68.35
-    },
-    {
-      "id": "deutschlandfunk-a07a390e5d8e0930",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "\"Time\"-Magazin - Anthropic-Chef Dario Amodei zur Person des Jahres gekürt",
-      "link": "https://www.deutschlandfunk.de/anthropic-chef-dario-amodei-zur-person-des-jahres-gekuert-104.html",
-      "summary": "Das US-Magazin \"Time\" hat den Chef des KI-Unternehmens Anthropic, Dario Amodei, zur Person des Jahres gekürt.",
-      "image": "https://bilder.deutschlandfunk.de/f5/56/2b/1a/f5562b1a-6a8e-4703-9843-212c201e2afd/dario-amodei-100-1920x1920.jpg",
-      "published": "2026-12-10T23:26:00+01:00",
+      "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
+      "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-wie-wohlhabend-sind-sie-im-deutschland-vergleich/100149729.html",
+      "summary": "Trotz Inflation zeigen aktuelle Daten, dass die Vermögen in Deutschland gewachsen sind. Der Handelsblatt-Rechner zeigt Ihnen, wo Sie im Vergleich zur deutschen Bevölkerung stehen.",
+      "image": "https://images.handelsblatt.com/tUuJ1cQ1c0yn/cover/900/506/0/0/0/0/0.5/0.5/reichtumsrechner.jpg",
+      "published": "2026-12-11T08:25:00+00:00",
       "category": "Wirtschaft",
-      "score": 68.35,
+      "score": 67.12
+    },
+    {
+      "id": "heise-7836968fcd3ac683",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten",
+      "link": "https://www.heise.de/news/NASA-Voyager-1-sendet-dank-Notizen-aus-dem-Jahr-1981-wieder-Daten-11556994.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Bevor sich die Weltraumsonde Voyager 1 über einen Lichttag von der Erde entfernt hat, hat sie aufgehört, Daten zur Erde zu schicken. Jetzt klappt das wieder.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/4/3/1LD-Voyager-One-Light-Day-Social-Graphics_Shine-Bright--Web-Hero-copy_2-thumbnail-20999f7a68f32064.jpeg",
+      "published": "2026-12-11T07:52:00+01:00",
+      "category": "Technologie",
+      "score": 65.05,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "spiegel",
-            "title": "Dario Amodei: »Time«-Magazin kürt Anthropic-Chef als »Person des Jahres«",
-            "link": "https://www.spiegel.de/netzwelt/dario-amodei-time-magazin-kuert-anthropic-chef-als-person-des-jahres-a-198d957c-0916-42f2-88f9-994a8a502cae#ref=rss"
+            "source": "golem",
+            "title": "Raumsonde: Voyager 1 funkt wieder Daten zur Erde",
+            "link": "https://www.golem.de/news/raumsonde-voyager-1-funkt-wieder-daten-zur-erde-2612-216269.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-fd582108752cfefa",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Bundestag - Reform der Ökostromförderung und Netzpaket sowie neues Baurecht gebilligt",
-      "link": "https://www.deutschlandfunk.de/reform-der-oekostromfoerderung-und-netzpaket-sowie-neues-baurecht-gebilligt-102.html",
-      "summary": "Der Bundestag hat die ‌Reform der ⁠Ökostromförderung beschlossen. ⁠Die Koalition ⁠aus ⁠Union ⁠und SPD hatte die ursprünglichen ⁠Pläne von ⁠Wirtschaftsministerin ‌Reiche nach monatelangem Streit deutlich abgeschwächt.",
-      "image": "https://bilder.deutschlandfunk.de/47/8e/e0/c8/478ee0c8-afb2-434a-896a-8ff8083bf1e9/offshore-windpark-108-1920x1920.jpg",
-      "published": "2026-12-10T23:26:00+01:00",
-      "category": "Politik",
-      "score": 68.35
-    },
-    {
-      "id": "handelsblatt-51e58a55ed7bb9aa",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ministerpräsidentenkonferenz: Kein Weihnachtsfrieden für Siegmund auf der Berliner Bühne",
-      "link": "https://www.handelsblatt.com/politik/deutschland/ministerpraesidentenkonferenz-kein-weihnachtsfrieden-fuer-siegmund-auf-der-berliner-buehne/100276631.html",
-      "summary": "Zwei Tage nach seiner Wahl tritt der AfD-Regierungschef erstmals auf der Berliner Bühne auf. Vor Beginn der Ministerpräsidentenkonferenz inszeniert er sich - und stößt auf viel Ablehnung.",
-      "image": "https://images.handelsblatt.com/UVy8vt2oswNa/cover/900/506/0/0/107/106/0.5/0.5/ministerpraesidentenkonferenz.jpg",
-      "published": "2026-12-10T20:55:57+00:00",
-      "category": "Politik",
-      "score": 66.1
-    },
-    {
-      "id": "deutsche-welle-358aa3026671713f",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "AfD in Sachsen-Anhalt: Wie setzt das die Bundesregierung unter Druck?",
-      "link": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf",
-      "summary": "Die Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt erschüttert auch die Regierungskoalition in Berlin. Ministerpräsident Siegmund kam zum ersten Treffen mit seinen Länderkollegen nach Berlin.",
-      "image": "https://static.dw.com/image/80192839_6.jpg",
-      "published": "2026-12-10T18:58:00+00:00",
-      "category": "Politik",
-      "score": 64.46
-    },
-    {
-      "id": "deutsche-welle-aa9fa99c5b252c86",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Fed stemmt sich mit Zinserhöhung gegen Forderungen Trumps",
-      "link": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf",
-      "summary": "Während der US-Präsident gegen die Zentralbank austeilt, zeigen ihm die Entscheider der Fed nur die kalte Schulter. Auch in Kanada fürchten die Währungshüter eine sich verfestigende Inflation.",
-      "image": "https://static.dw.com/image/79297575_6.jpg",
-      "published": "2026-12-10T08:46:00+00:00",
-      "category": "Politik",
-      "score": 63.96
-    },
-    {
-      "id": "heise-ea969525d1c506f8",
+      "id": "heise-d83474826f081887",
       "source": "heise",
       "sourceWeight": 0.9,
-      "title": "Studie: Abschwächung des Golfstroms wird nur Teile Europas im Klimawandel kühlen",
-      "link": "https://www.heise.de/news/Studie-Abschwaechung-des-Golfstroms-wird-nur-Teile-Europas-im-Klimawandel-kuehlen-11556222.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "summary": "Wegen des Golfstroms ist es in Europa mild, er schwächt sich aber ab. Das reicht nicht, um die Folgen der Klimaerwärmung auf dem Kontinent auszugleichen.",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/5/0/original-2729c12fe951304b.jpeg",
-      "published": "2026-12-10T18:18:00+01:00",
-      "category": "Wissenschaft",
-      "score": 60.07
+      "title": "Proton veröffentlicht quelloffenen KI-Programmieragenten Lumo Code",
+      "link": "https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Proton erweitert sein KI-Angebot mit Lumo Code und der Lumo API. Die Ankündigung folgt auf eine Kontroverse um die Sicherheitskultur des Unternehmens.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/1/1/3/Proton-Lumo-Code-a870b8002598d095.png",
+      "published": "2026-12-11T11:30:00+01:00",
+      "category": "Wirtschaft",
+      "score": 60.85
     }
   ]
 }
