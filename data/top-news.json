@@ -1,19 +1,7 @@
 {
-  "generatedAt": "2026-12-17T10:38:52.960122+00:00",
+  "generatedAt": "2026-12-17T15:54:46.159694+00:00",
   "count": 15,
   "articles": [
-    {
-      "id": "handelsblatt-b96dd441856c2967",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Schulden: Bund will 2027 Rekordsumme bei Investoren einsammeln",
-      "link": "https://www.handelsblatt.com/politik/deutschland/schulden-bund-will-2027-rekordsumme-bei-investoren-einsammeln/100278611.html",
-      "summary": "Die geplanten Milliardenausgaben im Haushalt sorgen für einen Rekord bei der Schuldenaufnahme. Alte Höchststände aus Corona-Pandemie und Ukraine-Krieg werden noch übertroffen.",
-      "image": "https://images.handelsblatt.com/Fc0C-UWg2awt/cover/900/506/0/0/107/107/0.5/0.5/staatsfinanzen.jpg",
-      "published": "2026-12-17T10:13:15+00:00",
-      "category": "Politik",
-      "score": 92.64
-    },
     {
       "id": "tagesschau-b77d13dae812782f",
       "source": "tagesschau",
@@ -24,130 +12,88 @@
       "image": "https://images.tagesschau.de/image/a3c49117-8dea-4cab-a7b2-9b19befe60da/AAABoeoVFew/AAABnSSvrFg/16x9-big/trump-5448.jpg?width=1920",
       "published": "2026-12-17T10:55:24+01:00",
       "category": "Politik",
-      "score": 89.48,
+      "score": 86.96,
       "coverage": {
-        "sourceCount": 5,
+        "sourceCount": 4,
         "others": [
+          {
+            "source": "spiegel",
+            "title": "US-Repräsentantenhaus überstimmt Trumps Epstein-Veto",
+            "link": "https://www.spiegel.de/ausland/us-repraesentantenhaus-ueberstimmt-trumps-epstein-veto-a-a2669059-bd16-49d2-ab38-49ff660b9288#ref=rss"
+          },
           {
             "source": "deutschlandfunk",
             "title": "USA - Präsident Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
             "link": "https://www.deutschlandfunk.de/praesident-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein-100.html"
           },
           {
-            "source": "spiegel",
-            "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-            "link": "https://www.spiegel.de/ausland/trump-legt-veto-gegen-gesetz-zu-freigabe-weiterer-epstein-akten-ein-a-7d31dbb6-2aa7-4d01-9b84-acf6854a9fc4#ref=rss"
-          },
-          {
             "source": "deutsche-welle",
-            "title": "Trump legt Veto gegen Epstein-Gesetz ein",
-            "link": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-rdf"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "USA: Trump stoppt Freigabe weiterer Epstein-Akten",
-            "link": "https://www.handelsblatt.com/video/politik/usa-trump-stoppt-freigabe-weiterer-epstein-akten/100278571.html"
+            "title": "US-Repräsentantenhaus überstimmt Trumps Epstein-Veto",
+            "link": "https://www.dw.com/de/us-repräsentantenhaus-überstimmt-trumps-epstein-veto/a-80247769?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
     },
     {
-      "id": "spiegel-72bbae591f1c5ffa",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Russlands Angriffskrieg: EU will Beitrittsverhandlungen mit Ukraine entscheidend voranbringen",
-      "link": "https://www.spiegel.de/ausland/russlands-angriffskrieg-eu-will-beitrittsverhandlungen-mit-ukraine-entscheidend-voranbringen-a-f9517751-8922-4993-a908-c1ba46101d4d#ref=rss",
-      "summary": "Trotz Kritik wegen schleppender Reformen spricht sich der EU-Gipfel für ein Ankurbeln der Beitrittsverhandlungen mit der Ukraine aus. Das gilt als klares Bekenntnis. Die Ukraine peilt einen Abschluss bis Ende 2028 an.",
-      "image": "https://cdn.prod.www.spiegel.de/images/a6124134-46a0-461b-ba1f-f314687166a2_w1200_r1.778_fpx33.34_fpy50.jpg",
-      "published": "2026-12-17T11:23:00+01:00",
-      "category": "Politik",
-      "score": 85.78,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Selenskyj: Trump steht auf Russlands Seite",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-trump-steht-auf-russlands-seite/27982126.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-61f9f4e1196a0b31",
+      "id": "tagesschau-320bb0f81a1d8f66",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
-      "link": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-      "summary": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro .[ mehr ]",
-      "image": "https://images.tagesschau.de/image/a6ddbe4a-ce6d-4b63-ab4b-c5957fb5e1e0/AAABooLgfOs/AAABnSSvrFg/16x9-big/eu-gipfel-678.jpg?width=1920",
-      "published": "2026-12-17T06:35:21+01:00",
-      "category": "Politik",
-      "score": 78.9,
+      "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
+      "summary": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/41951011-cb4e-41b2-810a-6d6c8ee243c3/AAABooLyyPI/AAABnSSvrFg/16x9-big/ezb-580.jpg?width=1920",
+      "published": "2026-12-17T15:40:59+01:00",
+      "category": "Wirtschaft",
+      "score": 83.53,
       "coverage": {
-        "sourceCount": 2,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Treffen in Brüssel - EU will Beitrittsverhandlungen mit Ukraine voranbringen",
-            "link": "https://www.deutschlandfunk.de/eu-will-beitrittsverhandlungen-mit-ukraine-voranbringen-100.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-781536c19ded9272",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
-      "summary": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/b24bab9e-795f-4f01-8160-a17c2b74f501/AAABooNNsPQ/AAABnSSvrFg/16x9-big/scheuer-294.jpg?width=1920",
-      "published": "2026-12-17T11:07:42+01:00",
-      "category": "Politik",
-      "score": 78.9,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage zur Bewährungsstrafe verurteilt",
-            "link": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-zur-bewaehrungsstrafe-verurteilt-104.html"
+            "title": "Finanzen - EZB hebt Leitzins auf 2,75 Prozent an",
+            "link": "https://www.deutschlandfunk.de/ezb-hebt-leitzins-auf-2-75-prozent-an-100.html"
           },
           {
             "source": "spiegel",
-            "title": "Andreas Scheuer: Ex-Verkehrsminister in Mautprozess verurteilt",
-            "link": "https://www.spiegel.de/panorama/justiz/andreas-scheuer-ex-verkehrsminister-in-mautprozess-zu-bewaehrungsstrafe-verurteilt-a-3857cba0-378d-46ba-b7fb-a94bc3535d3a#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Maut-Prozess: Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-            "link": "https://www.handelsblatt.com/politik/deutschland/maut-prozess-scheuer-wegen-falschaussage-verurteilt/100278288.html"
+            "title": "Inflation in Europa: Zentralbank EZB hebt Leitzins auf 2,75 Prozent an",
+            "link": "https://www.spiegel.de/wirtschaft/inflation-in-europa-zentralbank-ezb-hebt-leitzins-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-5fb78b729c6ae153",
+      "id": "tagesschau-57fbe99ffd3e8acd",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
+      "link": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
+      "summary": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/c2e7cd77-8ab2-4f7d-b054-8eec60fec1ab/AAABooNS5ws/AAABnSSvrFg/16x9-big/lutnick-108.jpg?width=1920",
+      "published": "2026-12-17T13:21:23+01:00",
+      "category": "Politik",
+      "score": 78.73,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "US-Börsen: US-Börsen öffnen im Plus – Nvidia-Aktie legt deutlich zu",
+            "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-oeffnen-im-plus-nvidia-aktie-legt-deutlich-zu/100278631.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-023ea1b78fe85426",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Nahost - Peace Now: Israel treibt Siedlungsbau im Westjordanland voran",
-      "link": "https://www.deutschlandfunk.de/peace-now-israel-treibt-siedlungsbau-im-westjordanland-voran-100.html",
-      "summary": "In Israel wirft die Nichtregierungsorganisation Peace Now der neuen Regierung vor, am Siedlungsbau im besetzten Westjordanland festzuhalten.",
-      "image": "https://bilder.deutschlandfunk.de/f9/fa/71/e3/f9fa71e3-bc71-4a18-9ff8-8c9c40d80110/siedlungsbau-westjordanland-100-1920x1920.jpg",
-      "published": "2026-12-17T11:31:40+01:00",
+      "title": "Ukraine-Krieg - Tote und Verletzte bei russischen Angriffen",
+      "link": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-russischen-angriffen-132.html",
+      "summary": "Bei ​russischen Angriffen in der Ukraine sind in den vergangenen 24 Stunden nach Angaben örtlicher Behörden mindestens acht Menschen getötet worden.",
+      "image": "https://bilder.deutschlandfunk.de/30/b7/19/e2/30b719e2-377f-47b9-8c69-64d3eacfb7e3/ukraine-saporischschja-russischer-angriff-104-1920x1920.jpg",
+      "published": "2026-12-17T16:44:20+01:00",
       "category": "Politik",
-      "score": 77.9,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Iran-Krieg +++: Eisenkot plant Treffen mit Trump",
-            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-eisenkot-plant-treffen-mit-trump/100136895.html"
-          }
-        ]
-      }
+      "score": 77.86
     },
     {
       "id": "deutschlandfunk-827c32d3f0826fde",
@@ -157,21 +103,67 @@
       "link": "https://www.deutschlandfunk.de/neue-regeln-fuer-kurzzeitmiete-und-moebliertes-wohnen-100.html",
       "summary": "Für Indexmieten, Kurzzeitvermietungen und möbliertes Wohnen gelten bald neue Regeln. Der Bundestag beschloss gesetzliche Änderungen, die Mieter schützen sollen. Dazu gehört eine Deckelung von Indexmieten, also von Mieten, die entsprechend der Inflation erhöht werden.",
       "image": "https://bilder.deutschlandfunk.de/FI/LE/_2/9c/FILE_29c3cec17393816cbb3eaa58e7038e6b/mietvertrag-jpg-102-768x768.jpg",
-      "published": "2026-12-17T11:31:40+01:00",
+      "published": "2026-12-17T16:44:20+01:00",
       "category": "Politik",
-      "score": 77.9
+      "score": 77.86
     },
     {
-      "id": "spiegel-a20761128d777baf",
+      "id": "spiegel-3632127852c6393f",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Wladimir Klitschko im Kinder-Interview über Krieg und Stärke",
-      "link": "https://www.spiegel.de/deinspiegel/wladimir-klitschko-im-kinder-interview-ueber-krieg-und-staerke-a-7107d088-23c3-46c3-95cc-2ccddf28fe34#ref=rss",
-      "summary": "Wladimir Klitschko war einer der besten Boxer der Welt. Mit Hannah, 14 Jahre alt, und Louise, 13, sprach der Ukrainer über ­seine Karriere, übers Starksein und über den Krieg in seiner Heimat.",
-      "image": "https://cdn.prod.www.spiegel.de/images/bd17e9d8-ea6b-4be2-bfde-a6d65257773f_w1200_r1.778_fpx50_fpy52.jpg",
-      "published": "2026-12-17T05:49:00+01:00",
+      "title": "Israel und Deutschland schließen Milliarden-Rüstungsdeal",
+      "link": "https://www.spiegel.de/politik/deutschland/israel-und-deutschland-schliessen-milliarden-ruestungsdeal-a-dded17cd-8177-401a-afdd-79da99ba23f0#ref=rss",
+      "summary": "Die Bundeswehr soll Präzisionsraketen erhalten, zudem ist eine gemeinsame Produktion in Deutschland geplant: Israel und Deutschland haben einen Rüstungsdeal über rund 4,3 Milliarden Euro besiegelt. Er besteht aus zwei Teilen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/500f375c-1c41-484c-a75d-4b9d5ef9e1d4_w1200_r1.778_fpx30_fpy54.99.jpg",
+      "published": "2026-12-17T16:24:00+01:00",
       "category": "Politik",
-      "score": 73.14
+      "score": 77.57,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Rüstungskooperation: Israel: Milliarden-Rüstungsdeal mit Deutschland",
+            "link": "https://www.handelsblatt.com/politik/international/ruestungskooperation-israel-milliarden-ruestungsdeal-mit-deutschland/100278712.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "handelsblatt-3c922a046bb54870",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Passives Einkommen: Diese fünf ETFs steigern seit 2021 jedes Jahr ihre Ausschüttungen",
+      "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-welche-etfs-jedes-jahr-ihre-ausschuettungen-steigern-01/100266886.html",
+      "summary": "Dividenden bescheren Aktionären ein Zusatzeinkommen. Das Handelsblatt hat deshalb nach ETFs gesucht, die ihre Ausschüttungen seit der Coronakrise Jahr für Jahr gesteigert haben.",
+      "image": "https://images.handelsblatt.com/rBs2PJeT4gWE/cover/900/506/0/0/313/312/0.5/0.5/regelmaessige-auszahlungen-im-besten-fall-konnten-anleger-mit-ausschuettenden-etfs-in-den-vergangenen-jahren-eine-gesamtrendite-von-knapp-164-prozent-erzielen..jpg",
+      "published": "2026-12-17T15:44:00+00:00",
+      "category": "Wirtschaft",
+      "score": 76.85
+    },
+    {
+      "id": "spiegel-fa4791b371c75ffd",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Manuela Schwesig: Neue SPD-Vorsitzende soll Kanzlerkandidatin werden",
+      "link": "https://www.spiegel.de/politik/deutschland/manuela-schwesig-neue-spd-vorsitzende-soll-kanzlerkandidatin-werden-a-eab19353-7d47-4c57-b3de-66e55ffb99fa#ref=rss",
+      "summary": "Die SPD bekommt nicht nur eine neue Vorsitzende, sondern auch eine potenzielle Kanzlerkandidatin. Doch das allein wird für einen Erfolg bei der Bundestagswahl nicht reichen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/fd74ccae-4eab-440d-9cf7-17d79f11836f_w1200_r1.778_fpx44.94_fpy50.jpg",
+      "published": "2026-12-17T13:59:00+01:00",
+      "category": "Politik",
+      "score": 75.56
+    },
+    {
+      "id": "handelsblatt-6482c2839b8e0e06",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
+      "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-sind-sie-reich-oder-nicht-dieser-rechner-zeigt-es-ihnen-01/100149729.html",
+      "summary": "Trotz Inflation zeigen aktuelle Daten, dass die Vermögen in Deutschland gewachsen sind. Der Handelsblatt-Rechner zeigt Ihnen, wo Sie im Vergleich zur deutschen Bevölkerung stehen.",
+      "image": "https://images.handelsblatt.com/tUuJ1cQ1c0yn/cover/900/506/0/0/0/0/0.5/0.5/reichtumsrechner.jpg",
+      "published": "2026-12-17T15:25:00+00:00",
+      "category": "Wirtschaft",
+      "score": 68.59
     },
     {
       "id": "golem-3227fe45fe2f06c3",
@@ -183,31 +175,55 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216474&amp;page=1&amp;ts=1797490082",
       "published": "2026-12-17T07:48:02+01:00",
       "category": "Politik",
-      "score": 72.79
+      "score": 68.41
     },
     {
-      "id": "deutschlandfunk-29c5ef1b2185e060",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Bundeswehr - Reservistenverband lobt geplantes Reservestärkungsgesetz",
-      "link": "https://www.deutschlandfunk.de/reservistenverband-lobt-geplantes-reservestaerkungsgesetz-100.html",
-      "summary": "Der Bundestag stimmt heute abschließend über das Reservestärkungsgesetz ab. Der Entwurf sieht für die Landes- und Bündnisverteidigung insgesamt 460.000 einsatzfähige Soldaten vor, darunter mindestens 200.000 Reservisten. Lob kommt vom Verband der Reservisten der Deutschen Bundeswehr.",
-      "image": "https://bilder.deutschlandfunk.de/10/df/f4/c9/10dff4c9-5a6a-40df-8187-8a99cfc0903d/bundeswehr-reservist-soldaten-soldat-100-1920x1920.jpg",
-      "published": "2026-12-17T11:31:40+01:00",
-      "category": "Politik",
-      "score": 69.9
-    },
-    {
-      "id": "handelsblatt-9dd8cbf5728e22d0",
-      "source": "handelsblatt",
+      "id": "heise-a1abe81778da2e25",
+      "source": "heise",
       "sourceWeight": 0.9,
-      "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
-      "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-sind-sie-reich-oder-nicht-dieser-rechner-zeigt-es-ihnen/100149729.html",
-      "summary": "Trotz Inflation zeigen aktuelle Daten, dass die Vermögen in Deutschland gewachsen sind. Der Handelsblatt-Rechner zeigt Ihnen, wo Sie im Vergleich zur deutschen Bevölkerung stehen.",
-      "image": "https://images.handelsblatt.com/tUuJ1cQ1c0yn/cover/900/506/0/0/0/0/0.5/0.5/reichtumsrechner.jpg",
-      "published": "2026-12-17T09:46:00+00:00",
-      "category": "Wirtschaft",
-      "score": 68.27
+      "title": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
+      "link": "https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so – doch die Gretchenfrage folgt erst noch.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/9/6/shutterstock_1039172032_overlay_kommentar-7a51c709b9bc1786.jpeg",
+      "published": "2026-12-17T15:58:00+01:00",
+      "category": "Politik",
+      "score": 68.21
+    },
+    {
+      "id": "heise-ce0eb2f2ab0a4011",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
+      "link": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/2/shutterstock_2393083399-27ec51378f09bb05.jpeg",
+      "published": "2026-12-17T14:33:00+01:00",
+      "category": "Politik",
+      "score": 67.03
+    },
+    {
+      "id": "deutsche-welle-e98269dc4b530128",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Philippinen: Vizepräsidentin Duterte des Amtes enthoben",
+      "link": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf",
+      "summary": "Die Tochter von Ex-Präsident Rodrigo Duterte muss damit ihren großen Traum begraben: Sie wollte 2028 bei der Wahl antreten und wie ihr Vater das höchste Staatsamt erringen.",
+      "image": "https://static.dw.com/image/80075315_6.jpg",
+      "published": "2026-12-17T11:29:00+00:00",
+      "category": "Politik",
+      "score": 65.31
+    },
+    {
+      "id": "netzpolitik-77fd5e960f21aa74",
+      "source": "netzpolitik",
+      "sourceWeight": 0.75,
+      "title": "Nach jahrelangem Patt: Bruno Gencarelli wird neuer EU-Datenschutzbeauftragter",
+      "link": "https://netzpolitik.org/2026/nach-jahrelangem-patt-bruno-gencarelli-wird-neuer-eu-datenschutzbeauftragter/",
+      "summary": "Fast zwei Jahre später als geplant hat die EU einen neuen Datenschutzbeauftragten. Der Kandidatenwahl gingen Bedenken voraus, dass der neue nicht unabhängig genug sein werde. Darüber gibt es allerdings unterschiedliche Ansichten. Bruno Gencarelli 2016 beim Lisbon Council. (Archivbild) – CC-BY-NC-ND 4.0 : Lisbon Council Nach mehr als zwei Jahren Patt haben sich Rat und Parlament am Mittwoch doch auf den Kandidaten Bruno Gencarelli als neuen Datenschutzbeauftragten der EU (EDSB) geeinigt . Der Rat hatte in der Vergangenheit für den als kritisch geltenden Amtsinhaber Wojciech Wiewiórowski gestimmt. Bruno Gencarelli war schon seit November 2024 als Kandidat für das Amt vorgeschlagen worden. Der Italiener arbeitet derzeit noch in der Generaldirektion Justiz und Verbraucher der EU-Kommission. Genau deshalb hatte es von Anfang an Widerstand gegen Gencarelli gegeben. Zahlreiche Universitätsprofessor:innen und Datenschützer:innen aus unterschiedlichen Ländern hatten damals in in einem offenen Brief kritisiert, dass Gencarelli jahrelang bei der EU-Kommission gearbeitet habe. Also ausgerechnet bei der Institution, die er in Zukunft beaufsichtigen muss. …",
+      "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/bruno-gencarelli-e1797510376714.jpg",
+      "published": "2026-12-17T14:27:02+00:00",
+      "category": "Politik",
+      "score": 64.78
     },
     {
       "id": "deutsche-welle-7c212f8d73591594",
@@ -219,53 +235,7 @@
       "image": "https://static.dw.com/image/80225282_6.jpg",
       "published": "2026-12-17T09:38:00+00:00",
       "category": "Politik",
-      "score": 68.15
-    },
-    {
-      "id": "deutsche-welle-0e65d729fac18f61",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Trump vertieft Zerwürfnis mit Selenskyj nach G20-Gipfel",
-      "link": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf",
-      "summary": "Auch wenn in der Abschlusserklärung kein Wort dazu steht: Der Ukraine-Krieg hat die Beratungen der führenden Industriestaaten bestimmt. US-Präsident Trump nutzte die Gelegenheit, den Druck auf Kyjiw weiter zu erhöhen.",
-      "image": "https://static.dw.com/image/80225912_6.jpg",
-      "published": "2026-12-16T12:23:00+00:00",
-      "category": "Politik",
-      "score": 66.45
-    },
-    {
-      "id": "golem-de209aa6b23cdd5b",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "1047 Games: Splitgate-Entwickler verabschiedet sich vom Live-Service-Modell",
-      "link": "https://www.golem.de/news/1047-games-splitgate-entwickler-verabschiedet-sich-vom-live-service-modell-2612-216488.html",
-      "summary": "Nach einer beinahe existenzbedrohenden Krise setzt das Entwicklerstudio 1047 Games künftig auf Peer-to-Peer statt Live Service. ( Spiele , P2P )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216488&amp;page=1&amp;ts=1797502262",
-      "published": "2026-12-17T11:11:02+01:00",
-      "category": "Technologie",
-      "score": 64.61
-    },
-    {
-      "id": "heise-48b83e80c8fd39a0",
-      "source": "heise",
-      "sourceWeight": 0.9,
-      "title": "Klassisches Outlook bleibt bis mindestens 2035",
-      "link": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "summary": "Seit längerem drängelt Microsoft Kunden zum „neuen Outlook“, das alle Daten in die Cloud verfrachtet. Nun folgt die Kehrtwende.",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/8/5/2025-06-06-Startmenue-Neues-Outlook-6eab508278aff605.jpeg",
-      "published": "2026-12-16T13:59:00+01:00",
-      "category": "Technologie",
-      "score": 63.72,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "golem",
-            "title": "Microsoft 365: Outlook Classic darf bis 2035 bleiben",
-            "link": "https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html"
-          }
-        ]
-      }
+      "score": 63.77
     }
   ]
 }
