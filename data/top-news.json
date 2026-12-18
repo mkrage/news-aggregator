@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:55:10.714781+00:00",
+  "generatedAt": "2026-12-18T23:12:52.961085+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,14 +12,14 @@
       "image": "https://images.tagesschau.de/image/c50f13a5-0f70-4ed9-80ff-db5c97c76b81/AAABooo7aYM/AAABnSSvrFg/16x9-big/aigner-176.jpg?width=1920",
       "published": "2026-12-18T19:53:05+01:00",
       "category": "Politik",
-      "score": 85.99,
+      "score": 86.85,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Schreiben an Bundestagspräsidentin Klöckner - CDU, CSU, SPD und Grünen schlagen Ilse Aigner offiziell für Amt der Bundespräsidentin vor",
-            "link": "https://www.deutschlandfunk.de/cdu-csu-spd-und-gruenen-schlagen-ilse-aigner-offiziell-fuer-amt-der-bundespraesidentin-vor-100.html"
+            "link": "https://www.deutschlandfunk.de/cdu-csu-spd-und-gruenen-schlagen-ilse-aigner-offiziell-fuer-amt-der-bundespraesidentin-vor-106.html"
           },
           {
             "source": "spiegel",
@@ -35,6 +35,57 @@
       }
     },
     {
+      "id": "tagesschau-0e10089267ddad8d",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+      "summary": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/0099c397-531d-4841-8df1-529a22ccee96/AAABooh6EXQ/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2266.jpg?width=1920",
+      "published": "2026-12-18T10:14:17+01:00",
+      "category": "Politik",
+      "score": 83.53,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
+            "link": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-108.html"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Russland meldet neuen Angriff der Ukraine auf Krim-Brücke",
+            "link": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "handelsblatt-ff532c6eddb19fe6",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
+      "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
+      "summary": "Wadephul berät mit Schlüsselstaaten über sichere Handelsschifffahrt +++ Eisenkot sieht kein Ende des Militäreinsatzes in Gaza +++ Israel: Rüstungsdeal mit Deutschland +++ Der Newsblog.",
+      "image": "https://images.handelsblatt.com/3gH4Sj7m-pE8/cover/900/506/1556/89/0/1465/0.5/0.5/us-secretary-of-commerce-howard-lutnick-l-listens-as-us-secretary-of-state-marco-rubio-speaks-duri.jpg",
+      "published": "2026-12-18T19:00:00+00:00",
+      "category": "Politik",
+      "score": 81.49
+    },
+    {
+      "id": "deutschlandfunk-95e88cd99fa5d75d",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
+      "link": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-104.html",
+      "summary": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
+      "image": "https://bilder.deutschlandfunk.de/4e/53/c8/7d/4e53c87d-155f-4c68-8573-3ae6a1acf18d/soldaten-russland-100-1920x1920.jpg",
+      "published": "2026-12-19T00:01:52+01:00",
+      "category": "Politik",
+      "score": 77.85
+    },
+    {
       "id": "tagesschau-dcdb11c0070d6404",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -44,15 +95,10 @@
       "image": "https://images.tagesschau.de/image/b1b01980-9c97-43ca-85cf-10bfa949305c/AAABooiDs3o/AAABnSSvrFg/16x9-big/trump-5496.jpg?width=1920",
       "published": "2026-12-18T10:39:20+01:00",
       "category": "Politik",
-      "score": 85.99,
+      "score": 77.5,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Washington - Auch US-Senat überstimmt Trumps Veto zu Epstein-Gesetz",
-            "link": "https://www.deutschlandfunk.de/auch-us-senat-ueberstimmt-trumps-veto-zu-epstein-gesetz-100.html"
-          },
           {
             "source": "deutsche-welle",
             "title": "Trumps Veto gekippt: Was nun mit den Epstein-Files passiert",
@@ -67,72 +113,6 @@
       }
     },
     {
-      "id": "tagesschau-0e10089267ddad8d",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
-      "summary": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/0099c397-531d-4841-8df1-529a22ccee96/AAABooh6EXQ/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2266.jpg?width=1920",
-      "published": "2026-12-18T10:14:17+01:00",
-      "category": "Politik",
-      "score": 82.67,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
-            "link": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-100.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Russland meldet neuen Angriff der Ukraine auf Krim-Brücke",
-            "link": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-69a3735cf389d7f6",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
-      "summary": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/82ae20f8-7cac-45b3-9164-047e05758e94/AAABookaHDk/AAABnSSvrFg/16x9-big/rechenzentrum-232.jpg?width=1920",
-      "published": "2026-12-18T13:21:59+01:00",
-      "category": "Politik",
-      "score": 82.67,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Internet - Bundestag beschließt Speicherpflicht für IP-Adressen",
-            "link": "https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html"
-          },
-          {
-            "source": "netzpolitik",
-            "title": "Vorratsdatenspeicherung: Bundestag beschließt drei Monate Speicherfrist",
-            "link": "https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-71819c93ed573362",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
-      "link": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-100.html",
-      "summary": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
-      "image": "https://bilder.deutschlandfunk.de/4e/53/c8/7d/4e53c87d-155f-4c68-8573-3ae6a1acf18d/soldaten-russland-100-1920x1920.jpg",
-      "published": "2026-12-18T22:42:32+01:00",
-      "category": "Politik",
-      "score": 76.99
-    },
-    {
       "id": "golem-846482d6ad65b3d3",
       "source": "golem",
       "sourceWeight": 0.85,
@@ -142,7 +122,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216562&amp;page=1&amp;ts=1797611882",
       "published": "2026-12-18T17:38:02+01:00",
       "category": "Politik",
-      "score": 70.76
+      "score": 70.52
     },
     {
       "id": "spiegel-92ac7642b75d9702",
@@ -154,7 +134,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/0fb372c3-843d-4dc6-a445-e7c34c92f75c_w1200_r1.778_fpx28.09_fpy49.93.png",
       "published": "2026-12-18T18:15:00+01:00",
       "category": "Nachrichten",
-      "score": 70.28,
+      "score": 70.03,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -162,6 +142,28 @@
             "source": "handelsblatt",
             "title": "Bundesrat: Länder stimmen für Kommission, die AfD-Verbotsverfahren prüfen soll",
             "link": "https://www.handelsblatt.com/video/politik/bundesrat-laender-stimmen-fuer-kommission-die-afd-verbotsverfahren-pruefen-soll/100279043.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-f8d03ea0d66592db",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen",
+      "link": "https://www.deutschlandfunk.de/sachsen-anhalts-afd-regierung-will-afd-einstufung-als-rechtsextremistisch-pruefen-lassen-102.html",
+      "summary": "In Sachsen-Anhalt will die neue Landesregierung innerhalb der nächsten zwei Wochen entscheiden, ob die Einstufung des AfD-Landesverbands als rechtsextremistisch aufgehoben wird.",
+      "image": "https://bilder.deutschlandfunk.de/4d/38/9b/18/4d389b18-00ea-45fb-9083-edec598db4d0/siegmund-afd-bundesrat-100-1920x1920.jpg",
+      "published": "2026-12-19T00:01:52+01:00",
+      "category": "Politik",
+      "score": 69.85,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund",
+            "link": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss"
           }
         ]
       }
@@ -176,7 +178,7 @@
       "image": "https://images.handelsblatt.com/ICqN35GH-aBq/cover/900/506/0/0/107/106/0.5/0.5/us-praesident-trump.jpg",
       "published": "2026-12-18T14:09:23+00:00",
       "category": "Politik",
-      "score": 69.7
+      "score": 69.45
     },
     {
       "id": "spiegel-e300a4de37d37012",
@@ -188,63 +190,31 @@
       "image": "https://cdn.prod.www.spiegel.de/images/525bf3ef-3298-487e-a1b9-56aa048b160b_w1200_r1.778_fpx49.35_fpy50.jpg",
       "published": "2026-12-18T23:22:00+01:00",
       "category": "Politik",
-      "score": 69.54
+      "score": 69.29
     },
     {
-      "id": "spiegel-8da1e9d83baad3d4",
+      "id": "spiegel-2fb70b642794df7d",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
-      "link": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss",
-      "summary": "Die Regierung von Sébastien Lecornu hat die letzten Misstrauensvoten überstanden. Damit ist der Sparhaushalt für das hoch verschuldete Frankreich noch vor dem Jahreswechsel verabschiedet – auch dank Zugeständnissen an die Rechtspopulisten.",
-      "image": "https://cdn.prod.www.spiegel.de/images/83ab4a8b-f19e-4694-ac8c-131248fc8ce4_w1200_r1.778_fpx42_fpy33.jpg",
-      "published": "2026-12-18T23:17:00+01:00",
+      "title": "Robert Habeck: »Trump und Putin - Holy Shit, das war doch gar nicht vorgesehen«",
+      "link": "https://www.spiegel.de/politik/robert-habeck-trump-und-putin-holy-shit-das-war-doch-gar-nicht-vorgesehen-a-22dfe88a-195b-458c-a8da-ebe9c373bcf7#ref=rss",
+      "summary": "Die Autokraten dieser Welt brechen mit den Spielregeln. Unsere Hosts sprechen mit dem früheren Vizekanzler Robert Habeck über das Versagen Deutschlands in der neuen Weltordnung.",
+      "image": "https://cdn.prod.www.spiegel.de/images/02f8367b-68f3-46fc-9f14-1a6754ed82f1_w1200_r1.778_fpx53_fpy41.jpg",
+      "published": "2026-12-18T21:30:00+01:00",
       "category": "Politik",
-      "score": 69.47,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Nach überstandenen Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
-            "link": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-100.html"
-          }
-        ]
-      }
+      "score": 67.74
     },
     {
-      "id": "deutschlandfunk-105e35a52d9fb5f5",
+      "id": "deutschlandfunk-47424611b2f96ed5",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Berlin - Acht Außenminister beraten über sichere Handelsschifffahrt",
-      "link": "https://www.deutschlandfunk.de/acht-aussenminister-beraten-ueber-sichere-handelsschifffahrt-100.html",
-      "summary": "Bundesaußenminister Wadephul empfängt am Nachmittag in Berlin Amtskollegen aus sieben Partnerstaaten zu Beratungen über eine sichere Handelsschifffahrt.",
-      "image": "https://bilder.deutschlandfunk.de/4b/f8/f3/85/4bf8f385-e322-4100-beac-4be7647a4720/bundesaussenminister-wadephul-102-1920x1920.jpg",
-      "published": "2026-12-18T22:42:32+01:00",
-      "category": "Politik",
-      "score": 68.99,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
-            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-10a20ab75f124664",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Jerusalem - Erneut Zusammenstöße zwischen Regierungsgegnern und Polizei in Israel",
-      "link": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-zwischen-regierungsgegnern-und-polizei-in-israel-100.html",
-      "summary": "In Israel ist es bei Protesten gegen die neue Regierung von Ministerpräsident Eisenkot erneut zu Ausschreitungen gekommen.",
-      "image": "https://bilder.deutschlandfunk.de/7c/7b/cf/fc/7c7bcffc-bdba-40ae-a197-552726df1603/israel-ausschreitungen-102-1920x1920.jpg",
-      "published": "2026-12-18T22:42:32+01:00",
-      "category": "Politik",
-      "score": 68.99
+      "title": "\"Interview der Woche\" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg",
+      "link": "https://www.deutschlandfunk.de/ischinger-fuer-geschlossene-reaktion-auf-russischen-schattenkrieg-106.html",
+      "summary": "Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im \"Interview der Woche\" des Deutschlandfunks vor einer möglichen Eskalation des russischen Schattenkrieges. Dieser berge erhebliche Risiken, meinte er mit Blick auf Desinformation, Sabotage und Drohnenangriffe.",
+      "image": "https://bilder.deutschlandfunk.de/5c/f9/fc/f1/5cf9fcf1-711d-454d-b2b5-db7fb6974331/wolfgang-ischinger-104-1920x1920.jpg",
+      "published": "2026-12-19T00:01:52+01:00",
+      "category": "Nachrichten",
+      "score": 66.85
     },
     {
       "id": "netzpolitik-1581535ed7a3ffbf",
@@ -256,19 +226,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/1984-strassenszene-scaled-e1797593411688.jpg",
       "published": "2026-12-18T12:52:35+00:00",
       "category": "Politik",
-      "score": 65.63
-    },
-    {
-      "id": "handelsblatt-e399d1a9e1a7dbaa",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Versorgungssicherheit: Union fordert Finanzminister Klingbeil zum Handeln auf: Könnte Uniper Gas-Krise verhindern?",
-      "link": "https://www.handelsblatt.com/politik/deutschland/energie-cdu-fordert-klingbeil-zum-handeln-gegen-gas-krise-auf/100278508.html",
-      "summary": "Geht im Winter das Gas aus? Wirtschaftsministerin Reiche steht in der Kritik. Jetzt sagen manche: Auch Finanzminister Klingbeil könnte helfen, tut es aber nicht.",
-      "image": "https://images.handelsblatt.com/eC-rzw1yBvOw/cover/900/506/514/419/282/665/0.5/0.5/lars-klingbeil-spd.jpg",
-      "published": "2026-12-18T18:11:00+00:00",
-      "category": "Politik",
-      "score": 65.05
+      "score": 65.38
     },
     {
       "id": "deutsche-welle-567e78963765a9fe",
@@ -280,7 +238,19 @@
       "image": "https://static.dw.com/image/75001273_6.jpg",
       "published": "2026-12-18T08:01:00+00:00",
       "category": "Politik",
-      "score": 64.58
+      "score": 64.33
+    },
+    {
+      "id": "deutsche-welle-c646ebb23d664459",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Zwischen Trump und Xi: Wie nachhaltig ist Asiens Aufstieg?",
+      "link": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-all-1119-rdf",
+      "summary": "Der Handelskonflikt zwischen den USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen. Zugleich gestaltet sich die Weltwirtschaft im Spannungsfeld der rivalisierenden Großmächte neu.",
+      "image": "https://static.dw.com/image/80236991_6.jpg",
+      "published": "2026-12-18T13:51:00+00:00",
+      "category": "Politik",
+      "score": 61.2
     }
   ]
 }
