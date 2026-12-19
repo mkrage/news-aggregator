@@ -1,7 +1,417 @@
 {
-  "generatedAt": "2026-12-18T23:12:52.961085+00:00",
-  "count": 234,
+  "generatedAt": "2026-12-19T02:22:40.870813+00:00",
+  "count": 237,
   "articles": [
+    {
+      "id": "spiegel-d6c5cdfe02d0380f",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Zwei Tote bei ICE-Unfall in Brandenburg",
+      "link": "https://www.spiegel.de/panorama/zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063#ref=rss",
+      "summary": "Auf der Fahrt nach Potsdam kracht ein ICE an einem Bahnübergang in ein Auto. Beide Insassen des Wagens sterben, das Triebfahrzeug entgleist. Für die 120 Fahrgäste im Zug verlief der Unfall glimpflich.",
+      "image": "https://cdn.prod.www.spiegel.de/images/45750591-e1ee-4e15-8c66-d3d31143b236_w1200_r1.778_fpx67.44_fpy49.99.jpg",
+      "published": "2026-12-19T02:55:00+01:00",
+      "category": "Panorama",
+      "score": 66.62,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
+            "link": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-95a4edb75923b521",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
+      "link": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-102.html",
+      "summary": "Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die \"Bild\"-Zeitung schreibt unter Berufung auf Regierungskreise, Dobrindt halte das Gremium für den falschen Weg, da in der Arbeitsgruppe auch das AfD-regierte Sachsen-Anhalt vertreten wäre.",
+      "image": "https://bilder.deutschlandfunk.de/1b/c0/04/9d/1bc0049d-cd64-4c2a-a640-ee0f3a6a3a9f/alexander-dobrindt-gesetz-vergesellschaftung-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 75.29
+    },
+    {
+      "id": "deutschlandfunk-635011db50e74474",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
+      "link": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-102.html",
+      "summary": "In Frankreich ist der Staatshaushalt für das kommende Jahr beschlossen worden.",
+      "image": "https://bilder.deutschlandfunk.de/62/4a/39/bc/624a39bc-9a4b-492e-bcd5-58296dd3b807/frankreich-nationalversammlung-tagung-misstrauensantraege-premierminister-lecornu-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 69.61,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
+            "link": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-df74f79ca8d643df",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "USA - Mord an Versicherungsmanager in New York: Täter Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+      "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt-100.html",
+      "summary": "Zwei Jahre nach dem Mord an einem Versicherungsmanager hat ein Bundesgericht in New York den Täter zu 35 Jahren Haft verurteilt.",
+      "image": "https://bilder.deutschlandfunk.de/71/87/ef/7e/7187ef7e-efa0-4e57-8205-fef345c8041e/united-healthcare-mord-luigi-m-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 75.61
+    },
+    {
+      "id": "deutschlandfunk-cf96e6fdd8b46735",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Skandal um fehlerhafte Zeugnisse in in Niedersachsen weitet sich aus - Forderung nach Entschädigung",
+      "link": "https://www.deutschlandfunk.de/skandal-um-fehlerhafte-zeugnisse-in-in-niedersachsen-weitet-sich-aus-forderung-nach-entschaedigung-100.html",
+      "summary": "In Niedersachsen weitet sich ein Skandal über fehlerhafte Zeugnisse an Schulen aus.",
+      "image": "https://bilder.deutschlandfunk.de/FI/LE/_c/9a/FILE_c9a9c0e6648cf276f98b9d7118209388/noten-jpg-100-768x768.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-05a971e33ded3e15",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "\"Offene Flanken\" - Passauer Bischof Oster wünscht sich Brandmauer der Kirche auch nach links",
+      "link": "https://www.deutschlandfunk.de/passauer-bischof-oster-wuenscht-sich-brandmauer-der-kirche-auch-nach-links-100.html",
+      "summary": "Der Passauer Bischof Oster fordert eine Abgrenzung der katholischen Kirche nicht nur zur AfD, sondern auch nach links.",
+      "image": "https://bilder.deutschlandfunk.de/55/69/38/e0/556938e0-e7d1-441b-90ef-e248f801a6ed/oster-passau-bischof-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Technologie",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-a419c46c7413da1a",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028",
+      "link": "https://www.deutschlandfunk.de/nullrunde-bei-grundsicherung-bis-mitte-104.html",
+      "summary": "Für Empfängerinnen und Empfänger der Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefroren werden.",
+      "image": "https://bilder.deutschlandfunk.de/ae/80/90/6d/ae80906d-f4e6-4bc9-a87b-d7485484511f/jobcenter-agentur-fuer-arbeit-102-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-04cf74a906583a51",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Rüstungsindustrie - Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein",
+      "link": "https://www.deutschlandfunk.de/bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-104.html",
+      "summary": "Der Bund steigt beim Rüstungskonzern KNDS ein.",
+      "image": "https://bilder.deutschlandfunk.de/42/11/08/bb/421108bb-e26c-4d05-804e-142e4580de98/panzer-leopard-2a7-bild-klangkunst-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 72.29
+    },
+    {
+      "id": "deutschlandfunk-268bfb8dd79cf7d1",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
+      "link": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
+      "summary": "In Brandenburg sind beim Zusammenstoß eines ICE-Zuges mit einem Auto zwei Menschen ums Leben gekommen.",
+      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 66.62
+    },
+    {
+      "id": "deutschlandfunk-cb0670fd1791b21a",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich",
+      "link": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
+      "summary": "Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im Endspiel einer Europameisterschaft.",
+      "image": "https://bilder.deutschlandfunk.de/3b/61/67/d0/3b6167d0-aa64-4784-9413-9b95fc46c16a/handball-146-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 67.61
+    },
+    {
+      "id": "deutschlandfunk-aafffd5061ebf0a5",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0",
+      "link": "https://www.deutschlandfunk.de/bayern-schlagen-bremen-mit-2-114.html",
+      "summary": "Im Freitagsspiel der Fußball-Bundesliga hat der Deutsche Meister Bayern München gegen Werder Bremen mit 2:0 gewonnen.",
+      "image": "https://bilder.deutschlandfunk.de/8b/39/68/8e/8b39688e-453f-4b47-a29d-f666af8278c2/bayern-gegen-bremen-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 66.61
+    },
+    {
+      "id": "deutschlandfunk-661186846523a369",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Tarifverhandlungen - Stahlindustrie: IG Metall weist Angebot der Arbeitgeber zurück",
+      "link": "https://www.deutschlandfunk.de/stahlindustrie-ig-metall-weist-angebot-der-arbeitgeber-zurueck-104.html",
+      "summary": "Für die Stahlindustrie im Nordwesten und im Osten Deutschlands haben Tarifverhandlungen begonnen.",
+      "image": "https://bilder.deutschlandfunk.de/FI/LE/_5/37/FILE_537fac075587e0fd4045b87391645c8b/133823390-jpg-100-768x768.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Technologie",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-c9b87b59cb09c2d8",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Berlin - Gedenken an Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche",
+      "link": "https://www.deutschlandfunk.de/gedenken-an-terroranschlag-auf-den-weihnachtsmarkt-an-der-gedaechtniskirche-100.html",
+      "summary": "Zehn Jahre nach dem islamistischen Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche in Berlin erinnern heute Politiker und betroffene Menschen an die Opfer.",
+      "image": "https://bilder.deutschlandfunk.de/f6/eb/38/d4/f6eb38d4-e0c7-4c3f-971f-7eb023d5813d/breitscheidplatz-gedenken-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Technologie",
+      "score": 66.61
+    },
+    {
+      "id": "deutschlandfunk-29fe43556fb4fda7",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Bayern - Nach Tod von Hubert Aiwanger: Freie Wähler bestimmen neue Parteiführung",
+      "link": "https://www.deutschlandfunk.de/nach-tod-von-hubert-aiwanger-freie-waehler-bestimmen-neue-parteifuehrung-100.html",
+      "summary": "Gut sechs Wochen nach dem Tod von Hubert Aiwanger wählen die bayerischen Freien Wähler heute eine neue Parteiführung.",
+      "image": "https://bilder.deutschlandfunk.de/6f/71/73/34/6f717334-1497-40aa-a640-3fb59691ac0a/hubert-aiwanger-ist-gestorben-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-f89ffe1291597024",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
+      "link": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-102.html",
+      "summary": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zur Rolle des scheidenden Parteivorsitzenden Klingbeil.",
+      "image": "https://bilder.deutschlandfunk.de/1e/d0/60/3b/1ed0603b-1b31-4485-ab10-c0928e1b466d/schwesig-heil-spd-vorstellung-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 69.61,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "SPD: „Nicht reinregieren“: Designierte SPD-Chefs geben Versprechen ab",
+            "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-47424611b2f96ed5",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "\"Interview der Woche\" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg",
+      "link": "https://www.deutschlandfunk.de/ischinger-fuer-geschlossene-reaktion-auf-russischen-schattenkrieg-106.html",
+      "summary": "Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im \"Interview der Woche\" des Deutschlandfunks vor einer möglichen Eskalation des russischen Schattenkrieges. Dieser berge erhebliche Risiken, meinte er mit Blick auf Desinformation, Sabotage und Drohnenangriffe.",
+      "image": "https://bilder.deutschlandfunk.de/5c/f9/fc/f1/5cf9fcf1-711d-454d-b2b5-db7fb6974331/wolfgang-ischinger-104-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 66.61
+    },
+    {
+      "id": "deutschlandfunk-80d848353fcc1a05",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben",
+      "link": "https://www.deutschlandfunk.de/tuerkei-will-russische-raketenabwehr-zugunsten-von-us-kampfjets-aufgeben-104.html",
+      "summary": "Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.",
+      "image": "https://bilder.deutschlandfunk.de/5a/22/c1/38/5a22c138-f502-4420-80ed-0aa3eecb6c6c/erdogan-autokratie-akp-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-e1ed514cd4f896ba",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "USA - Nach Angriff in New Yorker U-Bahn: Hunderte bei Trauerfeier für getöteten Chinesen",
+      "link": "https://www.deutschlandfunk.de/nach-angriff-in-new-yorker-u-bahn-hunderte-bei-trauerfeier-fuer-getoeteten-chinesen-104.html",
+      "summary": "In New York haben hunderte Menschen bei einer Trauerveranstaltung eines von Jugendlichen totgeprügelten Chinesen gedacht.",
+      "image": "https://bilder.deutschlandfunk.de/70/5e/e9/8c/705ee98c-f44d-4c53-a596-561bd19a7688/new-york-usa-trauer-gedenken-trauerfeier-gedenkfeier-totschlag-gewalt-chinese-liang-jiecai-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 58.61
+    },
+    {
+      "id": "deutschlandfunk-ac4a662cca5371cb",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren",
+      "link": "https://www.deutschlandfunk.de/afd-regierung-will-frauenhaeuser-in-sachsen-anhalt-weiter-finanzieren-104.html",
+      "summary": "In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.",
+      "image": "https://bilder.deutschlandfunk.de/76/1c/71/f2/761c71f2-f5a0-48cd-b616-f710660d9eee/frauenhaus-104-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 61.61
+    },
+    {
+      "id": "deutschlandfunk-4121d01169cd33d2",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Außenminister-Treffen - Wadephul: \"Deutschland bereit, zur Sicherung der freien Schifffahrt in der Straße von Hormus beizutragen\"",
+      "link": "https://www.deutschlandfunk.de/wadephul-deutschland-bereit-zur-sicherung-der-freien-schifffahrt-in-der-strasse-von-hormus-beizutrag-102.html",
+      "summary": "Nach einem Treffen mit sieben internationalen Amtskollegen hat Bundesaußenminister Wadephul die Bereitschaft Deutschlands bekräftigt, einen Beitrag zur Sicherung der freien Schifffahrt in der Straße von Hormus zu leisten.",
+      "image": "https://bilder.deutschlandfunk.de/17/63/0e/76/17630e76-9760-4bfd-97ee-d4176e45573f/aussenminister-treffen-in-berlin-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 61.61
+    },
+    {
+      "id": "deutschlandfunk-95e88cd99fa5d75d",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
+      "link": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-104.html",
+      "summary": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
+      "image": "https://bilder.deutschlandfunk.de/4e/53/c8/7d/4e53c87d-155f-4c68-8573-3ae6a1acf18d/soldaten-russland-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 77.61
+    },
+    {
+      "id": "deutschlandfunk-e25ddf6cab11ee6c",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Schreiben an Bundestagspräsidentin Klöckner - CDU, CSU, SPD und Grünen schlagen Ilse Aigner offiziell für Amt der Bundespräsidentin vor",
+      "link": "https://www.deutschlandfunk.de/cdu-csu-spd-und-gruenen-schlagen-ilse-aigner-offiziell-fuer-amt-der-bundespraesidentin-vor-106.html",
+      "summary": "Die Vorsitzenden von CDU, CSU, SPD und Grünen haben Bayerns Landtagspräsidentin Aigner offiziell für das Bundespräsidentenamt vorgeschlagen.",
+      "image": "https://bilder.deutschlandfunk.de/e2/a4/b1/77/e2a4b177-b4ea-4213-9ad3-007524e74073/ilse-aigner-104-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 86.61
+    },
+    {
+      "id": "deutschlandfunk-f8d03ea0d66592db",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen",
+      "link": "https://www.deutschlandfunk.de/sachsen-anhalts-afd-regierung-will-afd-einstufung-als-rechtsextremistisch-pruefen-lassen-102.html",
+      "summary": "In Sachsen-Anhalt will die neue Landesregierung innerhalb der nächsten zwei Wochen entscheiden, ob die Einstufung des AfD-Landesverbands als rechtsextremistisch aufgehoben wird.",
+      "image": "https://bilder.deutschlandfunk.de/4d/38/9b/18/4d389b18-00ea-45fb-9083-edec598db4d0/siegmund-afd-bundesrat-100-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 69.61
+    },
+    {
+      "id": "deutschlandfunk-7fc5223d52250f17",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Berlin - Bundesrat billigt Führerscheinreform - Kosten sollen gesenkt werden",
+      "link": "https://www.deutschlandfunk.de/bundesrat-billigt-fuehrerscheinreform-kosten-sollen-gesenkt-werden-102.html",
+      "summary": "Die Reform des Erwerbs des Führerscheins ist endgültig beschlossen.",
+      "image": "https://bilder.deutschlandfunk.de/FI/LE/_8/1e/FILE_81e651c7a179803696d1bd48930b6610/imago65218082h-jpg-100-768x768.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 66.61
+    },
+    {
+      "id": "deutschlandfunk-6ca29fa154661016",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Neue EU-Sanktionen - Schröder lässt Aufsichtsratsmandat bei russischer Supermarktkette Hyperglobus ruhen",
+      "link": "https://www.deutschlandfunk.de/schroeder-laesst-aufsichtsratsmandat-bei-russischer-supermarktkette-hyperglobus-ruhen-104.html",
+      "summary": "Der frühere Bundeskanzler Schröder lässt sein Aufsichtsratsmandat bei der russischen Supermarktkette \"Hyperglobus' ruhen.",
+      "image": "https://bilder.deutschlandfunk.de/22/32/67/12/22326712-b264-440d-9852-384690cd32f2/schroeder-108-1920x1920.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Nachrichten",
+      "score": 67.61
+    },
+    {
+      "id": "deutschlandfunk-7ca355c99b8ecbfd",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
+      "link": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-108.html",
+      "summary": "Nach einem erneuten ukrainischen Angriff auf die Krim-Brücke ‌soll die Reparatur ⁠russischen Angaben ⁠zufolge so schnell wie möglich abgeschlossen werden.",
+      "image": "https://bilder.deutschlandfunk.de/b8/2a/b1/58/b82ab158-610d-4f11-a881-3fdaf783739d/krim-bruecke-selenskyj-100-1280x1280.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Politik",
+      "score": 83.29
+    },
+    {
+      "id": "deutschlandfunk-c7126de6e1c5d9ee",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Wetter - In der Nacht in der Westhälfte regnerisch, sonst trocken, 8 bis -2 Grad",
+      "link": "https://www.deutschlandfunk.de/in-der-nacht-in-der-westhaelfte-regnerisch-sonst-trocken-8-bis-2-grad-114.html",
+      "summary": "Das Wetter: In der Nacht in der Westhälfte bedeckt und gebietsweise etwas Regen. Sonst teils wolkig, teils aufgelockert, vor allem im Südosten regional Nebel oder Hochnebel. Tiefstwerte 8 bis minus 2 Grad. Morgen vielfach bewölkt, von Westen auf die Mitte übergreifender Regen, im Südosten Auflockerungen. 3 bis 12 Grad.",
+      "image": "https://bilder.deutschlandfunk.de/e5/f6/55/84/e5f65584-6dc2-4dce-979d-729a024cd599/wetter-grafik-nachrichten-100-768x768.jpg",
+      "published": "2026-12-19T02:54:57+01:00",
+      "category": "Technologie",
+      "score": 58.61
+    },
+    {
+      "id": "tagesschau-8d84ead0c5312195",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+      "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier .[ mehr ]",
+      "image": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920",
+      "published": "2026-12-19T02:06:33+01:00",
+      "category": "Nachrichten",
+      "score": 75.61,
+      "coverage": {
+        "sourceCount": 4,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "USA - Mord an Versicherungsmanager in New York: Täter Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+            "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt-100.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "New York: Luigi Mangione muss mehr als 35 Jahre ins Gefängnis",
+            "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "USA: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+            "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-1d59ff68d2100d04",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Drei Handelsschiffe vor Rumäniens Küste von Drohnen getroffen",
+      "link": "https://www.spiegel.de/ausland/drei-handelsschiffe-vor-rumaeniens-kueste-von-drohnen-getroffen-a-db10bf87-7dd8-49c9-b761-db10cec9a993#ref=rss",
+      "summary": "Rumänien meldet neue Angriffe auf Handelsschiffe im Schwarzen Meer. Der Kapitän eines Tankers werde vermisst. Noch ist unklar, wer hinter den Drohnenattacken steckt.",
+      "image": "https://cdn.prod.www.spiegel.de/images/d5d7ff9f-5436-4c0b-b421-ff25e2f6facc_w1200_r1.778_fpx39.4_fpy49.99.jpg",
+      "published": "2026-12-19T00:31:00+01:00",
+      "category": "Nachrichten",
+      "score": 56.62
+    },
+    {
+      "id": "handelsblatt-1513596772eb475a",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Soziale Medien: Abgeordnete – EU soll gegen Wahlmanipulation auf TikTok vorgehen",
+      "link": "https://www.handelsblatt.com/politik/international/soziale-medien-abgeordnete-eu-soll-gegen-wahlmanipulation-auf-tiktok-vorgehen/100279099.html",
+      "summary": "Mit seinen TikTok-Videos erreicht AfD-Ministerpräsident Ulrich Siegmund regelmäßig ein Millionenpublikum. Einige EU-Abgeordnete sehen in solchen Inhalten eine gesetzeswidrige Wahlmanipulation.",
+      "image": "https://images.handelsblatt.com/OJo7wn0jJ0Wj/cover/900/506/0/0/107/106/0.5/0.5/eu-kommission.jpg",
+      "published": "2026-12-19T00:15:54+00:00",
+      "category": "Politik",
+      "score": 67.24
+    },
     {
       "id": "tagesschau-757dedc46071ca65",
       "source": "tagesschau",
@@ -12,293 +422,19 @@
       "image": "https://images.tagesschau.de/image/d028ea39-d8a7-4fb5-9eea-e7bcdbec369d/AAABoosGW4s/AAABnSSvrFg/16x9-big/sendungsbild-1845168.jpg?width=1920",
       "published": "2026-12-19T00:02:23+01:00",
       "category": "Politik",
-      "score": 62.85
+      "score": 60.22
     },
     {
-      "id": "deutschlandfunk-95a4edb75923b521",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Bundesinnenminister - Dobrindt offenbar gegen Arbeitsgruppe zu AfD-Verbotsantrag, Kanzleramt kündigt Beratungen an",
-      "link": "https://www.deutschlandfunk.de/dobrindt-offenbar-gegen-arbeitsgruppe-zu-afd-verbotsantrag-kanzleramt-kuendigt-beratungen-an-102.html",
-      "summary": "Bundesinnenminister Dobrindt will die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens laut einem Pressebericht nicht einberufen. Die \"Bild\"-Zeitung schreibt unter Berufung auf Regierungskreise, Dobrindt halte das Gremium für den falschen Weg, da in der Arbeitsgruppe auch das AfD-regierte Sachsen-Anhalt vertreten wäre.",
-      "image": "https://bilder.deutschlandfunk.de/1b/c0/04/9d/1bc0049d-cd64-4c2a-a640-ee0f3a6a3a9f/alexander-dobrindt-gesetz-vergesellschaftung-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
+      "id": "handelsblatt-3aae38f3c62cae69",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "US-Militär: „Wir sind nicht dumm“: Trump droht Südkorea mit Truppenabzug",
+      "link": "https://www.handelsblatt.com/politik/international/us-militaer-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug/100279100.html",
+      "summary": "Trump beklagt ein Handelsdefizit und hohe Kosten für US-Militärpräsenz in Südkorea. Bei einem Treffen der beiden Länder in Florida spricht er eine Drohung aus.",
+      "image": "https://images.handelsblatt.com/TL7cnLVb6JfN/cover/900/506/0/0/107/106/0.5/0.5/suedkoreas-praesident-lee-in-den-usa.jpg",
+      "published": "2026-12-18T23:44:53+00:00",
       "category": "Politik",
-      "score": 75.53
-    },
-    {
-      "id": "deutschlandfunk-635011db50e74474",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Nach überstandenen Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
-      "link": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-102.html",
-      "summary": "Frankreich hat einen Staatshaushalt für das kommende Jahr.",
-      "image": "https://bilder.deutschlandfunk.de/62/4a/39/bc/624a39bc-9a4b-492e-bcd5-58296dd3b807/frankreich-nationalversammlung-tagung-misstrauensantraege-premierminister-lecornu-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 66.85
-    },
-    {
-      "id": "deutschlandfunk-96a29379a41440c0",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
-      "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-102.html",
-      "summary": "Im Prozess um die tödlichen Schüsse auf einen Versicherungsmanager vor rund zwei Jahren in New York ist der Täter zu 35 Jahren Haft verurteilt worden.",
-      "image": "https://bilder.deutschlandfunk.de/71/87/ef/7e/7187ef7e-efa0-4e57-8205-fef345c8041e/united-healthcare-mord-luigi-m-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Panorama",
-      "score": 58.85
-    },
-    {
-      "id": "deutschlandfunk-a419c46c7413da1a",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Leistungsempfänger - Nullrunde bei Grundsicherung bis Mitte 2028",
-      "link": "https://www.deutschlandfunk.de/nullrunde-bei-grundsicherung-bis-mitte-104.html",
-      "summary": "Für Empfängerinnen und Empfänger von Grundsicherung sollen die Leistungssätze bis Mitte 2028 eingefrorenen werden.",
-      "image": "https://bilder.deutschlandfunk.de/ae/80/90/6d/ae80906d-f4e6-4bc9-a87b-d7485484511f/jobcenter-agentur-fuer-arbeit-102-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 58.85
-    },
-    {
-      "id": "deutschlandfunk-04cf74a906583a51",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Rüstungsindustrie - Bund steigt mit 50 Prozent bei Panzerschmiede KNDS ein",
-      "link": "https://www.deutschlandfunk.de/bund-steigt-mit-50-prozent-bei-panzerschmiede-knds-ein-104.html",
-      "summary": "Der Bund steigt beim Rüstungskonzern KNDS ein.",
-      "image": "https://bilder.deutschlandfunk.de/42/11/08/bb/421108bb-e26c-4d05-804e-142e4580de98/panzer-leopard-2a7-bild-klangkunst-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 72.53
-    },
-    {
-      "id": "deutschlandfunk-661186846523a369",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Tarifverhandlungen - Stahlindustrie: IG Metall weist Angebot der Arbeitgeber zurück",
-      "link": "https://www.deutschlandfunk.de/stahlindustrie-ig-metall-weist-angebot-der-arbeitgeber-zurueck-104.html",
-      "summary": "Für die Stahlindustrie im Nordwesten und im Osten Deutschlands haben Tarifverhandlungen begonnen.",
-      "image": "https://bilder.deutschlandfunk.de/FI/LE/_5/37/FILE_537fac075587e0fd4045b87391645c8b/133823390-jpg-100-768x768.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Technologie",
-      "score": 58.85
-    },
-    {
-      "id": "deutschlandfunk-c9b87b59cb09c2d8",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Berlin - Gedenken an Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche",
-      "link": "https://www.deutschlandfunk.de/gedenken-an-terroranschlag-auf-den-weihnachtsmarkt-an-der-gedaechtniskirche-100.html",
-      "summary": "Zehn Jahre nach dem islamistischen Terroranschlag auf den Weihnachtsmarkt an der Gedächtniskirche in Berlin erinnern heute Politiker und betroffene Menschen an die Opfer.",
-      "image": "https://bilder.deutschlandfunk.de/f6/eb/38/d4/f6eb38d4-e0c7-4c3f-971f-7eb023d5813d/breitscheidplatz-gedenken-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Technologie",
-      "score": 66.85
-    },
-    {
-      "id": "deutschlandfunk-29fe43556fb4fda7",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Bayern - Nach Tod von Hubert Aiwanger: Freie Wähler bestimmen neue Parteiführung",
-      "link": "https://www.deutschlandfunk.de/nach-tod-von-hubert-aiwanger-freie-waehler-bestimmen-neue-parteifuehrung-100.html",
-      "summary": "Gut sechs Wochen nach dem Tod von Hubert Aiwanger wählen die bayerischen Freien Wähler heute eine neue Parteiführung.",
-      "image": "https://bilder.deutschlandfunk.de/6f/71/73/34/6f717334-1497-40aa-a640-3fb59691ac0a/hubert-aiwanger-ist-gestorben-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 58.85
-    },
-    {
-      "id": "deutschlandfunk-f89ffe1291597024",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
-      "link": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-102.html",
-      "summary": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zur Rolle des scheidenden Parteivorsitzenden Klingbeil.",
-      "image": "https://bilder.deutschlandfunk.de/1e/d0/60/3b/1ed0603b-1b31-4485-ab10-c0928e1b466d/schwesig-heil-spd-vorstellung-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 61.85
-    },
-    {
-      "id": "deutschlandfunk-47424611b2f96ed5",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "\"Interview der Woche\" - Ischinger für geschlossene Reaktion auf russischen Schattenkrieg",
-      "link": "https://www.deutschlandfunk.de/ischinger-fuer-geschlossene-reaktion-auf-russischen-schattenkrieg-106.html",
-      "summary": "Der Vorsitzende der Münchner Sicherheitskonferenz, Ischinger, hat eine geschlossene Reaktion des Westens auf die hybriden Bedrohungen durch Russland verlangt. Ischinger warnte im \"Interview der Woche\" des Deutschlandfunks vor einer möglichen Eskalation des russischen Schattenkrieges. Dieser berge erhebliche Risiken, meinte er mit Blick auf Desinformation, Sabotage und Drohnenangriffe.",
-      "image": "https://bilder.deutschlandfunk.de/5c/f9/fc/f1/5cf9fcf1-711d-454d-b2b5-db7fb6974331/wolfgang-ischinger-104-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 66.85
-    },
-    {
-      "id": "deutschlandfunk-80d848353fcc1a05",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Militär - Türkei will russische Raketenabwehr zugunsten von US-Kampfjets aufgeben",
-      "link": "https://www.deutschlandfunk.de/tuerkei-will-russische-raketenabwehr-zugunsten-von-us-kampfjets-aufgeben-104.html",
-      "summary": "Die Türkei will ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgeben, um ⁠moderne US-Kampfflugzeuge kaufen ⁠zu können.",
-      "image": "https://bilder.deutschlandfunk.de/5a/22/c1/38/5a22c138-f502-4420-80ed-0aa3eecb6c6c/erdogan-autokratie-akp-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 58.85
-    },
-    {
-      "id": "deutschlandfunk-e1ed514cd4f896ba",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "USA - Nach Angriff in New Yorker U-Bahn: Hunderte bei Trauerfeier für getöteten Chinesen",
-      "link": "https://www.deutschlandfunk.de/nach-angriff-in-new-yorker-u-bahn-hunderte-bei-trauerfeier-fuer-getoeteten-chinesen-104.html",
-      "summary": "In New York haben hunderte Menschen bei einer Trauerveranstaltung eines von Jugendlichen totgeprügelten Chinesen gedacht.",
-      "image": "https://bilder.deutschlandfunk.de/70/5e/e9/8c/705ee98c-f44d-4c53-a596-561bd19a7688/new-york-usa-trauer-gedenken-trauerfeier-gedenkfeier-totschlag-gewalt-chinese-liang-jiecai-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 58.85
-    },
-    {
-      "id": "deutschlandfunk-ac4a662cca5371cb",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Trotz Haushaltssperre - AfD-Regierung will Frauenhäuser in Sachsen-Anhalt weiter finanzieren",
-      "link": "https://www.deutschlandfunk.de/afd-regierung-will-frauenhaeuser-in-sachsen-anhalt-weiter-finanzieren-104.html",
-      "summary": "In Sachsen-Anhalt will die neue AfD-Regierung Frauenhäuser von der Haushaltssperre ausnehmen.",
-      "image": "https://bilder.deutschlandfunk.de/76/1c/71/f2/761c71f2-f5a0-48cd-b616-f710660d9eee/frauenhaus-104-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 61.85
-    },
-    {
-      "id": "deutschlandfunk-4121d01169cd33d2",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Außenminister-Treffen - Wadephul: \"Deutschland bereit, zur Sicherung der freien Schifffahrt in der Straße von Hormus beizutragen\"",
-      "link": "https://www.deutschlandfunk.de/wadephul-deutschland-bereit-zur-sicherung-der-freien-schifffahrt-in-der-strasse-von-hormus-beizutrag-102.html",
-      "summary": "Nach einem Treffen mit sieben internationalen Amtskollegen hat Bundesaußenminister Wadephul die Bereitschaft Deutschlands bekräftigt, einen Beitrag zur Sicherung der freien Schifffahrt in der Straße von Hormus zu leisten.",
-      "image": "https://bilder.deutschlandfunk.de/17/63/0e/76/17630e76-9760-4bfd-97ee-d4176e45573f/aussenminister-treffen-in-berlin-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 61.85
-    },
-    {
-      "id": "deutschlandfunk-95e88cd99fa5d75d",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
-      "link": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-104.html",
-      "summary": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
-      "image": "https://bilder.deutschlandfunk.de/4e/53/c8/7d/4e53c87d-155f-4c68-8573-3ae6a1acf18d/soldaten-russland-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 77.85
-    },
-    {
-      "id": "deutschlandfunk-e25ddf6cab11ee6c",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Schreiben an Bundestagspräsidentin Klöckner - CDU, CSU, SPD und Grünen schlagen Ilse Aigner offiziell für Amt der Bundespräsidentin vor",
-      "link": "https://www.deutschlandfunk.de/cdu-csu-spd-und-gruenen-schlagen-ilse-aigner-offiziell-fuer-amt-der-bundespraesidentin-vor-106.html",
-      "summary": "Die Vorsitzenden von CDU, CSU, SPD und Grünen haben Bayerns Landtagspräsidentin Aigner offiziell für das Bundespräsidentenamt vorgeschlagen.",
-      "image": "https://bilder.deutschlandfunk.de/e2/a4/b1/77/e2a4b177-b4ea-4213-9ad3-007524e74073/ilse-aigner-104-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 86.85
-    },
-    {
-      "id": "deutschlandfunk-f8d03ea0d66592db",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen",
-      "link": "https://www.deutschlandfunk.de/sachsen-anhalts-afd-regierung-will-afd-einstufung-als-rechtsextremistisch-pruefen-lassen-102.html",
-      "summary": "In Sachsen-Anhalt will die neue Landesregierung innerhalb der nächsten zwei Wochen entscheiden, ob die Einstufung des AfD-Landesverbands als rechtsextremistisch aufgehoben wird.",
-      "image": "https://bilder.deutschlandfunk.de/4d/38/9b/18/4d389b18-00ea-45fb-9083-edec598db4d0/siegmund-afd-bundesrat-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 69.85,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Bundesrat stimmt für neue AfD-Arbeitsgruppe - Ministerpräsidenten kritisieren Siegmund",
-            "link": "https://www.spiegel.de/politik/deutschland/bundesrat-stimmt-fuer-neue-afd-arbeitsgruppe-ministerpraesidenten-kritisieren-siegmund-a-48dd76b9-2527-4ebd-8128-a8b20a89acee#ref=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-7fc5223d52250f17",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Berlin - Bundesrat billigt Führerscheinreform - Kosten sollen gesenkt werden",
-      "link": "https://www.deutschlandfunk.de/bundesrat-billigt-fuehrerscheinreform-kosten-sollen-gesenkt-werden-102.html",
-      "summary": "Die Reform des Erwerbs des Führerscheins ist endgültig beschlossen.",
-      "image": "https://bilder.deutschlandfunk.de/FI/LE/_8/1e/FILE_81e651c7a179803696d1bd48930b6610/imago65218082h-jpg-100-768x768.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 66.85
-    },
-    {
-      "id": "deutschlandfunk-6ca29fa154661016",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Neue EU-Sanktionen - Schröder lässt Aufsichtsratsmandat bei russischer Supermarktkette Hyperglobus ruhen",
-      "link": "https://www.deutschlandfunk.de/schroeder-laesst-aufsichtsratsmandat-bei-russischer-supermarktkette-hyperglobus-ruhen-104.html",
-      "summary": "Der frühere Bundeskanzler Schröder lässt sein Aufsichtsratsmandat bei der russischen Supermarktkette \"Hyperglobus' ruhen.",
-      "image": "https://bilder.deutschlandfunk.de/22/32/67/12/22326712-b264-440d-9852-384690cd32f2/schroeder-108-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 67.85
-    },
-    {
-      "id": "deutschlandfunk-7ca355c99b8ecbfd",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
-      "link": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-108.html",
-      "summary": "Nach einem erneuten ukrainischen Angriff auf die Krim-Brücke ‌soll die Reparatur ⁠russischen Angaben ⁠zufolge so schnell wie möglich abgeschlossen werden.",
-      "image": "https://bilder.deutschlandfunk.de/b8/2a/b1/58/b82ab158-610d-4f11-a881-3fdaf783739d/krim-bruecke-selenskyj-100-1280x1280.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Politik",
-      "score": 83.53
-    },
-    {
-      "id": "deutschlandfunk-cb0670fd1791b21a",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "EM - Deutsche Handballerinnen erreichen mit Sieg gegen Ungarn Finale - Gegner ist Frankreich",
-      "link": "https://www.deutschlandfunk.de/deutsche-handballerinnen-erreichen-mit-sieg-gegen-ungarn-finale-gegner-ist-frankreich-102.html",
-      "summary": "Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im Endspiel einer Europameisterschaft.",
-      "image": "https://bilder.deutschlandfunk.de/3b/61/67/d0/3b6167d0-aa64-4784-9413-9b95fc46c16a/handball-146-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 67.85
-    },
-    {
-      "id": "deutschlandfunk-5a9f2af121546510",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Fußball-Bundesliga - Bayern schlagen Bremen mit 2:0",
-      "link": "https://www.deutschlandfunk.de/bayern-schlagen-bremen-mit-2-106.html",
-      "summary": "Im Freitagsspiel der Fußball-Bundesliga hat der Deutsche Meister Bayern München gegen Werder Bremen mit 2:0 gewonnen.",
-      "image": "https://bilder.deutschlandfunk.de/8b/39/68/8e/8b39688e-453f-4b47-a29d-f666af8278c2/bayern-gegen-bremen-100-1920x1920.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Nachrichten",
-      "score": 66.85
-    },
-    {
-      "id": "deutschlandfunk-c7126de6e1c5d9ee",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Wetter - In der Nacht in der Westhälfte regnerisch, sonst trocken, 8 bis -2 Grad",
-      "link": "https://www.deutschlandfunk.de/in-der-nacht-in-der-westhaelfte-regnerisch-sonst-trocken-8-bis-2-grad-114.html",
-      "summary": "Das Wetter: In der Nacht in der Westhälfte bedeckt und gebietsweise etwas Regen. Sonst teils wolkig, teils aufgelockert, vor allem im Südosten regional Nebel oder Hochnebel. Tiefstwerte 8 bis minus 2 Grad. Morgen vielfach bewölkt, von Westen auf die Mitte übergreifender Regen, im Südosten Auflockerungen. 3 bis 12 Grad.",
-      "image": "https://bilder.deutschlandfunk.de/e5/f6/55/84/e5f65584-6dc2-4dce-979d-729a024cd599/wetter-grafik-nachrichten-100-768x768.jpg",
-      "published": "2026-12-19T00:01:52+01:00",
-      "category": "Technologie",
-      "score": 58.85
+      "score": 66.81
     },
     {
       "id": "spiegel-e300a4de37d37012",
@@ -310,7 +446,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/525bf3ef-3298-487e-a1b9-56aa048b160b_w1200_r1.778_fpx49.35_fpy50.jpg",
       "published": "2026-12-18T23:22:00+01:00",
       "category": "Politik",
-      "score": 69.29
+      "score": 66.66
     },
     {
       "id": "spiegel-8da1e9d83baad3d4",
@@ -322,7 +458,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/83ab4a8b-f19e-4694-ac8c-131248fc8ce4_w1200_r1.778_fpx42_fpy33.jpg",
       "published": "2026-12-18T23:17:00+01:00",
       "category": "Politik",
-      "score": 66.85
+      "score": 69.61
     },
     {
       "id": "spiegel-1f05629013d006fc",
@@ -334,7 +470,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/8b5ad44c-098c-4f4b-88d9-10d8b57b855b_w1200_r1.778_fpx57_fpy52.jpg",
       "published": "2026-12-18T22:36:00+01:00",
       "category": "Panorama",
-      "score": 66.23
+      "score": 75.61
     },
     {
       "id": "spiegel-c375f39e68cb1a76",
@@ -346,7 +482,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/82dcde4e-d75d-45ab-884d-e0f08a4fd86a_w1200_r1.778_fpx42_fpy39.jpg",
       "published": "2026-12-18T22:23:00+01:00",
       "category": "Nachrichten",
-      "score": 66.85
+      "score": 66.61
     },
     {
       "id": "handelsblatt-7fa0ff629959ced9",
@@ -358,7 +494,7 @@
       "image": "https://images.handelsblatt.com/yZ0Yop2-w4Ny/cover/900/506/0/0/156/157/0.5/0.5/urnnewsmldpa.com20090101261218-935-1818572.jpg",
       "published": "2026-12-18T22:17:16+00:00",
       "category": "Technologie",
-      "score": 66.23
+      "score": 75.61
     },
     {
       "id": "spiegel-fc104b10dc6c8e48",
@@ -370,7 +506,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/34a84c16-df74-4cf7-9632-76f52430e0af_w1200_r1.778_fpx48_fpy46.jpg",
       "published": "2026-12-18T22:15:00+01:00",
       "category": "Politik",
-      "score": 60.36
+      "score": 57.73
     },
     {
       "id": "spiegel-81a83697c6270dd0",
@@ -382,7 +518,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/8ca35e63-0b52-44a3-b464-35aed3702ffb_w1200_r1.778_fpx56_fpy36.jpg",
       "published": "2026-12-18T22:07:00+01:00",
       "category": "Nachrichten",
-      "score": 57.25
+      "score": 54.62
     },
     {
       "id": "handelsblatt-4ac23f50024412bd",
@@ -394,7 +530,7 @@
       "image": "https://images.handelsblatt.com/QcjMWiPQDfLk/cover/900/506/0/0/242/241/0.5/0.5/luigi-mangione.jpg",
       "published": "2026-12-18T21:37:00+00:00",
       "category": "Politik",
-      "score": 66.23
+      "score": 75.61
     },
     {
       "id": "spiegel-2fb70b642794df7d",
@@ -406,7 +542,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/02f8367b-68f3-46fc-9f14-1a6754ed82f1_w1200_r1.778_fpx53_fpy41.jpg",
       "published": "2026-12-18T21:30:00+01:00",
       "category": "Politik",
-      "score": 67.74
+      "score": 65.1
     },
     {
       "id": "spiegel-865a6c4530810343",
@@ -418,7 +554,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/887b09ae-a616-4f44-868d-02c205c7916b_w1200_r1.778_fpx59_fpy18.jpg",
       "published": "2026-12-18T21:29:00+01:00",
       "category": "Technologie",
-      "score": 56.72
+      "score": 54.09
     },
     {
       "id": "spiegel-dd3088c95d17a107",
@@ -430,7 +566,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/67da7b9b-5035-4f17-b3c1-83bdff6aa358_w1200_r1.778_fpx49_fpy44.jpg",
       "published": "2026-12-18T21:19:00+01:00",
       "category": "Technologie",
-      "score": 56.58
+      "score": 53.95
     },
     {
       "id": "spiegel-7b2426d131328163",
@@ -442,7 +578,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/27b27ae5-419e-4805-8efd-ac118dce3cfd_w1200_r1.778_fpx49_fpy56.jpg",
       "published": "2026-12-18T21:00:00+01:00",
       "category": "Politik",
-      "score": 59.32
+      "score": 56.68
     },
     {
       "id": "deutsche-welle-8bc023db78521b33",
@@ -454,7 +590,7 @@
       "image": "https://static.dw.com/image/71115253_6.jpg",
       "published": "2026-12-18T20:51:00+00:00",
       "category": "Nachrichten",
-      "score": 66.85
+      "score": 66.61
     },
     {
       "id": "tagesschau-01441c31abb4b378",
@@ -466,7 +602,7 @@
       "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
       "published": "2026-12-18T20:25:47+01:00",
       "category": "Politik",
-      "score": 75.53
+      "score": 75.29
     },
     {
       "id": "spiegel-96a336db02a9393d",
@@ -478,7 +614,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/b6b1f091-c18f-449c-b3bf-cfdc0648c675_w1200_r1.778_fpx60.1_fpy50.jpg",
       "published": "2026-12-18T20:14:00+01:00",
       "category": "Politik",
-      "score": 58.68
+      "score": 56.05
     },
     {
       "id": "spiegel-1ef70468c6742f39",
@@ -490,7 +626,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/b23db805-105d-4e6a-b5ca-d4dbd8210f96_w1200_r1.778_fpx54_fpy40.jpg",
       "published": "2026-12-18T20:13:00+01:00",
       "category": "Nachrichten",
-      "score": 63.67
+      "score": 61.03
     },
     {
       "id": "spiegel-e707edba6e6513c9",
@@ -502,7 +638,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/fad81f2f-1bdd-45a2-8cfc-aa290daf238d_w1200_r1.778_fpx60_fpy38.jpg",
       "published": "2026-12-18T20:10:00+01:00",
       "category": "Nachrichten",
-      "score": 69.29
+      "score": 66.66
     },
     {
       "id": "handelsblatt-5262697d8a050f23",
@@ -514,7 +650,7 @@
       "image": "https://images.handelsblatt.com/p6INPnOSXDxu/cover/900/506/0/0/0/625/0.5/0.5/17.12.2026-usa-washington-us-handelsminister-howard-lutnick-erscheint-vor-dem-bankenausschuss-des.jpg",
       "published": "2026-12-18T19:56:18+00:00",
       "category": "Politik",
-      "score": 58.27
+      "score": 55.63
     },
     {
       "id": "handelsblatt-0316de42a48c8f84",
@@ -526,7 +662,7 @@
       "image": "https://images.handelsblatt.com/bckzfpdOn42n/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
       "published": "2026-12-18T19:53:13+00:00",
       "category": "Wirtschaft",
-      "score": 58.23
+      "score": 55.59
     },
     {
       "id": "tagesschau-56689919349d6225",
@@ -538,7 +674,7 @@
       "image": "https://images.tagesschau.de/image/c50f13a5-0f70-4ed9-80ff-db5c97c76b81/AAABooo7aYM/AAABnSSvrFg/16x9-big/aigner-176.jpg?width=1920",
       "published": "2026-12-18T19:53:05+01:00",
       "category": "Politik",
-      "score": 86.85,
+      "score": 86.61,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -570,7 +706,7 @@
       "image": "https://images.tagesschau.de/image/0df634aa-d04d-4fb7-aad1-8701f33691e8/AAABoopo2-8/AAABnSSvrFg/16x9-big/handball-nationalmannschaft-148.jpg?width=1920",
       "published": "2026-12-18T19:34:45+01:00",
       "category": "Nachrichten",
-      "score": 67.85
+      "score": 67.61
     },
     {
       "id": "spiegel-693ab6e2bab52b9c",
@@ -582,7 +718,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/66466b0e-a910-4af8-b1fb-207891f7bc6a_w1200_r1.778_fpx33.34_fpy50.jpg",
       "published": "2026-12-18T19:33:00+01:00",
       "category": "Nachrichten",
-      "score": 55.11
+      "score": 52.48
     },
     {
       "id": "handelsblatt-a8665debbf9de036",
@@ -594,7 +730,7 @@
       "image": "https://images.handelsblatt.com/APs1CCLY8f-r/cover/900/506/0/0/116/116/0.5/0.5/bundestag.jpg",
       "published": "2026-12-18T19:15:10+00:00",
       "category": "Politik",
-      "score": 67.7
+      "score": 65.06
     },
     {
       "id": "handelsblatt-ff532c6eddb19fe6",
@@ -606,7 +742,7 @@
       "image": "https://images.handelsblatt.com/3gH4Sj7m-pE8/cover/900/506/1556/89/0/1465/0.5/0.5/us-secretary-of-commerce-howard-lutnick-l-listens-as-us-secretary-of-state-marco-rubio-speaks-duri.jpg",
       "published": "2026-12-18T19:00:00+00:00",
       "category": "Politik",
-      "score": 81.49
+      "score": 78.85
     },
     {
       "id": "tagesschau-dd6ee53a6b54c180",
@@ -618,7 +754,7 @@
       "image": "https://images.tagesschau.de/image/bf0b993e-19f1-4666-a916-f64a41a9ca4f/AAABoopKjAE/AAABnSSvrFg/16x9-big/bundesrat-afd-104.jpg?width=1920",
       "published": "2026-12-18T18:54:31+01:00",
       "category": "Nachrichten",
-      "score": 63.58
+      "score": 60.94
     },
     {
       "id": "spiegel-8df89c2252d82b3f",
@@ -630,7 +766,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/9e33d767-29d0-4409-bc6b-264a97732716_w1200_r1.778_fpx49_fpy40.jpg",
       "published": "2026-12-18T18:52:00+01:00",
       "category": "Nachrichten",
-      "score": 54.54
+      "score": 51.91
     },
     {
       "id": "spiegel-7ca18ae27a0d9e97",
@@ -642,7 +778,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/dbe61ec9-b0a2-4326-a73f-c512c4c4501f_w1200_r1.778_fpx43.98_fpy49.99.jpg",
       "published": "2026-12-18T18:50:00+01:00",
       "category": "Nachrichten",
-      "score": 54.52
+      "score": 51.88
     },
     {
       "id": "handelsblatt-c1423be2081732d3",
@@ -654,7 +790,7 @@
       "image": "https://images.handelsblatt.com/9PgUmNRe1iF0/cover/900/506/0/0/107/106/0.5/0.5/hoechststrafe-fuer-islamisten-wegen-dreifachmord-in-nizza.jpg",
       "published": "2026-12-18T18:49:11+00:00",
       "category": "Panorama",
-      "score": 54.34
+      "score": 51.7
     },
     {
       "id": "golem-6121362d8480d6b3",
@@ -666,7 +802,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216419&amp;page=1&amp;ts=1797615902",
       "published": "2026-12-18T18:45:02+01:00",
       "category": "Technologie",
-      "score": 52.45
+      "score": 49.81
     },
     {
       "id": "spiegel-7bbec11f6ca641dd",
@@ -678,7 +814,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/3b3fac16-88c1-42d7-b481-6af91b9a4429_w1200_r1.778_fpx43_fpy41.jpg",
       "published": "2026-12-18T18:41:00+01:00",
       "category": "Nachrichten",
-      "score": 54.39
+      "score": 51.75
     },
     {
       "id": "spiegel-c1a88d2233859c4d",
@@ -690,7 +826,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/c3ffb055-97fe-4258-9d6c-cbf717b44873_w1200_r1.778_fpx50.65_fpy50.jpg",
       "published": "2026-12-18T18:37:00+01:00",
       "category": "Nachrichten",
-      "score": 54.33
+      "score": 51.7
     },
     {
       "id": "spiegel-66b9559b3499045f",
@@ -702,7 +838,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/82ca7204-dd85-4c02-b94e-9999bae20611_w1200_r1.778_fpx42_fpy45.jpg",
       "published": "2026-12-18T18:30:00+01:00",
       "category": "Politik",
-      "score": 57.24
+      "score": 54.6
     },
     {
       "id": "tagesschau-7f481e06cfda68c4",
@@ -714,7 +850,7 @@
       "image": "https://images.tagesschau.de/image/29440b46-8997-411e-a412-1af550e76a3f/AAABoooKc3s/AAABnSSvrFg/16x9-big/panzer-leopard-108.jpg?width=1920",
       "published": "2026-12-18T18:22:37+01:00",
       "category": "Nachrichten",
-      "score": 72.53
+      "score": 72.29
     },
     {
       "id": "spiegel-92ac7642b75d9702",
@@ -726,7 +862,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/0fb372c3-843d-4dc6-a445-e7c34c92f75c_w1200_r1.778_fpx28.09_fpy49.93.png",
       "published": "2026-12-18T18:15:00+01:00",
       "category": "Nachrichten",
-      "score": 70.03,
+      "score": 67.39,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -748,7 +884,7 @@
       "image": "https://images.tagesschau.de/image/98e20328-82f5-461f-a915-7f6401899c8f/AAABoon_zgw/AAABnSSvrFg/16x9-big/grenzzaun-estland-russland-100.jpg?width=1920",
       "published": "2026-12-18T18:14:48+01:00",
       "category": "Technologie",
-      "score": 55.03
+      "score": 52.39
     },
     {
       "id": "handelsblatt-e399d1a9e1a7dbaa",
@@ -760,7 +896,7 @@
       "image": "https://images.handelsblatt.com/eC-rzw1yBvOw/cover/900/506/514/419/282/665/0.5/0.5/lars-klingbeil-spd.jpg",
       "published": "2026-12-18T18:11:00+00:00",
       "category": "Politik",
-      "score": 64.81
+      "score": 62.17
     },
     {
       "id": "tagesschau-b718b10c26ab9dc4",
@@ -772,7 +908,7 @@
       "image": "https://images.tagesschau.de/image/e80f126f-3b3e-46e7-8e6c-c4ef677c80e3/AAABn8aD4T8/AAABnSSvrFg/16x9-big/boerse-354.jpg?width=1920",
       "published": "2026-12-18T18:10:23+01:00",
       "category": "Wirtschaft",
-      "score": 57.97
+      "score": 55.33
     },
     {
       "id": "spiegel-fea5b03a08cc5c87",
@@ -784,7 +920,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/c87c7a4b-3eb4-45d0-a56b-92f6a1db7804_w1200_r1.778_fpx4_fpy51.jpg",
       "published": "2026-12-18T17:44:00+01:00",
       "category": "Nachrichten",
-      "score": 86.85
+      "score": 86.61
     },
     {
       "id": "handelsblatt-1ec4f1d1fc0ab5dc",
@@ -796,7 +932,7 @@
       "image": "https://images.handelsblatt.com/eBHGaNC-qL6f/cover/900/506/0/0/170/524/0.5/0.5/december-18-2026-berlin-germany-saxony-anhalt-minister-president-ulrich-siegmund-smiles-and-look.jpg",
       "published": "2026-12-18T17:40:26+00:00",
       "category": "Technologie",
-      "score": 75.53
+      "score": 75.29
     },
     {
       "id": "golem-846482d6ad65b3d3",
@@ -808,7 +944,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216562&amp;page=1&amp;ts=1797611882",
       "published": "2026-12-18T17:38:02+01:00",
       "category": "Politik",
-      "score": 70.52
+      "score": 67.88
     },
     {
       "id": "tagesschau-e5807f9946c008c1",
@@ -820,7 +956,7 @@
       "image": "https://images.tagesschau.de/image/bf18cda8-4dd2-44a8-afe5-29547b02ac94/AAABookT1wQ/AAABnSSvrFg/16x9-big/rettungskraefte-lampedusa-100.jpg?width=1920",
       "published": "2026-12-18T17:36:19+01:00",
       "category": "Technologie",
-      "score": 54.49
+      "score": 51.86
     },
     {
       "id": "tagesschau-e91104c05c505d57",
@@ -832,7 +968,7 @@
       "image": "https://images.tagesschau.de/image/c07daf8e-551c-4127-8bd2-a4527300f0cd/AAABoooPE8M/AAABnSSvrFg/16x9-big/bundesrat-528.jpg?width=1920",
       "published": "2026-12-18T17:33:43+01:00",
       "category": "Nachrichten",
-      "score": 54.46
+      "score": 51.82
     },
     {
       "id": "spiegel-b7b5a6671e79cf2b",
@@ -844,7 +980,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/6063d73a-2413-402e-80d9-09ce082400fa_w1200_r1.778_fpx30.02_fpy45.jpg",
       "published": "2026-12-18T17:29:00+01:00",
       "category": "Politik",
-      "score": 69.85
+      "score": 69.61
     },
     {
       "id": "handelsblatt-28c060ac33b1a2f9",
@@ -856,7 +992,7 @@
       "image": "https://images.handelsblatt.com/Uhr3qgyCGLZS/cover/900/506/0/0/0/681/0.5/0.5/18.12.2026-berlin-alexander-dobrindt-csu-bundesinnenminister-aeussert-sich-am-rande-der-119.-ple.jpg",
       "published": "2026-12-18T17:26:40+00:00",
       "category": "Wirtschaft",
-      "score": 86.85
+      "score": 86.61
     },
     {
       "id": "handelsblatt-ab60d1433bc11a2a",
@@ -868,7 +1004,7 @@
       "image": "https://images.handelsblatt.com/t0cLCZDpvZZZ/cover/900/506/610/0/140/416/0.5/0.5/reform-der-gesetzlichen-krankenversicherung.jpg",
       "published": "2026-12-18T17:25:23+00:00",
       "category": "Wirtschaft",
-      "score": 56.17
+      "score": 53.54
     },
     {
       "id": "handelsblatt-cea5ae0cd500243b",
@@ -880,7 +1016,7 @@
       "image": "https://images.handelsblatt.com/P-73zvwpCO2y/cover/900/506/0/0/75/75/0.5/0.5/wall-street.jpeg",
       "published": "2026-12-18T17:24:35+00:00",
       "category": "Wirtschaft",
-      "score": 56.16
+      "score": 53.53
     },
     {
       "id": "spiegel-e950f1b1ff67afab",
@@ -892,7 +1028,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/6023e170-3344-4834-bb76-528eb4aa2dee_w1200_r1.778_fpx69.88_fpy48.98.jpg",
       "published": "2026-12-18T17:23:00+01:00",
       "category": "Technologie",
-      "score": 53.31
+      "score": 50.67
     },
     {
       "id": "spiegel-1678a457a6ee4588",
@@ -904,7 +1040,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/68fa76eb-84a8-4464-b054-f57ca7049abf_w1200_r1.778_fpx59_fpy49.jpg",
       "published": "2026-12-18T17:22:00+01:00",
       "category": "Technologie",
-      "score": 53.29
+      "score": 50.66
     },
     {
       "id": "handelsblatt-4173bbd7756cb22c",
@@ -916,7 +1052,7 @@
       "image": "https://images.handelsblatt.com/JzY1jYpkSCZW/cover/900/506/0/0/146/147/0.5/0.5/file-photo-instagram-tiktok-snapchat-youtube-facebook-twitch-and-reddit-applications-are-displ.jpg",
       "published": "2026-12-18T17:13:34+00:00",
       "category": "Technologie",
-      "score": 53.01
+      "score": 50.37
     },
     {
       "id": "handelsblatt-7fb72c349a81002f",
@@ -928,7 +1064,7 @@
       "image": "https://images.handelsblatt.com/4-Vn5ikzkAb0/cover/900/506/0/0/15/14/0.5/0.5/archiv-07.11.2023-thueringen-erfurt-die-techniker-steht-ueber-dem-eingang-zu-einer-filiale-der-te.jpg",
       "published": "2026-12-18T17:12:43+00:00",
       "category": "Wirtschaft",
-      "score": 56.0
+      "score": 53.36
     },
     {
       "id": "tagesschau-235a1613d0e2e7c1",
@@ -940,7 +1076,7 @@
       "image": "https://images.tagesschau.de/image/7ce3980e-5fb8-4770-863a-d2e75ddf58e6/AAABoonSvLU/AAABnSSvrFg/16x9-big/aussenminister-treffen-104.jpg?width=1920",
       "published": "2026-12-18T17:10:53+01:00",
       "category": "Politik",
-      "score": 57.14
+      "score": 54.5
     },
     {
       "id": "spiegel-6d999a1546689701",
@@ -952,7 +1088,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/021eccb9-f116-4959-9a84-9590ce3d6821_w1200_r1.778_fpx51_fpy55.jpg",
       "published": "2026-12-18T17:02:00+01:00",
       "category": "Technologie",
-      "score": 53.02
+      "score": 50.38
     },
     {
       "id": "tagesschau-08e2f4358f5a537f",
@@ -964,7 +1100,7 @@
       "image": "https://images.tagesschau.de/image/b38d96f5-23f7-4723-bda1-d6fe661e6fde/AAABoom_QF4/AAABnSSvrFg/16x9-big/heil-schwesig-100.jpg?width=1920",
       "published": "2026-12-18T16:58:41+01:00",
       "category": "Nachrichten",
-      "score": 53.97
+      "score": 51.33
     },
     {
       "id": "spiegel-691a512fa15bfdf8",
@@ -976,7 +1112,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/bef32c9c-bb55-455e-8334-6d1c2e8b7d19_w1200_r1.778_fpx66.67_fpy50.jpg",
       "published": "2026-12-18T16:58:00+01:00",
       "category": "Nachrichten",
-      "score": 52.96
+      "score": 50.32
     },
     {
       "id": "handelsblatt-bed1edd10c2095b4",
@@ -988,7 +1124,7 @@
       "image": "https://images.handelsblatt.com/McErEJNAua51/cover/1280/720/0/0/0/0/0.5/0.5/.jpg",
       "published": "2026-12-18T16:49:12+00:00",
       "category": "Wirtschaft",
-      "score": 55.67
+      "score": 53.03
     },
     {
       "id": "spiegel-a4e6c184cc08f56d",
@@ -1000,7 +1136,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/d80254f2-a875-413d-95a4-a76a0251804f_w1200_r1.778_fpx50_fpy50.jpg",
       "published": "2026-12-18T16:44:00+01:00",
       "category": "Technologie",
-      "score": 60.77
+      "score": 58.13
     },
     {
       "id": "golem-5ee02bf21c019f95",
@@ -1012,7 +1148,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216564&amp;page=1&amp;ts=1797608402",
       "published": "2026-12-18T16:40:02+01:00",
       "category": "Technologie",
-      "score": 50.71
+      "score": 48.07
     },
     {
       "id": "handelsblatt-dd8b5cafd4566b7b",
@@ -1024,7 +1160,7 @@
       "image": "https://images.handelsblatt.com/cSpDE9m-bnFY/cover/900/506/0/0/311/310/0.5/0.5/jobcenter-in-berlin.jpg",
       "published": "2026-12-18T16:38:19+00:00",
       "category": "Wirtschaft",
-      "score": 55.52
+      "score": 52.88
     },
     {
       "id": "handelsblatt-14c4844e6301b493",
@@ -1036,7 +1172,7 @@
       "image": "https://images.handelsblatt.com/wVmyaEVCUtMl/cover/900/506/0/0/143/143/0.5/0.5/fuehrerscheinpruefung.jpg",
       "published": "2026-12-18T16:32:02+00:00",
       "category": "Wirtschaft",
-      "score": 66.85
+      "score": 66.61
     },
     {
       "id": "handelsblatt-ab75ab4ec90d4be1",
@@ -1048,7 +1184,7 @@
       "image": "https://images.handelsblatt.com/83h4TdnCCt9h/cover/900/506/0/0/656/657/0.5/0.5/today-podcast-teaser-2025.jpg",
       "published": "2026-12-18T16:31:24+00:00",
       "category": "Politik",
-      "score": 63.42
+      "score": 60.79
     },
     {
       "id": "handelsblatt-6c193d775ad95cd6",
@@ -1060,7 +1196,7 @@
       "image": "https://images.handelsblatt.com/eNP3O8lU2DkM/cover/900/506/0/0/0/536/0.5/0.5/file-photo-the-mtu-logo-behind-a-eurojet-ej200-engine-at-the-opening-of-the-new-mtu-aero-engines-de.jpg",
       "published": "2026-12-18T16:27:56+00:00",
       "category": "Wirtschaft",
-      "score": 55.38
+      "score": 52.74
     },
     {
       "id": "spiegel-d25c53a1c1c4f6ca",
@@ -1072,7 +1208,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/a7c3b32f-33f4-4e16-a3cf-4d6cf440fd5b_w1200_r1.778_fpx52.63_fpy44.98.jpg",
       "published": "2026-12-18T16:26:00+01:00",
       "category": "Wirtschaft",
-      "score": 55.52
+      "score": 52.88
     },
     {
       "id": "handelsblatt-92475183e66d352b",
@@ -1084,7 +1220,7 @@
       "image": "https://images.handelsblatt.com/HEmbNUGwNIbf/cover/900/506/0/0/107/106/0.5/0.5/sitzung-der-franzoesischen-nationalversammlung.jpg",
       "published": "2026-12-18T16:23:07+00:00",
       "category": "Wirtschaft",
-      "score": 55.31
+      "score": 52.67
     },
     {
       "id": "handelsblatt-a45ec26535e9e7b9",
@@ -1096,19 +1232,7 @@
       "image": "https://images.handelsblatt.com/m4lO1vo2Jold/cover/900/506/0/0/165/165/0.5/0.5/knds.jpg",
       "published": "2026-12-18T16:20:47+00:00",
       "category": "Wirtschaft",
-      "score": 72.53
-    },
-    {
-      "id": "spiegel-3b56c9ea157cf51a",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "USA werfen China vor, Aussage von Donald Trump über Taiwan falsch zitiert zu haben",
-      "link": "https://www.spiegel.de/ausland/usa-werfen-china-vor-aussage-von-donald-trump-ueber-taiwan-falsch-zitiert-zu-haben-a-480ad900-0f2d-4298-b68f-72587e49be7c#ref=rss",
-      "summary": "Washington und Peking streiten über einen Satz von Donald Trump. Laut China soll sich der US-Präsident abfällig über Taiwan geäußert haben. Das dementiert ein Vertreter. Derweil liefern die USA Kampfjets an den Inselstaat.",
-      "image": "https://cdn.prod.www.spiegel.de/images/8ab33b7a-fecc-4be1-9c32-f74e3718837d_w1200_r1.778_fpx50_fpy31.jpg",
-      "published": "2026-12-18T16:16:00+01:00",
-      "category": "Politik",
-      "score": 63.38
+      "score": 72.29
     },
     {
       "id": "golem-f2a2529eb978f859",
@@ -1120,7 +1244,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216563&amp;page=1&amp;ts=1797606301",
       "published": "2026-12-18T16:05:01+01:00",
       "category": "Technologie",
-      "score": 50.22
+      "score": 47.59
     },
     {
       "id": "handelsblatt-bbc807769ab64598",
@@ -1132,7 +1256,7 @@
       "image": "https://images.handelsblatt.com/kf08aZcxlUoS/cover/900/506/0/0/107/106/0.5/0.5/vorstellung-der-designierten-spd-vorsitzenden-schwesig-und-heil.jpg",
       "published": "2026-12-18T16:04:25+00:00",
       "category": "Wirtschaft",
-      "score": 55.05
+      "score": 52.41
     },
     {
       "id": "handelsblatt-0fe740602490d107",
@@ -1144,7 +1268,7 @@
       "image": "https://images.handelsblatt.com/vbpshJ9j0ehB/cover/900/506/363/0/3/201/0.5/0.5/markenkampagne-rise-of-electric-zur-markteinfuehrung-g580-mit-eq-technologie-energieverbrauch-komb.jpg",
       "published": "2026-12-18T16:02:54+00:00",
       "category": "Wirtschaft",
-      "score": 55.03
+      "score": 52.39
     },
     {
       "id": "handelsblatt-dd3ee9b0173d3c52",
@@ -1156,7 +1280,7 @@
       "image": "https://images.handelsblatt.com/L3oBDNb-S7Rq/cover/900/506/0/0/372/467/0.5/0.5/mecklenburg-vorpommernaposs-state-premier-and-designated-new-leader-of-the-german-social-democrati.jpg",
       "published": "2026-12-18T15:55:23+00:00",
       "category": "Wirtschaft",
-      "score": 60.92
+      "score": 69.61
     },
     {
       "id": "handelsblatt-d724070c4364f717",
@@ -1168,19 +1292,7 @@
       "image": "https://images.handelsblatt.com/Sq81-QVuxAca/cover/900/506/0/0/107/106/0.5/0.5/die-app-bluesky-auf-einem-smartphone.jpg",
       "published": "2026-12-18T15:53:01+00:00",
       "category": "Wirtschaft",
-      "score": 54.89
-    },
-    {
-      "id": "spiegel-8af9da72fc66e728",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Manuela Schwesig: Warum die designierte SPD-Chefin an der Koalition mit CDU festhält",
-      "link": "https://www.spiegel.de/politik/deutschland/spd-kuenftige-parteispitzen-schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-cdu-a-b1bfc4bc-4b46-45ac-a6c0-daa36cb83a9c#ref=rss",
-      "summary": "Mit Manuela Schwesig rückt eine Frau an die Spitze der Sozialdemokraten, die in der Vergangenheit hart gegen den Kanzler ausgeteilt hat. Nun gibt sie sich gemeinsam mit ihrem künftigen Co-Vorsitzenden Hubertus Heil friedfertiger.",
-      "image": "https://cdn.prod.www.spiegel.de/images/58a1b524-e67a-4de1-a4e4-4b9a63993293_w1200_r1.778_fpx63.97_fpy50.jpg",
-      "published": "2026-12-18T15:48:00+01:00",
-      "category": "Nachrichten",
-      "score": 60.92
+      "score": 52.25
     },
     {
       "id": "deutsche-welle-070e24dbfb6d2844",
@@ -1192,7 +1304,7 @@
       "image": "https://static.dw.com/image/80246785_6.jpg",
       "published": "2026-12-18T15:48:00+00:00",
       "category": "Politik",
-      "score": 77.5
+      "score": 74.86
     },
     {
       "id": "handelsblatt-892f5cf24374c6a2",
@@ -1204,7 +1316,7 @@
       "image": "https://images.handelsblatt.com/EfJ26cSlSOod/cover/900/506/0/0/233/233/0.5/0.5/beschaeftigter-in-einem-stahlwerk.jpg",
       "published": "2026-12-18T15:40:23+00:00",
       "category": "Wirtschaft",
-      "score": 54.72
+      "score": 52.08
     },
     {
       "id": "handelsblatt-2f8dcea348a616d0",
@@ -1216,7 +1328,7 @@
       "image": "https://images.handelsblatt.com/qkryUVnqEbLF/cover/900/506/0/0/314/313/0.5/0.5/members-of-the-russian-national-guard-rosgvardiya-stand-outside-the-headquarters-of-the-russian-ce.jpg",
       "published": "2026-12-18T15:37:48+00:00",
       "category": "Wirtschaft",
-      "score": 54.68
+      "score": 52.04
     },
     {
       "id": "tagesschau-c2f2df7598c41666",
@@ -1228,7 +1340,7 @@
       "image": "https://images.tagesschau.de/image/3281b0d7-e0fb-4484-8a82-86e85bb1bc21/AAABoolz4DY/AAABnSSvrFg/16x9-big/rbb-635421637-102.jpg?width=1920",
       "published": "2026-12-18T15:34:50+01:00",
       "category": "Nachrichten",
-      "score": 52.8
+      "score": 50.17
     },
     {
       "id": "tagesschau-e9a754a585585585",
@@ -1240,7 +1352,7 @@
       "image": "https://images.tagesschau.de/image/9808c4b7-82ab-432c-b60e-cf1f943cc900/AAABonTury8/AAABnSSvrFg/16x9-big/schroeder-462.jpg?width=1920",
       "published": "2026-12-18T15:30:40+01:00",
       "category": "Nachrichten",
-      "score": 67.85
+      "score": 67.61
     },
     {
       "id": "handelsblatt-f523ed3c1ce025a1",
@@ -1252,7 +1364,7 @@
       "image": "https://images.handelsblatt.com/3-xZpVKnU0DA/cover/900/506/0/0/183/404/0.5/0.5/iwf-vermisst-innovationen-aus-europa.jpg",
       "published": "2026-12-18T15:28:11+00:00",
       "category": "Politik",
-      "score": 54.55
+      "score": 51.91
     },
     {
       "id": "handelsblatt-eadf56f9e0f66350",
@@ -1264,7 +1376,7 @@
       "image": "https://images.handelsblatt.com/8wzcLahE3M-m/cover/900/506/0/0/0/0/0.5/0.5/menschen-des-jahres-2026dealmakerin-diem-puello.jpg",
       "published": "2026-12-18T15:15:00+00:00",
       "category": "Wirtschaft",
-      "score": 54.36
+      "score": 51.73
     },
     {
       "id": "tagesschau-2d3743a940d586aa",
@@ -1276,7 +1388,7 @@
       "image": "https://images.tagesschau.de/image/e84d4333-8dc6-4708-897a-170c86810086/AAABookzDaw/AAABnSSvrFg/16x9-big/byd-148.jpg?width=1920",
       "published": "2026-12-18T15:09:48+01:00",
       "category": "Wissenschaft",
-      "score": 52.46
+      "score": 49.82
     },
     {
       "id": "tagesschau-65827d65b022fb5b",
@@ -1288,7 +1400,7 @@
       "image": "https://images.tagesschau.de/image/b08843bb-45ba-47e0-8d67-39eabec68d45/AAABool71xI/AAABnSSvrFg/16x9-big/siegmund-bundesrat-100.jpg?width=1920",
       "published": "2026-12-18T15:08:44+01:00",
       "category": "Politik",
-      "score": 55.44
+      "score": 52.81
     },
     {
       "id": "handelsblatt-75989cc795101a8d",
@@ -1300,7 +1412,7 @@
       "image": "https://images.handelsblatt.com/mR25-NRFlWEU/cover/900/506/0/0/0/0/0.5/0.5/thomas-speidel-gruender-und-ceo-von-ads-tec-energy---weiterer-text-ueber-ots-und-www.presseportal.de-.jpg",
       "published": "2026-12-18T15:06:14+00:00",
       "category": "Wirtschaft",
-      "score": 54.24
+      "score": 51.6
     },
     {
       "id": "tagesschau-ec53e85e9f251e64",
@@ -1312,7 +1424,7 @@
       "image": "https://images.tagesschau.de/image/1865ff9e-2e3c-4ab7-b019-02dc3cee7b9d/AAABkdzPUEc/AAABnSSvrFg/16x9-big/bild-schild-100.jpg?width=1920",
       "published": "2026-12-18T15:05:26+01:00",
       "category": "Nachrichten",
-      "score": 52.4
+      "score": 49.76
     },
     {
       "id": "handelsblatt-1041ca17663d13d3",
@@ -1324,7 +1436,7 @@
       "image": "https://images.handelsblatt.com/t0MjDFUbutme/cover/900/506/0/0/175/175/0.5/0.5/markus-koch-wall-street-podcast.jpg",
       "published": "2026-12-18T15:03:00+00:00",
       "category": "Wirtschaft",
-      "score": 54.2
+      "score": 51.56
     },
     {
       "id": "handelsblatt-bd40163fec2ec553",
@@ -1336,7 +1448,7 @@
       "image": "https://images.handelsblatt.com/UyslC3jPS0Dt/cover/900/506/0/0/0/565/0.5/0.5/21.07.2026-hessen-kassel-bundesverteidigungsminister-boris-pistorius-m-spd-spricht-bei-seinem.jpg",
       "published": "2026-12-18T15:01:34+00:00",
       "category": "Wirtschaft",
-      "score": 72.53
+      "score": 72.29
     },
     {
       "id": "handelsblatt-a91a77903587fc80",
@@ -1348,7 +1460,7 @@
       "image": "https://images.handelsblatt.com/4HDW0eAyAS8L/cover/900/506/103/103/0/0/0.5/0.5/neuwagen-vom-vw-elektrobus-idbuzz-stehen-auf-einem-parkplatz.jpg",
       "published": "2026-12-18T15:01:10+00:00",
       "category": "Wirtschaft",
-      "score": 54.17
+      "score": 51.53
     },
     {
       "id": "golem-9248833365671841",
@@ -1360,7 +1472,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216560&amp;page=1&amp;ts=1797602402",
       "published": "2026-12-18T15:00:02+01:00",
       "category": "Technologie",
-      "score": 49.32
+      "score": 46.69
     },
     {
       "id": "handelsblatt-be6aba6e698503bc",
@@ -1372,7 +1484,7 @@
       "image": "https://images.handelsblatt.com/JG0re15-V5M7/cover/1280/720/0/0/0/0/0.5/0.5/.jpg",
       "published": "2026-12-18T14:57:22+00:00",
       "category": "Wirtschaft",
-      "score": 70.03
+      "score": 67.39
     },
     {
       "id": "golem-0303bf58a4d3356b",
@@ -1384,7 +1496,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216558&amp;page=1&amp;ts=1797601862",
       "published": "2026-12-18T14:51:02+01:00",
       "category": "Technologie",
-      "score": 60.77
+      "score": 58.13
     },
     {
       "id": "tagesschau-1216ff58c1331602",
@@ -1396,7 +1508,7 @@
       "image": "https://images.tagesschau.de/image/a7d9ddc7-29f7-4d48-a5a9-56818278a78c/AAABookomQ8/AAABnSSvrFg/16x9-big/proteste-israel-190.jpg?width=1920",
       "published": "2026-12-18T14:45:53+01:00",
       "category": "Politik",
-      "score": 71.64
+      "score": 69.0
     },
     {
       "id": "heise-643caf132fc49846",
@@ -1408,7 +1520,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/9/3-4e0147f0adf39f02.jpeg",
       "published": "2026-12-18T14:44:00+01:00",
       "category": "Technologie",
-      "score": 50.1
+      "score": 47.46
     },
     {
       "id": "handelsblatt-2a9540c1142dc939",
@@ -1420,7 +1532,7 @@
       "image": "https://images.handelsblatt.com/4Cr3aRM5xxlH/cover/900/506/0/0/191/965/0.5/0.5/harsha-deshmukh-it-chef-und-vorstand-von-boehringer-ingelheim.jpg",
       "published": "2026-12-18T14:43:44+00:00",
       "category": "Technologie",
-      "score": 50.93
+      "score": 48.29
     },
     {
       "id": "heise-1bd119e0d8f2a4dd",
@@ -1432,7 +1544,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/6/7/Windows-Updates-Nicht_erfolgreich-91957ba22818ba8e.jpeg",
       "published": "2026-12-18T14:41:00+01:00",
       "category": "Technologie",
-      "score": 50.06
+      "score": 47.42
     },
     {
       "id": "golem-dfe828ee6f6b8948",
@@ -1444,7 +1556,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216557&amp;page=1&amp;ts=1797600842",
       "published": "2026-12-18T14:34:02+01:00",
       "category": "Technologie",
-      "score": 48.96
+      "score": 46.32
     },
     {
       "id": "handelsblatt-68fc82200ee9e101",
@@ -1456,7 +1568,7 @@
       "image": "https://images.handelsblatt.com/Ow3lmznVMa63/cover/900/506/0/0/290/290/0.5/0.5/der-mitangeklagte-oliver-bellenhaus-strafverfahren-gegen-markus-braun-wegen-des-verdachts-des-gewer.jpg",
       "published": "2026-12-18T14:30:18+00:00",
       "category": "Panorama",
-      "score": 50.74
+      "score": 48.11
     },
     {
       "id": "deutsche-welle-952220003a04b1ab",
@@ -1468,7 +1580,7 @@
       "image": "https://static.dw.com/image/63890280_6.jpg",
       "published": "2026-12-18T14:24:00+00:00",
       "category": "Politik",
-      "score": 63.58
+      "score": 60.94
     },
     {
       "id": "handelsblatt-dc2abe28c352d746",
@@ -1480,7 +1592,7 @@
       "image": "https://images.handelsblatt.com/gVTK63vB79Ok/cover/1280/720/0/0/0/0/0.5/0.5/.jpg",
       "published": "2026-12-18T14:23:00+00:00",
       "category": "Politik",
-      "score": 71.64
+      "score": 69.0
     },
     {
       "id": "handelsblatt-da2368099d0d482f",
@@ -1492,7 +1604,7 @@
       "image": "https://images.handelsblatt.com/xfTCjaDsAYlK/cover/1280/720/0/0/0/0/0.5/0.5/.jpg",
       "published": "2026-12-18T14:22:00+00:00",
       "category": "Politik",
-      "score": 77.5
+      "score": 74.86
     },
     {
       "id": "handelsblatt-5119687e3f7647bc",
@@ -1504,7 +1616,7 @@
       "image": "https://images.handelsblatt.com/wXJGCdlp5wM4/cover/900/506/0/0/0/0/0.5/0.5/wrap.jpg",
       "published": "2026-12-18T14:21:00+00:00",
       "category": "Wirtschaft",
-      "score": 53.61
+      "score": 50.98
     },
     {
       "id": "tagesschau-0a3fbc9bba4bb996",
@@ -1516,7 +1628,7 @@
       "image": "https://images.tagesschau.de/image/f081e973-e1bf-4775-8a3e-01de28b5aaaf/AAABooLzGSA/AAABnSSvrFg/16x9-big/ezb-574.jpg?width=1920",
       "published": "2026-12-18T14:15:30+01:00",
       "category": "Wirtschaft",
-      "score": 62.7
+      "score": 60.07
     },
     {
       "id": "golem-2b7024ac5ff4b927",
@@ -1528,7 +1640,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216556&amp;page=1&amp;ts=1797599642",
       "published": "2026-12-18T14:14:02+01:00",
       "category": "Politik",
-      "score": 51.68
+      "score": 49.05
     },
     {
       "id": "deutsche-welle-fef872681a69eaf5",
@@ -1540,7 +1652,7 @@
       "image": "https://static.dw.com/image/80190085_6.jpg",
       "published": "2026-12-18T14:12:00+00:00",
       "category": "Nachrichten",
-      "score": 50.49
+      "score": 47.85
     },
     {
       "id": "handelsblatt-ae8a2b7f29e05e53",
@@ -1552,7 +1664,7 @@
       "image": "https://images.handelsblatt.com/91s0SGpnxcRx/cover/900/506/0/0/323/323/0.5/0.5/martin-herrenknecht.jpg",
       "published": "2026-12-18T14:10:52+00:00",
       "category": "Politik",
-      "score": 53.47
+      "score": 50.84
     },
     {
       "id": "handelsblatt-421f91190950bf43",
@@ -1564,7 +1676,7 @@
       "image": "https://images.handelsblatt.com/ICqN35GH-aBq/cover/900/506/0/0/107/106/0.5/0.5/us-praesident-trump.jpg",
       "published": "2026-12-18T14:09:23+00:00",
       "category": "Politik",
-      "score": 69.45
+      "score": 66.82
     },
     {
       "id": "tagesschau-ad88622408719443",
@@ -1576,7 +1688,7 @@
       "image": "https://images.tagesschau.de/image/ae10e36d-377b-4bb3-b56c-9c049e65773a/AAABoKWcoh4/AAABnSSvrFg/16x9-big/leipzig-flughafen-102.jpg?width=1920",
       "published": "2026-12-18T14:08:42+01:00",
       "category": "Nachrichten",
-      "score": 59.61
+      "score": 56.97
     },
     {
       "id": "handelsblatt-cd01e7d582e9b4f3",
@@ -1588,7 +1700,7 @@
       "image": "https://images.handelsblatt.com/hoV9YYkwgI1O/cover/900/506/0/0/107/106/0.5/0.5/bundesrat.jpg",
       "published": "2026-12-18T14:05:04+00:00",
       "category": "Politik",
-      "score": 53.39
+      "score": 50.76
     },
     {
       "id": "handelsblatt-ccb79fd81b069ff5",
@@ -1600,7 +1712,7 @@
       "image": "https://images.handelsblatt.com/aM2Fjv0nE8oD/cover/900/506/0/0/156/157/0.5/0.5/san-antonio-zambales-philippines-april-28-a-japanese-self-defense-forces-personnel-puts-a-japan.jpg",
       "published": "2026-12-18T14:04:58+00:00",
       "category": "Wirtschaft",
-      "score": 61.39
+      "score": 58.75
     },
     {
       "id": "handelsblatt-ee4b5968b12f51ce",
@@ -1612,7 +1724,7 @@
       "image": "https://images.handelsblatt.com/YCxyQP3sWZNb/cover/900/506/0/0/0/0/0.5/0.5/altersvorsorge-depot-nachgerechnet.jpg",
       "published": "2026-12-18T14:02:00+00:00",
       "category": "Wirtschaft",
-      "score": 53.35
+      "score": 50.71
     },
     {
       "id": "handelsblatt-49b857037640d965",
@@ -1624,7 +1736,7 @@
       "image": "https://images.handelsblatt.com/WCiHYqhn4WXp/cover/900/506/0/0/0/0/0.5/0.5/millenials.gif",
       "published": "2026-12-18T14:01:00+00:00",
       "category": "Wirtschaft",
-      "score": 53.33
+      "score": 50.7
     },
     {
       "id": "handelsblatt-93d822caaed073eb",
@@ -1636,7 +1748,7 @@
       "image": "https://images.handelsblatt.com/bEdAsaFmun00/cover/900/506/0/0/172/171/0.5/0.5/wirecard-kronzeuge-oliver-bellenhaus.jpg",
       "published": "2026-12-18T14:00:17+00:00",
       "category": "Panorama",
-      "score": 50.33
+      "score": 47.69
     },
     {
       "id": "handelsblatt-e13280be79bf264f",
@@ -1648,7 +1760,7 @@
       "image": "https://images.handelsblatt.com/gmNIwIXv9QoA/cover/900/506/0/0/0/363/0.5/0.5/archiv-27.08.2026-hessen-kassel-der-schriftzug-und-das-logo-von-rheinmetall-sind-auf-einem-tran.jpg",
       "published": "2026-12-18T14:00:16+00:00",
       "category": "Technologie",
-      "score": 50.32
+      "score": 47.69
     },
     {
       "id": "golem-e2f3b71b2d9708c5",
@@ -1660,7 +1772,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216006&amp;page=1&amp;ts=1797598802",
       "published": "2026-12-18T14:00:02+01:00",
       "category": "Wirtschaft",
-      "score": 51.49
+      "score": 48.85
     },
     {
       "id": "handelsblatt-444858c980c80506",
@@ -1672,31 +1784,7 @@
       "image": "https://images.handelsblatt.com/9nrZOjsRLQwl/cover/900/506/0/0/0/0/0.5/0.5/junge-akademiker-2.jpg",
       "published": "2026-12-18T13:58:00+00:00",
       "category": "Technologie",
-      "score": 50.29
-    },
-    {
-      "id": "handelsblatt-d325c40fbd6e404d",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "FIRE: „Wer finanziell unabhängig wird, gerät oft in eine Existenzkrise“",
-      "link": "https://www.handelsblatt.com/finanzen/vorsorge/fire-bewegung-wer-finanziell-unabhaengig-wird-geraet-oft-in-eine-existenzkrise/100149007.html",
-      "summary": "US-Autorin Vicki Robin gilt als geistige Vordenkerin der FIRE-Bewegung. Wie es ihr gelang, schon früh finanziell unabhängig zu werden – und warum sie die Frugalisten-Szene heute kritisch sieht.",
-      "image": "https://images.handelsblatt.com/AX-ptWd48RVC/cover/900/506/0/0/174/0/0.5/0.5/archiv-illustration-eine-frau-liest-am-20082011-in-einer-haengematte-am-bodensee-in-lindau-sch.jpg",
-      "published": "2026-12-18T13:57:00+00:00",
-      "category": "Technologie",
-      "score": 58.28
-    },
-    {
-      "id": "handelsblatt-317a13bc1653f866",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Bundesrat: Kein Erdkabel-Vorrang mehr bei neuen „Stromautobahnen“",
-      "link": "https://www.handelsblatt.com/politik/deutschland/bundesrat-kein-erdkabel-vorrang-mehr-bei-neuen-stromautobahnen/100279022.html",
-      "summary": "Beim Stromnetzausbau kommt es zu einer Änderung. Ein Antrag Niedersachsens findet keine Mehrheit.",
-      "image": "https://images.handelsblatt.com/U1fz8xiNxlfl/cover/900/506/0/0/107/106/0.5/0.5/stromleitungen.jpg",
-      "published": "2026-12-18T13:56:56+00:00",
-      "category": "Wirtschaft",
-      "score": 53.28
+      "score": 47.66
     },
     {
       "id": "golem-8518ab7bc5f2bc0f",
@@ -1708,7 +1796,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216555&amp;page=1&amp;ts=1797598322",
       "published": "2026-12-18T13:52:02+01:00",
       "category": "Technologie",
-      "score": 48.38
+      "score": 45.74
     },
     {
       "id": "deutsche-welle-c646ebb23d664459",
@@ -1720,7 +1808,7 @@
       "image": "https://static.dw.com/image/80236991_6.jpg",
       "published": "2026-12-18T13:51:00+00:00",
       "category": "Politik",
-      "score": 61.2
+      "score": 58.56
     },
     {
       "id": "golem-345104a24d34d4f6",
@@ -1732,7 +1820,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216546&amp;page=1&amp;ts=1797597602",
       "published": "2026-12-18T13:40:02+01:00",
       "category": "Technologie",
-      "score": 50.71
+      "score": 48.07
     },
     {
       "id": "deutsche-welle-695782dfdecdbcc5",
@@ -1744,7 +1832,7 @@
       "image": "https://static.dw.com/image/77654452_6.jpg",
       "published": "2026-12-18T13:40:00+00:00",
       "category": "Nachrichten",
-      "score": 50.04
+      "score": 47.41
     },
     {
       "id": "golem-bb79dc9ac7d8454b",
@@ -1756,7 +1844,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216040&amp;page=1&amp;ts=1797597002",
       "published": "2026-12-18T13:30:02+01:00",
       "category": "Technologie",
-      "score": 48.07
+      "score": 45.44
     },
     {
       "id": "tagesschau-74b8f537215c912e",
@@ -1768,7 +1856,7 @@
       "image": "https://images.tagesschau.de/image/17cc448b-fb6c-4490-8d2f-872f96a18cd6/AAABoojgQak/AAABnSSvrFg/16x9-big/bundesrat-506.jpg?width=1920",
       "published": "2026-12-18T13:25:41+01:00",
       "category": "Nachrichten",
-      "score": 51.01
+      "score": 48.38
     },
     {
       "id": "tagesschau-b03e4f9607eb2f99",
@@ -1780,7 +1868,7 @@
       "image": "https://images.tagesschau.de/image/bd60b617-030a-4c86-812a-c873b8d8e2b1/AAABobF4JXc/AAABnSSvrFg/16x9-big/afd-774.jpg?width=1920",
       "published": "2026-12-18T13:25:31+01:00",
       "category": "Nachrichten",
-      "score": 51.01
+      "score": 48.37
     },
     {
       "id": "tagesschau-69a3735cf389d7f6",
@@ -1792,7 +1880,7 @@
       "image": "https://images.tagesschau.de/image/82ae20f8-7cac-45b3-9164-047e05758e94/AAABookaHDk/AAABnSSvrFg/16x9-big/rechenzentrum-232.jpg?width=1920",
       "published": "2026-12-18T13:21:59+01:00",
       "category": "Politik",
-      "score": 69.96
+      "score": 67.32
     },
     {
       "id": "golem-128652553827ebd3",
@@ -1804,7 +1892,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216552&amp;page=1&amp;ts=1797596462",
       "published": "2026-12-18T13:21:02+01:00",
       "category": "Technologie",
-      "score": 47.95
+      "score": 45.31
     },
     {
       "id": "golem-8cb5d7ac44b1eb0f",
@@ -1816,7 +1904,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216549&amp;page=1&amp;ts=1797595082",
       "published": "2026-12-18T12:58:02+01:00",
       "category": "Technologie",
-      "score": 47.63
+      "score": 44.99
     },
     {
       "id": "netzpolitik-1581535ed7a3ffbf",
@@ -1828,7 +1916,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/1984-strassenszene-scaled-e1797593411688.jpg",
       "published": "2026-12-18T12:52:35+00:00",
       "category": "Politik",
-      "score": 65.38
+      "score": 62.75
     },
     {
       "id": "golem-65ba59bdea7cb36c",
@@ -1840,7 +1928,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216551&amp;page=1&amp;ts=1797594420",
       "published": "2026-12-18T12:47:00+01:00",
       "category": "Technologie",
-      "score": 47.47
+      "score": 44.84
     },
     {
       "id": "golem-c46838135f2b3f84",
@@ -1852,7 +1940,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216548&amp;page=1&amp;ts=1797594122",
       "published": "2026-12-18T12:42:02+01:00",
       "category": "Technologie",
-      "score": 47.4
+      "score": 44.77
     },
     {
       "id": "tagesschau-5b4836446d1828df",
@@ -1864,7 +1952,7 @@
       "image": "https://images.tagesschau.de/image/6901703a-2d15-4402-a9f5-27bc85315816/AAABoojPAgQ/AAABnSSvrFg/16x9-big/konjunktur-444.jpg?width=1920",
       "published": "2026-12-18T12:30:51+01:00",
       "category": "Wirtschaft",
-      "score": 53.25
+      "score": 50.61
     },
     {
       "id": "heise-418263aa6116cf95",
@@ -1876,7 +1964,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/5/8/2026-05-15-Tux-by_Larry_Ewing-GIMP-Linux_Problem-Aufmacher-cd3b314077a30a54.png",
       "published": "2026-12-18T12:30:00+01:00",
       "category": "Technologie",
-      "score": 48.24
+      "score": 45.6
     },
     {
       "id": "deutsche-welle-b0b6e668ec475b35",
@@ -1888,7 +1976,7 @@
       "image": "https://static.dw.com/image/80261585_6.jpg",
       "published": "2026-12-18T12:28:00+00:00",
       "category": "Nachrichten",
-      "score": 49.04
+      "score": 46.41
     },
     {
       "id": "golem-385a25ba4a43aac6",
@@ -1900,7 +1988,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216535&amp;page=1&amp;ts=1797591781",
       "published": "2026-12-18T12:03:01+01:00",
       "category": "Technologie",
-      "score": 46.86
+      "score": 44.23
     },
     {
       "id": "netzpolitik-d1b7c58a3824fe55",
@@ -1912,7 +2000,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/dyou_geolocation_1900.jpg",
       "published": "2026-12-18T11:52:21+00:00",
       "category": "Politik",
-      "score": 48.55
+      "score": 45.91
     },
     {
       "id": "golem-53341407057ce708",
@@ -1924,7 +2012,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216544&amp;page=1&amp;ts=1797590762",
       "published": "2026-12-18T11:46:02+01:00",
       "category": "Technologie",
-      "score": 46.63
+      "score": 43.99
     },
     {
       "id": "golem-0510e8b53e1d5e58",
@@ -1936,7 +2024,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216543&amp;page=1&amp;ts=1797589681",
       "published": "2026-12-18T11:28:01+01:00",
       "category": "Technologie",
-      "score": 46.38
+      "score": 43.74
     },
     {
       "id": "tagesschau-0c64e0330c01ff71",
@@ -1948,7 +2036,7 @@
       "image": "https://images.tagesschau.de/image/a9f242ca-84fb-4473-bb09-f42760583ba8/AAABooitSrI/AAABnSSvrFg/16x9-big/spritpreise-354.jpg?width=1920",
       "published": "2026-12-18T11:23:08+01:00",
       "category": "Politik",
-      "score": 52.31
+      "score": 49.67
     },
     {
       "id": "deutsche-welle-e549cc6fd47ece8d",
@@ -1960,7 +2048,7 @@
       "image": "https://static.dw.com/image/80224290_6.jpg",
       "published": "2026-12-18T11:17:00+00:00",
       "category": "Nachrichten",
-      "score": 48.06
+      "score": 45.42
     },
     {
       "id": "golem-eb0c395e459ed19f",
@@ -1972,7 +2060,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216542&amp;page=1&amp;ts=1797588841",
       "published": "2026-12-18T11:14:01+01:00",
       "category": "Technologie",
-      "score": 46.18
+      "score": 43.55
     },
     {
       "id": "deutsche-welle-fe2bd0d97fa22ac7",
@@ -1984,7 +2072,7 @@
       "image": "https://static.dw.com/image/79673869_6.jpg",
       "published": "2026-12-18T11:00:00+00:00",
       "category": "Nachrichten",
-      "score": 47.82
+      "score": 45.18
     },
     {
       "id": "golem-a442a0c8b348ec64",
@@ -1996,7 +2084,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216538&amp;page=1&amp;ts=1797587881",
       "published": "2026-12-18T10:58:01+01:00",
       "category": "Technologie",
-      "score": 45.96
+      "score": 43.32
     },
     {
       "id": "deutsche-welle-3789c566b53f3dcc",
@@ -2008,7 +2096,7 @@
       "image": "https://static.dw.com/image/79289234_6.jpg",
       "published": "2026-12-18T10:58:00+00:00",
       "category": "Nachrichten",
-      "score": 47.79
+      "score": 45.16
     },
     {
       "id": "tagesschau-3d97c468a9bf39b9",
@@ -2020,7 +2108,7 @@
       "image": "https://images.tagesschau.de/image/84d3f0fe-050f-45ad-976e-cf0e59fb0d84/AAABm_7gEkw/AAABnSSvrFg/16x9-big/dobrindt-400.jpg?width=1920",
       "published": "2026-12-18T10:49:53+01:00",
       "category": "Politik",
-      "score": 51.85
+      "score": 49.21
     },
     {
       "id": "golem-eaf0dae64fb975cd",
@@ -2032,7 +2120,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216539&amp;page=1&amp;ts=1797586980",
       "published": "2026-12-18T10:43:00+01:00",
       "category": "Technologie",
-      "score": 45.75
+      "score": 43.12
     },
     {
       "id": "tagesschau-dcdb11c0070d6404",
@@ -2044,22 +2132,7 @@
       "image": "https://images.tagesschau.de/image/b1b01980-9c97-43ca-85cf-10bfa949305c/AAABooiDs3o/AAABnSSvrFg/16x9-big/trump-5496.jpg?width=1920",
       "published": "2026-12-18T10:39:20+01:00",
       "category": "Politik",
-      "score": 77.5,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutsche-welle",
-            "title": "Trumps Veto gekippt: Was nun mit den Epstein-Files passiert",
-            "link": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "USA: Überwältigende Mehrheit: Kongress überstimmt Trumps Veto zu Epstein-Akten",
-            "link": "https://www.handelsblatt.com/video/politik/usa-ueberwaeltigende-mehrheit-kongress-ueberstimmt-trumps-veto-zu-epstein-akten/100278950.html"
-          }
-        ]
-      }
+      "score": 74.86
     },
     {
       "id": "golem-44aaed24bdb2ea92",
@@ -2071,7 +2144,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216541&amp;page=1&amp;ts=1797586382",
       "published": "2026-12-18T10:33:02+01:00",
       "category": "Politik",
-      "score": 56.61
+      "score": 53.98
     },
     {
       "id": "heise-70253a8d5def010c",
@@ -2083,7 +2156,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/8/9/virtualbox-a7a8a7cad0b32ed5.png",
       "published": "2026-12-18T10:33:00+01:00",
       "category": "Technologie",
-      "score": 46.61
+      "score": 43.98
     },
     {
       "id": "golem-4b648865f997a7e0",
@@ -2095,7 +2168,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216536&amp;page=1&amp;ts=1797586022",
       "published": "2026-12-18T10:27:02+01:00",
       "category": "Technologie",
-      "score": 45.53
+      "score": 42.89
     },
     {
       "id": "netzpolitik-9b404e91f94c3856",
@@ -2107,7 +2180,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago0890056854h-scaled.jpg",
       "published": "2026-12-18T10:20:30+00:00",
       "category": "Politik",
-      "score": 69.96
+      "score": 67.32
     },
     {
       "id": "golem-c1658272f7ce6ca4",
@@ -2119,7 +2192,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216537&amp;page=1&amp;ts=1797585482",
       "published": "2026-12-18T10:18:02+01:00",
       "category": "Technologie",
-      "score": 45.4
+      "score": 42.77
     },
     {
       "id": "tagesschau-0e10089267ddad8d",
@@ -2131,7 +2204,7 @@
       "image": "https://images.tagesschau.de/image/0099c397-531d-4841-8df1-529a22ccee96/AAABooh6EXQ/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2266.jpg?width=1920",
       "published": "2026-12-18T10:14:17+01:00",
       "category": "Politik",
-      "score": 83.53,
+      "score": 83.29,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -2158,7 +2231,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216533&amp;page=1&amp;ts=1797583922",
       "published": "2026-12-18T09:52:02+01:00",
       "category": "Technologie",
-      "score": 45.04
+      "score": 42.41
     },
     {
       "id": "deutsche-welle-4053d52bde8bdc62",
@@ -2170,7 +2243,7 @@
       "image": "https://static.dw.com/image/79967933_6.jpg",
       "published": "2026-12-18T09:21:00+00:00",
       "category": "Politik",
-      "score": 83.53
+      "score": 83.29
     },
     {
       "id": "tagesschau-fa51280dfb28b2a2",
@@ -2182,7 +2255,7 @@
       "image": "https://images.tagesschau.de/image/78f39c08-df23-4c63-9100-d7938500c498/AAABob9uzSc/AAABnSSvrFg/16x9-big/wadephul-432.jpg?width=1920",
       "published": "2026-12-18T09:14:40+01:00",
       "category": "Politik",
-      "score": 50.52
+      "score": 47.89
     },
     {
       "id": "golem-53f91987d17ff092",
@@ -2194,7 +2267,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216534&amp;page=1&amp;ts=1797581581",
       "published": "2026-12-18T09:13:01+01:00",
       "category": "Technologie",
-      "score": 44.5
+      "score": 41.87
     },
     {
       "id": "tagesschau-17324c74e0e5d2ab",
@@ -2206,7 +2279,7 @@
       "image": "https://images.tagesschau.de/image/05317718-cae9-4204-a2c1-ae0d504932c8/AAABoogj8Lo/AAABnSSvrFg/16x9-big/peru-erdrutsch-100.jpg?width=1920",
       "published": "2026-12-18T08:53:06+01:00",
       "category": "Technologie",
-      "score": 47.23
+      "score": 44.59
     },
     {
       "id": "heise-387318f7ea6e1d3d",
@@ -2218,7 +2291,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/3/shutterstock_680078968-630ceadbe35732f6.jpeg",
       "published": "2026-12-18T08:42:00+01:00",
       "category": "Technologie",
-      "score": 45.07
+      "score": 42.43
     },
     {
       "id": "golem-d2f45e8f32beb82b",
@@ -2230,7 +2303,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216503&amp;page=1&amp;ts=1797579602",
       "published": "2026-12-18T08:40:02+01:00",
       "category": "Wirtschaft",
-      "score": 47.04
+      "score": 44.41
     },
     {
       "id": "golem-fdba26d8d77a9ca8",
@@ -2242,7 +2315,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216532&amp;page=1&amp;ts=1797579301",
       "published": "2026-12-18T08:35:01+01:00",
       "category": "Technologie",
-      "score": 43.97
+      "score": 41.34
     },
     {
       "id": "golem-58a61e734417a3ec",
@@ -2254,7 +2327,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216528&amp;page=1&amp;ts=1797578882",
       "published": "2026-12-18T08:28:02+01:00",
       "category": "Technologie",
-      "score": 43.88
+      "score": 41.24
     },
     {
       "id": "golem-f5f6a95e24f737c6",
@@ -2266,7 +2339,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216531&amp;page=1&amp;ts=1797578401",
       "published": "2026-12-18T08:20:01+01:00",
       "category": "Technologie",
-      "score": 43.77
+      "score": 41.13
     },
     {
       "id": "deutsche-welle-567e78963765a9fe",
@@ -2278,7 +2351,7 @@
       "image": "https://static.dw.com/image/75001273_6.jpg",
       "published": "2026-12-18T08:01:00+00:00",
       "category": "Politik",
-      "score": 64.33
+      "score": 61.7
     },
     {
       "id": "golem-451acf6a02a8fa99",
@@ -2290,7 +2363,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216529&amp;page=1&amp;ts=1797577201",
       "published": "2026-12-18T08:00:01+01:00",
       "category": "Technologie",
-      "score": 43.49
+      "score": 40.85
     },
     {
       "id": "deutsche-welle-ca7aab27f7316b9f",
@@ -2302,7 +2375,7 @@
       "image": "https://static.dw.com/image/76620876_6.jpg",
       "published": "2026-12-18T07:57:00+00:00",
       "category": "Nachrichten",
-      "score": 45.28
+      "score": 42.64
     },
     {
       "id": "golem-4c10ba7b9fb764cf",
@@ -2314,7 +2387,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216527&amp;page=1&amp;ts=1797576541",
       "published": "2026-12-18T07:49:01+01:00",
       "category": "Technologie",
-      "score": 43.34
+      "score": 40.7
     },
     {
       "id": "tagesschau-99de26a9875d1a61",
@@ -2326,7 +2399,7 @@
       "image": "https://images.tagesschau.de/image/7fbea5d4-17e3-4009-a8fd-e087d76ceec2/AAABoofadUU/AAABnSSvrFg/16x9-big/11km-bahn-100.jpg?width=1920",
       "published": "2026-12-18T07:32:50+01:00",
       "category": "Nachrichten",
-      "score": 46.11
+      "score": 43.47
     },
     {
       "id": "golem-31446c0388602377",
@@ -2338,7 +2411,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216526&amp;page=1&amp;ts=1797575282",
       "published": "2026-12-18T07:28:02+01:00",
       "category": "Technologie",
-      "score": 43.04
+      "score": 40.41
     },
     {
       "id": "deutsche-welle-a16f405300b47332",
@@ -2350,7 +2423,7 @@
       "image": "https://static.dw.com/image/79605830_6.jpg",
       "published": "2026-12-18T07:21:00+00:00",
       "category": "Politik",
-      "score": 47.78
+      "score": 45.14
     },
     {
       "id": "tagesschau-27512473e0bd7fa9",
@@ -2362,7 +2435,7 @@
       "image": "https://images.tagesschau.de/image/916192a4-aa36-49a4-89c3-73622ffb7ba9/AAABoojj_pY/AAABnSSvrFg/16x9-big/seda-basay-yildiz-103.jpg?width=1920",
       "published": "2026-12-18T07:19:15+01:00",
       "category": "Nachrichten",
-      "score": 45.92
+      "score": 43.29
     },
     {
       "id": "golem-b708949ae1224e3a",
@@ -2374,7 +2447,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216409&amp;page=1&amp;ts=1797574502",
       "published": "2026-12-18T07:15:02+01:00",
       "category": "Technologie",
-      "score": 42.86
+      "score": 40.23
     },
     {
       "id": "golem-f2e97331db92e8d8",
@@ -2386,7 +2459,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216525&amp;page=1&amp;ts=1797574441",
       "published": "2026-12-18T07:14:01+01:00",
       "category": "Technologie",
-      "score": 42.85
+      "score": 40.21
     },
     {
       "id": "heise-32ca498ea98a437c",
@@ -2398,7 +2471,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/0/3/shutterstock_2735914303-b4de5a047707c603.jpeg",
       "published": "2026-12-18T07:00:00+01:00",
       "category": "Technologie",
-      "score": 43.65
+      "score": 41.02
     },
     {
       "id": "heise-414396ba934fd660",
@@ -2410,7 +2483,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/9/0/shutterstock_1742839835-bcf5d5e365d36f3b.jpeg",
       "published": "2026-12-18T06:57:00+01:00",
       "category": "Wirtschaft",
-      "score": 46.61
+      "score": 43.98
     },
     {
       "id": "tagesschau-26cb0d1facf7acc1",
@@ -2422,7 +2495,7 @@
       "image": "https://images.tagesschau.de/image/df045155-5838-4a01-9742-57add1fa8dc0/AAABooRRokA/AAABnSSvrFg/16x9-big/schwarzbuch-boerse-100.jpg?width=1920",
       "published": "2026-12-18T06:08:12+01:00",
       "category": "Wirtschaft",
-      "score": 47.93
+      "score": 45.3
     },
     {
       "id": "tagesschau-5738faf7bacceeac",
@@ -2434,7 +2507,7 @@
       "image": "https://images.tagesschau.de/image/ea8cd65f-7783-43e9-9a68-c40cfd947488/AAABoocyu0U/AAABnSSvrFg/16x9-big/trump-5488.jpg?width=1920",
       "published": "2026-12-18T05:00:39+01:00",
       "category": "Politik",
-      "score": 77.5
+      "score": 74.86
     },
     {
       "id": "netzpolitik-b34a39034af49b76",
@@ -2446,7 +2519,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/hannah-busing-Zyx1bK9mqmA-unsplash1-scaled.jpg",
       "published": "2026-12-18T05:00:26+00:00",
       "category": "Wirtschaft",
-      "score": 58.83
+      "score": 56.19
     },
     {
       "id": "tagesschau-f3c45867a736f704",
@@ -2458,7 +2531,7 @@
       "image": "https://images.tagesschau.de/image/6129f3e6-9ae0-4413-ba57-2a7322fd2873/AAABoocEgW0/AAABnSSvrFg/16x9-big/bundestag-1534.jpg?width=1920",
       "published": "2026-12-18T04:51:55+01:00",
       "category": "Politik",
-      "score": 54.88
+      "score": 52.24
     },
     {
       "id": "tagesschau-f1305125de2a09c8",
@@ -2470,7 +2543,7 @@
       "image": "https://images.tagesschau.de/image/ecbe9d19-8ec5-4676-aba8-0275bb2cb1e9/AAABooboGGY/AAABnSSvrFg/16x9-big/bundesrat-496.jpg?width=1920",
       "published": "2026-12-18T03:03:27+01:00",
       "category": "Politik",
-      "score": 67.7
+      "score": 65.06
     },
     {
       "id": "tagesschau-c6dff313092e68b7",
@@ -2482,7 +2555,7 @@
       "image": "https://images.tagesschau.de/image/bb1651ca-5e39-4621-830a-0671a8b37d6c/AAABooZQcpY/AAABnSSvrFg/16x9-big/reservisten-124.jpg?width=1920",
       "published": "2026-12-18T01:07:46+01:00",
       "category": "Politik",
-      "score": 51.76
+      "score": 49.13
     },
     {
       "id": "tagesschau-698f48246b8e577c",
@@ -2494,7 +2567,7 @@
       "image": "https://images.tagesschau.de/image/bdb99442-ec2b-4aa1-ad44-eb32e24e1e3e/AAABooW_YDI/AAABnSSvrFg/16x9-big/lutnick-112.jpg?width=1920",
       "published": "2026-12-17T22:27:17+01:00",
       "category": "Politik",
-      "score": 41.53
+      "score": 38.9
     },
     {
       "id": "heise-16ee2a9774c2fa91",
@@ -2506,7 +2579,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/2/6/Google_Anmelden-03d9367e6f1ae097.png",
       "published": "2026-12-17T22:00:00+01:00",
       "category": "Technologie",
-      "score": 36.15
+      "score": 33.52
     },
     {
       "id": "deutsche-welle-e4197e070e923cfc",
@@ -2518,7 +2591,7 @@
       "image": "https://static.dw.com/image/80245812_6.jpg",
       "published": "2026-12-17T20:58:00+00:00",
       "category": "Panorama",
-      "score": 36.13
+      "score": 33.49
     },
     {
       "id": "tagesschau-9f4dca9c469a25d1",
@@ -2530,7 +2603,7 @@
       "image": "https://images.tagesschau.de/image/cf6ecaee-fb51-4a65-ac28-eab37e0dab79/AAABooVJXtI/AAABnSSvrFg/16x9-big/kongress-162.jpg?width=1920",
       "published": "2026-12-17T20:22:08+01:00",
       "category": "Politik",
-      "score": 77.5
+      "score": 74.86
     },
     {
       "id": "golem-321161f7d8acafef",
@@ -2542,19 +2615,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216524&amp;page=1&amp;ts=1797535081",
       "published": "2026-12-17T20:18:01+01:00",
       "category": "Technologie",
-      "score": 33.74
-    },
-    {
-      "id": "tagesschau-e97805f1145960bc",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
-      "summary": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Milliardeninvestitionen.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/dc4291c6-d9aa-4f67-b320-c00a3c944acb/AAABoV0_7EA/AAABnSSvrFg/16x9-big/netflix-248.jpg?width=1920",
-      "published": "2026-12-17T19:31:39+01:00",
-      "category": "Politik",
-      "score": 47.09
+      "score": 31.1
     },
     {
       "id": "deutsche-welle-297454956875dab5",
@@ -2566,7 +2627,7 @@
       "image": "https://static.dw.com/image/80246785_6.jpg",
       "published": "2026-12-17T19:10:00+00:00",
       "category": "Politik",
-      "score": 77.5
+      "score": 74.86
     },
     {
       "id": "heise-ac5b908b11711b5a",
@@ -2578,7 +2639,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/5/7/shutterstock_1932536813-252a9c53e1bd5743.jpeg",
       "published": "2026-12-17T18:52:00+01:00",
       "category": "Politik",
-      "score": 36.54
+      "score": 33.91
     },
     {
       "id": "golem-78fa96d2dc6993cf",
@@ -2590,7 +2651,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216408&amp;page=1&amp;ts=1797529502",
       "published": "2026-12-17T18:45:02+01:00",
       "category": "Technologie",
-      "score": 32.45
+      "score": 29.81
     },
     {
       "id": "heise-08d9fd0e59110b35",
@@ -2602,7 +2663,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/6/1/shutterstock_1696906258-fb1ea126f1d6d0b6.jpeg",
       "published": "2026-12-17T17:14:00+01:00",
       "category": "Technologie",
-      "score": 32.18
+      "score": 29.55
     },
     {
       "id": "netzpolitik-3b007c6aef9ce2aa",
@@ -2614,7 +2675,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago0889376712h-scaled-e1797524394413.jpg",
       "published": "2026-12-17T16:57:56+00:00",
       "category": "Politik",
-      "score": 32.79
+      "score": 30.16
     },
     {
       "id": "heise-864a91ab6cc51945",
@@ -2626,7 +2687,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/4/6/AVM_Lifestyle_2023_0657_FRITZBox_4050-af9373fe246c9ef3-52648b97d422826d.jpeg",
       "published": "2026-12-17T16:32:00+01:00",
       "category": "Technologie",
-      "score": 31.6
+      "score": 28.96
     },
     {
       "id": "netzpolitik-f3f19efaaf5794ae",
@@ -2638,7 +2699,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago0133758364h_1900.jpg",
       "published": "2026-12-17T15:58:32+00:00",
       "category": "Technologie",
-      "score": 28.97
+      "score": 26.33
     },
     {
       "id": "heise-fcb5c5ddfdc2b449",
@@ -2650,7 +2711,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg",
       "published": "2026-12-17T15:30:00+01:00",
       "category": "Technologie",
-      "score": 30.74
+      "score": 28.1
     },
     {
       "id": "heise-7ca25e57a23db4e0",
@@ -2662,7 +2723,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/0/6/original-6f5e387650ffc002.jpeg",
       "published": "2026-12-17T15:05:00+01:00",
       "category": "Technologie",
-      "score": 30.39
+      "score": 27.75
     },
     {
       "id": "deutsche-welle-bfbe5224b1cbc4bb",
@@ -2674,7 +2735,7 @@
       "image": "https://static.dw.com/image/80248705_6.jpg",
       "published": "2026-12-17T15:01:00+00:00",
       "category": "Nachrichten",
-      "score": 31.17
+      "score": 28.53
     },
     {
       "id": "deutsche-welle-2694d37bb1c830b3",
@@ -2686,7 +2747,7 @@
       "image": "https://static.dw.com/image/80252089_6.jpg",
       "published": "2026-12-17T15:00:00+00:00",
       "category": "Politik",
-      "score": 34.15
+      "score": 31.52
     },
     {
       "id": "heise-d0a053bc98b67566",
@@ -2698,7 +2759,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/8/1/1-robert-heinrich-ndhs-2026-57dfd6d10dd39ea2.jpeg",
       "published": "2026-12-17T14:50:00+01:00",
       "category": "Politik",
-      "score": 33.18
+      "score": 30.55
     },
     {
       "id": "deutsche-welle-9ec982d833fa2be5",
@@ -2710,7 +2771,7 @@
       "image": "https://static.dw.com/image/75778185_6.jpg",
       "published": "2026-12-17T14:35:00+00:00",
       "category": "Nachrichten",
-      "score": 38.81
+      "score": 36.17
     },
     {
       "id": "heise-ce0eb2f2ab0a4011",
@@ -2722,7 +2783,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/2/shutterstock_2393083399-27ec51378f09bb05.jpeg",
       "published": "2026-12-17T14:33:00+01:00",
       "category": "Politik",
-      "score": 40.95
+      "score": 38.31
     },
     {
       "id": "netzpolitik-77fd5e960f21aa74",
@@ -2734,7 +2795,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/bruno-gencarelli-e1797510376714.jpg",
       "published": "2026-12-17T14:27:02+00:00",
       "category": "Politik",
-      "score": 38.7
+      "score": 36.06
     },
     {
       "id": "heise-51e6522f9fd3bc94",
@@ -2746,7 +2807,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/4/Gemini-Live-Duplex-1-fce3f01b316dba09.png",
       "published": "2026-12-17T14:12:00+01:00",
       "category": "Technologie",
-      "score": 29.65
+      "score": 27.02
     },
     {
       "id": "heise-541187b425d29b9a",
@@ -2758,7 +2819,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/5/4/P-066743_00-04_01-ORIGINAL-957716-00615e80b132b74a.jpeg",
       "published": "2026-12-17T13:30:00+01:00",
       "category": "Technologie",
-      "score": 29.07
+      "score": 26.43
     },
     {
       "id": "netzpolitik-e1b7c300aa0ebe7d",
@@ -2770,7 +2831,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/icons8-team-OLzlXZm_mOw-unsplashcrop-scaled.jpg",
       "published": "2026-12-17T12:59:32+00:00",
       "category": "Wirtschaft",
-      "score": 29.48
+      "score": 26.85
     },
     {
       "id": "netzpolitik-230ccd59a1389507",
@@ -2782,7 +2843,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/linie-koks-drogen-euro-scaled.jpg",
       "published": "2026-12-17T12:18:14+00:00",
       "category": "Politik",
-      "score": 38.81
+      "score": 36.17
     },
     {
       "id": "deutsche-welle-e98269dc4b530128",
@@ -2794,7 +2855,7 @@
       "image": "https://static.dw.com/image/80075315_6.jpg",
       "published": "2026-12-17T11:29:00+00:00",
       "category": "Politik",
-      "score": 39.22
+      "score": 36.59
     },
     {
       "id": "deutsche-welle-b5b7965e772bda8d",
@@ -2806,7 +2867,7 @@
       "image": "https://static.dw.com/image/80114561_6.jpg",
       "published": "2026-12-17T11:26:00+00:00",
       "category": "Nachrichten",
-      "score": 28.18
+      "score": 25.55
     },
     {
       "id": "deutsche-welle-4621abed5dcd782d",
@@ -2818,7 +2879,7 @@
       "image": "https://static.dw.com/image/80247803_6.jpg",
       "published": "2026-12-17T10:39:00+00:00",
       "category": "Nachrichten",
-      "score": 27.53
+      "score": 24.89
     },
     {
       "id": "deutsche-welle-1ed2d621b639a5ed",
@@ -2830,7 +2891,7 @@
       "image": "https://static.dw.com/image/69353723_6.jpg",
       "published": "2026-12-17T10:35:00+00:00",
       "category": "Nachrichten",
-      "score": 27.47
+      "score": 24.84
     },
     {
       "id": "netzpolitik-9a41fb21248892ca",
@@ -2842,7 +2903,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/macron-portraet.jpg",
       "published": "2026-12-17T10:22:08+00:00",
       "category": "Politik",
-      "score": 27.3
+      "score": 24.66
     },
     {
       "id": "deutsche-welle-aebc8ab81c63f106",
@@ -2854,7 +2915,7 @@
       "image": "https://static.dw.com/image/80247174_6.jpg",
       "published": "2026-12-17T10:19:00+00:00",
       "category": "Nachrichten",
-      "score": 27.25
+      "score": 24.62
     },
     {
       "id": "deutsche-welle-7c212f8d73591594",
@@ -2866,7 +2927,7 @@
       "image": "https://static.dw.com/image/80225282_6.jpg",
       "published": "2026-12-17T09:38:00+00:00",
       "category": "Politik",
-      "score": 37.68
+      "score": 35.05
     },
     {
       "id": "heise-e0b43cc4012524c3",
@@ -2878,7 +2939,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/2/0/2025-05-16-0101-Attack-036535ee0766b3fc.jpeg",
       "published": "2026-12-17T09:21:00+01:00",
       "category": "Technologie",
-      "score": 25.61
+      "score": 22.98
     }
   ]
 }
