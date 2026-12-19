@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-19T14:49:50.831587+00:00",
+  "generatedAt": "2026-12-19T18:58:21.741655+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "deutschlandfunk-051d1a0f8d3ef72b",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - 66-jähriger Russe soll für Anschlag im Zentrums Kiews mit vier Toten verantwortlich sein",
+      "link": "https://www.deutschlandfunk.de/66-jaehriger-russe-soll-fuer-anschlag-im-zentrums-kiews-mit-vier-toten-verantwortlich-sein-100.html",
+      "summary": "Rund eine Woche nach einem Bombenanschlag im Zentrum Kiews hat der ukrainische Geheimdienst einen Tatverdächtigen identifiziert.",
+      "image": "https://bilder.deutschlandfunk.de/3a/dc/ef/2f/3adcef2f-8d1e-48d0-ae70-defc3ffe6aab/ukraine-kiew-anschlag-attentat-bombenanschlag-autobombe-tatort-polizei-100-1920x1920.jpg",
+      "published": "2026-12-19T19:40:20+01:00",
+      "category": "Politik",
+      "score": 85.75,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Ukrainer greifen Drohnen-Stützpunkt in Russland an",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html"
+          }
+        ]
+      }
+    },
     {
       "id": "tagesschau-f353b4e63461ad1f",
       "source": "tagesschau",
@@ -12,7 +34,7 @@
       "image": "https://images.tagesschau.de/image/7907d5c6-53e9-4b9a-8acb-8f5ef0d59fba/AAABoogAlNU/AAABnSSvrFg/16x9-big/epstein-186.jpg?width=1920",
       "published": "2026-12-19T15:36:27+01:00",
       "category": "Politik",
-      "score": 83.49,
+      "score": 80.04,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -30,38 +52,77 @@
       }
     },
     {
-      "id": "tagesschau-4b32d361556ba884",
+      "id": "tagesschau-6dd6b5c57f06ea0c",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-      "link": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-      "summary": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1920",
-      "published": "2026-12-19T05:00:25+01:00",
-      "category": "Nachrichten",
-      "score": 78.53,
+      "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+      "summary": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt . Von F. Boeselager. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/cc1463d6-d6eb-45bd-8115-482b4b7dd718/AAABoo3q96w/AAABnSSvrFg/16x9-big/israel-protest-feuer-fahne-100.jpg?width=1920",
+      "published": "2026-12-19T12:12:25+01:00",
+      "category": "Politik",
+      "score": 78.75,
       "coverage": {
-        "sourceCount": 5,
+        "sourceCount": 2,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "10. Jahrestag - Merz: Terroranschlag auf dem Breitscheidplatz hat tiefe Wunden gerissen",
-            "link": "https://www.deutschlandfunk.de/merz-terroranschlag-auf-dem-breitscheidplatz-hat-tiefe-wunden-gerissen-100.html"
+            "title": "Nach Regierungswechsel - Zehntausende zu neuen Protesten gegen Eisenkots Regierung erwartet",
+            "link": "https://www.deutschlandfunk.de/zehntausende-zu-neuen-protesten-gegen-eisenkots-regierung-erwartet-100.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-e30dfb745ece8c36",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Bayern: Neue Doppelspitze der Freien Wähler",
+      "link": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
+      "summary": "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt: Digitalminister Mehring und Landrätin Rahm bilden das neue Führungsduo.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/c68d1d64-90a2-4c29-a13e-5793775f7aa6/AAABoo9UKeI/AAABnSSvrFg/16x9-big/freie-waehler-148.jpg?width=1920",
+      "published": "2026-12-19T18:23:07+01:00",
+      "category": "Politik",
+      "score": 78.75,
+      "coverage": {
+        "sourceCount": 4,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Nach Tod Aiwangers - Freie Wähler in Bayern: Mehring und Rahm als neue Landesvorsitzende gewählt",
+            "link": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-mehring-und-rahm-als-neue-landesvorsitzende-gewaehlt-104.html"
           },
           {
             "source": "spiegel",
-            "title": "Berlin: Islamist plante womöglich Anschlag auf Weihnachtsmarkt – Festnahme",
-            "link": "https://www.spiegel.de/panorama/justiz/berlin-islamist-plante-womoeglich-anschlag-auf-weihnachtsmarkt-festnahme-a-31587047-235b-4af9-b809-fefae7f82ea8#ref=rss"
+            "title": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
+            "link": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3#ref=rss"
           },
           {
             "source": "handelsblatt",
-            "title": "Sorge vor Anschlägen: 10 Jahre nach Terroranschlag – Ermittler nehmen Gefährder in Berlin aus Sorge vor Anschlag fest",
-            "link": "https://www.handelsblatt.com/politik/deutschland/is-anhaenger-ermittler-nehmen-gefaehrder-aus-sorge-vor-anschlag-fest/100279158.html"
-          },
+            "title": "Parteitag in München: Mehring und Rahm – Bayerns Freie Wähler haben Führungsduo",
+            "link": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-3aea09cdff314ce0",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nahost - Syrien und Nepal drängen auf UNO-Untersuchung nach Tod von Blauhelmsoldaten",
+      "link": "https://www.deutschlandfunk.de/syrien-und-nepal-draengen-auf-uno-untersuchung-nach-tod-von-blauhelmsoldaten-100.html",
+      "summary": "Nach dem Tod von vier Blauhelmsoldaten in Syrien durch israelischen Beschuss fordern Syrien und Nepal eine Untersuchung unter Führung der UNO.",
+      "image": "https://bilder.deutschlandfunk.de/b4/92/45/dd/b49245dd-2e65-4201-8099-86a1aaea2bd1/syrien-israel-un-friedenssoldat-verletzung-militaerfschlag-einsatz-100-1920x1920.jpg",
+      "published": "2026-12-19T19:40:20+01:00",
+      "category": "Politik",
+      "score": 77.75,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
           {
-            "source": "deutsche-welle",
-            "title": "Weihnachtsmarkt-Attentat 2016 in Berlin: zehn Jahre Trauer",
-            "link": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
+            "source": "handelsblatt",
+            "title": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
+            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html"
           }
         ]
       }
@@ -74,21 +135,45 @@
       "link": "https://www.deutschlandfunk.de/rot-kreuz-komitee-verzeichnet-hohe-vermisstenzahlen-100.html",
       "summary": "Das Internationale Komitee vom Roten Kreuz verzeichnet im russischen Krieg gegen die Ukraine so hohe Vermisstenzahlen wie seit dem Zweiten Weltkrieg nicht mehr. Monatlich würden rund 10.000 weitere Vermisste registriert, sagte IKRK-Präsidentin Spoljaric dem Redaktionsnetzwerk Deutschland. Russland verweigere dem Komitee zudem weiterhin den Zugang zu Kriegsgefangenen.",
       "image": "https://bilder.deutschlandfunk.de/e1/4e/4f/e3/e14e4fe3-9f68-43c1-8f44-f5a19d9cbb2b/mirjana-spoljaric-egger-praesidentin-internationales-komitee-rotes-kreuz-ikrk-100-1920x1920.jpg",
-      "published": "2026-12-19T15:46:21+01:00",
+      "published": "2026-12-19T19:40:20+01:00",
       "category": "Politik",
-      "score": 77.95
+      "score": 77.75
     },
     {
-      "id": "handelsblatt-023552e5d044cdbc",
+      "id": "spiegel-2813160fe53da86b",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukraine: Wird Putin von den eigenen Generälen getäuscht?",
+      "link": "https://www.spiegel.de/ausland/ukraine-wird-putin-von-den-eigenen-generaelen-getaeuscht-a-7360c47c-0d79-4c33-80ca-c700106ce9b2#ref=rss",
+      "summary": "Anfang Dezember verkündete Kremlchef Wladimir Putin massive Geländegewinne seiner Truppen im Ukrainekrieg, die es so nicht gibt. Eine Analyse der »New York Times« legt nahe: Seine Generäle zeigen ihm offenbar falsche Karten.",
+      "image": "https://cdn.prod.www.spiegel.de/images/5575a340-c59d-4a7f-a9ca-b43a23964826_w1200_r1.778_fpx66_fpy58.jpg",
+      "published": "2026-12-19T17:26:00+01:00",
+      "category": "Politik",
+      "score": 75.88
+    },
+    {
+      "id": "handelsblatt-c2ca4746e9cb2150",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
-      "summary": "Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Russland meldet sieben Tote bei Brand von Krankenhaus +++ Der Newsblog.",
-      "image": "https://images.handelsblatt.com/8k2e8l9oWlgt/cover/900/506/0/0/32/521/0.5/0.5/file-photo-valeriiyzaluzhnyi-ukraineaposs-ambassador-to-the-united-kingdom-walks-at-downing-str.jpg",
-      "published": "2026-12-19T14:36:00+00:00",
+      "title": "Trump Watch: Jahresrückblick: Wir kommentieren die skurrilsten Momente Trumps 2026",
+      "link": "https://www.handelsblatt.com/audio/trump-watch-podcast/trump-watch-jahresrueckblick-wir-kommentieren-die-skurrilsten-momente-trumps-2026/100279108.html",
+      "summary": "Christian und Nicole reagieren spontan auf eine Auswahl kurioser Szenen des US-Präsidenten, die Videoredakteur René herausgesucht hat.",
+      "image": "https://images.handelsblatt.com/uC2RhJze2az6/cover/1440/810/0/0/315/315/0.5/0.5/.jpg",
+      "published": "2026-12-19T16:33:31+00:00",
       "category": "Politik",
-      "score": 76.81
+      "score": 74.99
+    },
+    {
+      "id": "handelsblatt-8d23218cb514eaed",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Ukraine-Krieg: Ukraine greift Ölraffinerie in Südrussland an",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukraine-greift-oelraffinerie-in-suedrussland-an/100279162.html",
+      "summary": "Als Teil ihres Abwehrkampfes greift die Ukraine auch Ziele im russischen Hinterland an. Erneut nahm sie dabei eine Raffinerie im Süden Russlands ins Visier.",
+      "image": "https://images.handelsblatt.com/vcFpmT6wefzX/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg.jpg",
+      "published": "2026-12-19T14:28:51+00:00",
+      "category": "Politik",
+      "score": 73.26
     },
     {
       "id": "deutsche-welle-9bdde59d6437baa3",
@@ -100,7 +185,7 @@
       "image": "https://static.dw.com/image/76510534_6.jpg",
       "published": "2026-12-19T11:57:00+00:00",
       "category": "Politik",
-      "score": 74.6
+      "score": 71.15
     },
     {
       "id": "deutsche-welle-7c1e591e3119afd2",
@@ -112,7 +197,7 @@
       "image": null,
       "published": "2026-12-19T11:11:00+00:00",
       "category": "Politik",
-      "score": 73.96,
+      "score": 70.51,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -120,60 +205,6 @@
             "source": "handelsblatt",
             "title": "US-Militär: „Wir sind nicht dumm“: Trump droht Südkorea mit Truppenabzug",
             "link": "https://www.handelsblatt.com/politik/international/us-militaer-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug/100279100.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-74b8f537215c912e",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
-      "summary": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Zwölf der 16 Bundesländer stimmten für einen entsprechenden Entschließungsantrag. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/17cc448b-fb6c-4490-8d2f-872f96a18cd6/AAABoojgQak/AAABnSSvrFg/16x9-big/bundesrat-506.jpg?width=1920",
-      "published": "2026-12-18T13:25:41+01:00",
-      "category": "Nachrichten",
-      "score": 72.63,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
-            "link": "https://www.deutschlandfunk.de/siegmund-will-an-arbeitsgruppe-zur-pruefung-eines-afd-parteiverbots-teilnehmen-100.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Bundesrat: Bericht: Dobrindt will keine Arbeitsgruppe zu AfD-Verbot",
-            "link": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bericht-dobrindt-will-keine-arbeitsgruppe-zu-afd-verbot/100278815.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-46ca7c22e5eb24d7",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Fußball - Früherer Bayern-Spieler Thomas Müller gewinnt Meistertitel der nordamerikanischen Major League Soccer",
-      "link": "https://www.deutschlandfunk.de/frueherer-bayern-spieler-thomas-mueller-gewinnt-meistertitel-der-nordamerikanischen-major-league-soc-102.html",
-      "summary": "Der frühere Fußballspieler des FC Bayern München Thomas Müller hat mit seinem aktuellen Verein, den Vancouver Whitecaps, erstmals den Titel in der nordamerikanischen Major League Soccer gewonnen. Das kanadische Team setzte sich im Endspiel gegen die New England Revolution mit 1:0 durch.",
-      "image": "https://bilder.deutschlandfunk.de/14/a7/77/bd/14a777bd-dc03-4f68-9313-d8a14e38511c/640190788-100-1920x1920.jpg",
-      "published": "2026-12-19T15:46:21+01:00",
-      "category": "Nachrichten",
-      "score": 71.63,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Thomas Müller feiert Titel in der MLS: Oh, wie schön ist Kanada",
-            "link": "https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "MLS-Finale: Für Müller und die Whitecaps geht es um mehr als den Titel",
-            "link": "https://www.dw.com/de/mls-finale-für-müller-und-die-whitecaps-geht-es-um-mehr-als-den-titel/a-80253268?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
@@ -188,7 +219,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216565&amp;page=1&amp;ts=1797669302",
       "published": "2026-12-19T09:35:02+01:00",
       "category": "Politik",
-      "score": 70.79,
+      "score": 67.34,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -210,7 +241,7 @@
       "image": "https://images.handelsblatt.com/ZYBpXP9NSJEY/cover/900/506/0/0/0/0/0.5/0.5/menschen-des-jahres-2026essay.jpg",
       "published": "2026-12-19T07:04:00+00:00",
       "category": "Wirtschaft",
-      "score": 70.53
+      "score": 67.08
     },
     {
       "id": "deutsche-welle-b81d1ab9b73f070a",
@@ -222,7 +253,7 @@
       "image": "https://static.dw.com/image/80077500_6.jpg",
       "published": "2026-12-19T14:21:00+00:00",
       "category": "Politik",
-      "score": 68.6
+      "score": 65.15
     },
     {
       "id": "spiegel-b2b119da350f74da",
@@ -234,43 +265,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/8e683576-8846-4c57-a58e-1ac676c715f3_w1200_r1.778_fpx49_fpy55.jpg",
       "published": "2026-12-19T13:50:00+01:00",
       "category": "Politik",
-      "score": 68.34
-    },
-    {
-      "id": "deutschlandfunk-0de96bcff75794b2",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Jahrestag - Vietnam erinnert an Beginn des Indochinakriegs gegen die Kolonialmacht Frankreich vor 80 Jahren",
-      "link": "https://www.deutschlandfunk.de/vietnam-erinnert-an-beginn-des-indochinakriegs-gegen-die-kolonialmacht-frankreich-vor-80-jahren-100.html",
-      "summary": "Mit einem Staatsakt und Mahnwachen erinnert Vietnam an den Beginn des Indochinakriegs vor 80 Jahren.",
-      "image": "https://bilder.deutschlandfunk.de/50/49/51/be/504951be-d5bd-42b5-a472-84f3d326b637/dien-bien-phu-vietnam-indochinakrieg-100-1920x1920.jpg",
-      "published": "2026-12-19T15:46:21+01:00",
-      "category": "Nachrichten",
-      "score": 66.95
-    },
-    {
-      "id": "spiegel-7827e4c7032347f5",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "»Ungeduld des Herzens« am Wiener Burgtheater: Taugt eine Liebeskatastrophe als Vorbotin der Weltkriegskatastrophe?",
-      "link": "https://www.spiegel.de/kultur/ungeduld-des-herzens-am-wiener-burgtheater-taugt-eine-liebeskatastrophe-als-vorbotin-der-weltkriegskatastrophe-a-0a1e89b1-c4d7-4496-84ac-97ddec3d0439#ref=rss",
-      "summary": "Jan Bosse hat in Wien eine Bühnenversion von Stefan Zweigs Erfolgsroman »Ungeduld des Herzens« auf die Bühne gestellt. Und macht aus dem Schmachtstoff eine manchmal kluge, manchmal rührende Komödie.",
-      "image": "https://cdn.prod.www.spiegel.de/images/188b3999-0600-4dab-8b57-b3cf663a910b_w1200_r1.778_fpx33.32_fpy49.98.jpg",
-      "published": "2026-12-19T15:27:00+01:00",
-      "category": "Nachrichten",
-      "score": 66.68
-    },
-    {
-      "id": "golem-7a213d3f15be4ec0",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Anzeige: IT-Jobs in ERP-Beratung, Systemadministration und Datenanalyse",
-      "link": "https://www.golem.de/news/anzeige-it-jobs-in-erp-beratung-systemadministration-und-datenanalyse-2612-216540.html",
-      "summary": "Internationale ERP-Projekte, IT-Infrastruktur für die Astrophysik oder der Einstieg ins IT-Berufsleben - sechs Stellen bieten neue Perspektiven. ( Golem Karrierewelt , Unternehmenssoftware )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216540&amp;page=1&amp;ts=1797685202",
-      "published": "2026-12-19T14:00:02+01:00",
-      "category": "Wirtschaft",
-      "score": 58.47
+      "score": 64.88
     }
   ]
 }
