@@ -1,91 +1,25 @@
 {
-  "generatedAt": "2026-12-19T08:50:30.030972+00:00",
+  "generatedAt": "2026-12-19T14:23:53.152382+00:00",
   "count": 15,
   "articles": [
     {
-      "id": "tagesschau-0e10089267ddad8d",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
-      "summary": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/0099c397-531d-4841-8df1-529a22ccee96/AAABooh6EXQ/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2266.jpg?width=1920",
-      "published": "2026-12-18T10:14:17+01:00",
+      "id": "handelsblatt-4a67b2a7534197a0",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
+      "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html",
+      "summary": "Demokraten planen Untersuchung zu Trumps Iran-Krieg +++ US-Regierung bringt Waffenlieferungen für Israel auf den Weg +++ Trump droht Südkorea mit Truppenabzug +++ Der Newsblog.",
+      "image": "https://images.handelsblatt.com/ES2TWPmQmz97/cover/900/506/86/0/31/230/0.5/0.5/us-praesident-trump.jpg",
+      "published": "2026-12-19T12:35:00+00:00",
       "category": "Politik",
-      "score": 83.61,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
-            "link": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-108.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Russland meldet neuen Angriff der Ukraine auf Krim-Brücke",
-            "link": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-56689919349d6225",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-      "summary": "Ilse Aigner soll Frank-Walter Steinmeier nachfolgen: Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin offiziell für das Bundespräsidentenamt vorgeschlagen. Ihre Wahl am 30. Januar gilt als sicher.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/c50f13a5-0f70-4ed9-80ff-db5c97c76b81/AAABooo7aYM/AAABnSSvrFg/16x9-big/aigner-176.jpg?width=1920",
-      "published": "2026-12-18T19:53:05+01:00",
-      "category": "Politik",
-      "score": 83.61,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Schreiben an Bundestagspräsidentin Klöckner - CDU, CSU, SPD und Grünen schlagen Ilse Aigner offiziell für Amt der Bundespräsidentin vor",
-            "link": "https://www.deutschlandfunk.de/cdu-csu-spd-und-gruenen-schlagen-ilse-aigner-offiziell-fuer-amt-der-bundespraesidentin-vor-106.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "+++ Bundespolitik +++: Dobrindt will Bund-Länder-Kommission zum AfD-Verbotsverfahren offenbar nicht einberufen",
-            "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-afdverbot-dobrindt-haelt-arbeitsgruppe-fuer-den-falschen-weg/100137034.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-95e88cd99fa5d75d",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Putin ordnet erneut Aufstockung der russischen Armee an",
-      "link": "https://www.deutschlandfunk.de/putin-ordnet-erneut-aufstockung-der-russischen-armee-an-104.html",
-      "summary": "Der russische Präsident Putin hat zum fünften Mal in diesem Jahr eine Aufstockung der Armee verfügt.",
-      "image": "https://bilder.deutschlandfunk.de/4e/53/c8/7d/4e53c87d-155f-4c68-8573-3ae6a1acf18d/soldaten-russland-100-1920x1920.jpg",
-      "published": "2026-12-19T09:45:41+01:00",
-      "category": "Politik",
-      "score": 77.93
-    },
-    {
-      "id": "spiegel-05532acf35e298da",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Oklahoma: Erster US-Staat verklagt Justizministerium wegen Epstein-Akten",
-      "link": "https://www.spiegel.de/ausland/oklahoma-erster-us-staat-verklagt-justizministerium-wegen-epstein-akten-a-b2b7f943-1229-4f4b-b4ec-501e60161794#ref=rss",
-      "summary": "Im Streit über die Veröffentlichung von Geheimakten zu Jeffrey Epstein wächst der Widerstand gegen US-Präsident Trump – auch in seiner eigenen Partei: Oklahoma, fest in republikanischer Hand, klagt gegen die Regierung.",
-      "image": "https://cdn.prod.www.spiegel.de/images/732f92ca-0d4a-4e30-ae75-5da14cb4965a_w1200_r1.778_fpx33.34_fpy50.jpg",
-      "published": "2026-12-19T07:31:00+01:00",
-      "category": "Politik",
-      "score": 77.77,
+      "score": 91.49,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "handelsblatt",
-            "title": "+++ Newsblog USA +++: Republikaner-Staat Oklahoma verklagt US-Regierung wegen Epstein-Akten",
-            "link": "https://www.handelsblatt.com/politik/international/usa-oklahoma-verklagt-us-regierung-wegen-epstein-akten/29669594.html"
+            "source": "deutsche-welle",
+            "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
+            "link": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
@@ -100,19 +34,24 @@
       "image": "https://images.tagesschau.de/image/b421c218-3d84-491a-a503-f8a7659bd6fe/AAABooqaN8o/AAABnSSvrFg/16x9-big/breitscheidplatz-156.jpg?width=1920",
       "published": "2026-12-19T05:00:25+01:00",
       "category": "Nachrichten",
-      "score": 75.93,
+      "score": 78.34,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 5,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "10. Jahrestag - Opferbeauftragter Weber: Breitscheidplatz-Anschlag war Zäsur für Umgang mit Betroffenen und Hinterbliebenen",
-            "link": "https://www.deutschlandfunk.de/opferbeauftragter-weber-breitscheidplatz-anschlag-war-zaesur-fuer-umgang-mit-betroffenen-und-hinterb-100.html"
+            "title": "10. Jahrestag - Merz: Terroranschlag auf dem Breitscheidplatz hat tiefe Wunden gerissen",
+            "link": "https://www.deutschlandfunk.de/merz-terroranschlag-auf-dem-breitscheidplatz-hat-tiefe-wunden-gerissen-100.html"
           },
           {
             "source": "spiegel",
-            "title": "Berlin: Zehn Jahre Breitscheidplatz – Die Mühe, der Opfer zu gedenken",
-            "link": "https://www.spiegel.de/kultur/vor-zehn-jahren-kamen-bei-dem-terror-vom-breitscheidplatz-13-menschen-ums-leben-warum-faellt-es-uns-so-schwer-an-sie-zu-erinnern-a-6ccea854-6297-45a2-af74-d2cd6c4f13fc#ref=rss"
+            "title": "Berlin: Islamist plante womöglich Anschlag auf Weihnachtsmarkt – Festnahme",
+            "link": "https://www.spiegel.de/panorama/justiz/berlin-islamist-plante-womoeglich-anschlag-auf-weihnachtsmarkt-festnahme-a-31587047-235b-4af9-b809-fefae7f82ea8#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Anschlag geplant?: Terroranschlag vor zehn Jahren - Gefährder festgenommen",
+            "link": "https://www.handelsblatt.com/politik/deutschland/anschlag-geplant-terroranschlag-vor-zehn-jahren-gefaehrder-festgenommen/100279155.html"
           },
           {
             "source": "deutsche-welle",
@@ -123,33 +62,118 @@
       }
     },
     {
-      "id": "tagesschau-8d84ead0c5312195",
+      "id": "deutschlandfunk-5c72fdfe19e7dfbb",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Rot-Kreuz-Komitee verzeichnet hohe Vermisstenzahlen",
+      "link": "https://www.deutschlandfunk.de/rot-kreuz-komitee-verzeichnet-hohe-vermisstenzahlen-100.html",
+      "summary": "Das Internationale Komitee vom Roten Kreuz verzeichnet im russischen Krieg gegen die Ukraine so hohe Vermisstenzahlen wie seit dem Zweiten Weltkrieg nicht mehr. Monatlich würden rund 10.000 weitere Vermisste registriert, sagte IKRK-Präsidentin Spoljaric dem Redaktionsnetzwerk Deutschland. Russland verweigere dem Komitee zudem weiterhin den Zugang zu Kriegsgefangenen.",
+      "image": "https://bilder.deutschlandfunk.de/e1/4e/4f/e3/e14e4fe3-9f68-43c1-8f44-f5a19d9cbb2b/mirjana-spoljaric-egger-praesidentin-internationales-komitee-rotes-kreuz-ikrk-100-1920x1920.jpg",
+      "published": "2026-12-19T14:54:29+01:00",
+      "category": "Politik",
+      "score": 77.59
+    },
+    {
+      "id": "handelsblatt-023552e5d044cdbc",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "+++ Ukraine-Krieg +++: Ukrainischer Ex-Armeechef Saluschnyj tritt als Botschafter in London zurück",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-ex-armeechef-saluschnyj-tritt-als-botschafter-in-london-zurueck/27982126.html",
+      "summary": "Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Russland meldet sieben Tote bei Brand von Krankenhaus +++ Japan stellt Ukraine 3,5 Milliarden Dollar bereit +++ Der Newsblog.",
+      "image": "https://images.handelsblatt.com/8k2e8l9oWlgt/cover/900/506/0/0/32/521/0.5/0.5/file-photo-valeriiyzaluzhnyi-ukraineaposs-ambassador-to-the-united-kingdom-walks-at-downing-str.jpg",
+      "published": "2026-12-19T13:48:00+00:00",
+      "category": "Politik",
+      "score": 76.5
+    },
+    {
+      "id": "deutsche-welle-9bdde59d6437baa3",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "USA verkaufen Israel Waffen im Milliarden-Wert",
+      "link": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
+      "summary": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
+      "image": "https://static.dw.com/image/76510534_6.jpg",
+      "published": "2026-12-19T11:57:00+00:00",
+      "category": "Politik",
+      "score": 74.96
+    },
+    {
+      "id": "tagesschau-74b8f537215c912e",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-      "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis. Von M. Ganslmeier .[ mehr ]",
-      "image": "https://images.tagesschau.de/image/a08e0095-2c12-4806-84cd-c76eb4088c50/AAABootLF_0/AAABnSSvrFg/16x9-big/mangione-102.jpg?width=1920",
-      "published": "2026-12-19T02:06:33+01:00",
+      "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
+      "summary": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Zwölf der 16 Bundesländer stimmten für einen entsprechenden Entschließungsantrag. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/17cc448b-fb6c-4490-8d2f-872f96a18cd6/AAABoojgQak/AAABnSSvrFg/16x9-big/bundesrat-506.jpg?width=1920",
+      "published": "2026-12-18T13:25:41+01:00",
       "category": "Nachrichten",
-      "score": 75.93,
+      "score": 72.27,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "USA - Mord an Versicherungsmanager in New York: Täter zu mehr als 35 Jahren Haft verurteilt",
-            "link": "https://www.deutschlandfunk.de/mord-an-versicherungsmanager-in-new-york-taeter-zu-mehr-als-35-jahren-haft-verurteilt-110.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Luigi Mangione: Gericht verhängt rund 35 Jahre Haft für Tod von Versicherungschef",
-            "link": "https://www.spiegel.de/panorama/justiz/new-york-luigi-mangione-muss-mehr-als-35-jahre-ins-gefaengnis-a-e70877cb-1afc-430f-a762-3286aa6dce05#ref=rss"
+            "title": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
+            "link": "https://www.deutschlandfunk.de/siegmund-will-an-arbeitsgruppe-zur-pruefung-eines-afd-parteiverbots-teilnehmen-100.html"
           },
           {
             "source": "handelsblatt",
-            "title": "USA: Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-            "link": "https://www.handelsblatt.com/politik/international/usa-luigi-mangione-zu-mehr-als-35-jahren-haft-verurteilt/100279091.html"
+            "title": "Bundesrat: Bericht: Dobrindt will keine Arbeitsgruppe zu AfD-Verbot",
+            "link": "https://www.handelsblatt.com/politik/deutschland/bundesrat-bericht-dobrindt-will-keine-arbeitsgruppe-zu-afd-verbot/100278815.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-7f481e06cfda68c4",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
+      "link": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
+      "summary": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".[ mehr ]",
+      "image": "https://images.tagesschau.de/image/29440b46-8997-411e-a412-1af550e76a3f/AAABoooKc3s/AAABnSSvrFg/16x9-big/panzer-leopard-108.jpg?width=1920",
+      "published": "2026-12-18T18:22:37+01:00",
+      "category": "Nachrichten",
+      "score": 72.27,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Rüstungsindustrie - Bund steigt bei Panzerhersteller KNDS ein",
+            "link": "https://www.deutschlandfunk.de/bund-steigt-bei-panzerhersteller-knds-ein-100.html"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Verteidigung: Nach Einstieg des Bundes – Rüstungskonzern KNDS hält an Plänen zum Börsengang fest",
+            "link": "https://www.handelsblatt.com/unternehmen/industrie/verteidigung-knds-plant-auch-nach-einstieg-des-bundes-seinen-boersengang/100279145.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-46ca7c22e5eb24d7",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Fußball - Früherer Bayern-Spieler Thomas Müller gewinnt Meistertitel der nordamerikanischen Major League Soccer",
+      "link": "https://www.deutschlandfunk.de/frueherer-bayern-spieler-thomas-mueller-gewinnt-meistertitel-der-nordamerikanischen-major-league-soc-102.html",
+      "summary": "Der frühere Fußballspieler des FC Bayern München Thomas Müller hat mit seinem aktuellen Verein, den Vancouver Whitecaps, erstmals den Titel in der nordamerikanischen Major League Soccer gewonnen. Das kanadische Team setzte sich im Endspiel gegen die New England Revolution mit 1:0 durch.",
+      "image": "https://bilder.deutschlandfunk.de/14/a7/77/bd/14a777bd-dc03-4f68-9313-d8a14e38511c/640190788-100-1920x1920.jpg",
+      "published": "2026-12-19T14:54:29+01:00",
+      "category": "Nachrichten",
+      "score": 71.27,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Thomas Müller feiert Titel in der MLS: Oh, wie schön ist Kanada",
+            "link": "https://www.spiegel.de/sport/fussball/thomas-mueller-feiert-titel-in-der-mls-oh-wie-schoen-ist-kanada-a-f0621e0a-3fae-4f02-b14d-555d83c0a69d#ref=rss"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "MLS-Finale: Für Müller und die Whitecaps geht es um mehr als den Titel",
+            "link": "https://www.dw.com/de/mls-finale-für-müller-und-die-whitecaps-geht-es-um-mehr-als-den-titel/a-80253268?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
@@ -164,7 +188,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216565&amp;page=1&amp;ts=1797669302",
       "published": "2026-12-19T09:35:02+01:00",
       "category": "Politik",
-      "score": 75.79,
+      "score": 71.15,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -180,88 +204,66 @@
       "id": "handelsblatt-bbc8c47c9352cf2b",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Demokratie: Wer führt, wenn die Ordnung zerbricht? – Mit Haltung gegen Kulturkrieger und Neoimperialisten",
+      "title": "Demokratie: Menschliches, Allzumenschliches – Mit Haltung gegen die Kulturkrieger",
       "link": "https://www.handelsblatt.com/politik/international/demokratie-mit-haltung-gegen-die-kulturkrieger-und-neoimperialisten/100275599.html",
       "summary": "Kriege, dezimierte Demokratien, geschwächte Wirtschaft – wir erleben eine Polykrise. Doch es gibt Hoffnung, weil es integre, kraftvolle und kreative Menschen gibt, die bereit sind, zu kämpfen.",
       "image": "https://images.handelsblatt.com/ZYBpXP9NSJEY/cover/900/506/0/0/0/0/0.5/0.5/menschen-des-jahres-2026essay.jpg",
       "published": "2026-12-19T07:04:00+00:00",
       "category": "Wirtschaft",
-      "score": 75.52
+      "score": 70.89
     },
     {
-      "id": "handelsblatt-ff532c6eddb19fe6",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
-      "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html",
-      "summary": "Wadephul berät mit Schlüsselstaaten über sichere Handelsschifffahrt +++ Eisenkot sieht kein Ende des Militäreinsatzes in Gaza +++ Israel: Rüstungsdeal mit Deutschland +++ Der Newsblog.",
-      "image": "https://images.handelsblatt.com/3gH4Sj7m-pE8/cover/900/506/1556/89/0/1465/0.5/0.5/us-secretary-of-commerce-howard-lutnick-l-listens-as-us-secretary-of-state-marco-rubio-speaks-duri.jpg",
-      "published": "2026-12-18T19:00:00+00:00",
-      "category": "Politik",
-      "score": 73.47
-    },
-    {
-      "id": "spiegel-cc1b270bb10619bb",
+      "id": "spiegel-b2b119da350f74da",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Südkorea: Donald Trump droht mit Truppenabzug wegen Militärkosten und Defizit",
-      "link": "https://www.spiegel.de/ausland/donald-trump-hofft-auf-treffen-mit-nordkoreas-diktator-und-droht-suedkorea-a-b7b90bb6-152c-4170-b31c-d29c7f999e08#ref=rss",
-      "summary": "Der US-Präsident möchte Nordkoreas Machthaber Kim Jong Un im nächsten Jahr unbedingt treffen. Südkorea drohte er wegen der aufwendigen US-Militärpräsenz und des hohen Handelsdefizits mit einem Truppenabzug.",
-      "image": "https://cdn.prod.www.spiegel.de/images/e1a25f0a-3055-46cb-9cf3-4a4cdd4c561d_w1200_r1.778_fpx46_fpy45.jpg",
-      "published": "2026-12-19T03:46:00+01:00",
+      "title": "Skispringen: Russische Athleten kehren in den Weltcup zurück, Kritik aus der Ukraine",
+      "link": "https://www.spiegel.de/sport/wintersport/skispringen-russische-athleten-kehren-in-den-weltcup-zurueck-kritik-aus-der-ukraine-a-05e73142-58da-4377-b3da-42deb0cbe108#ref=rss",
+      "summary": "Erstmals seit fünf Jahren sitzen Athleten aus Russland auf dem Skisprungbalken, nur einer übersteht die Qualifikation. Michail Nasarow möchte danach nicht über Politik sprechen. Ganz anders die ukrainische Mannschaft.",
+      "image": "https://cdn.prod.www.spiegel.de/images/8e683576-8846-4c57-a58e-1ac676c715f3_w1200_r1.778_fpx49_fpy55.jpg",
+      "published": "2026-12-19T13:50:00+01:00",
       "category": "Politik",
-      "score": 72.94,
+      "score": 68.7
+    },
+    {
+      "id": "deutschlandfunk-2cb0b3c9c9f60296",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Jemen - Huthi berichten über sieben Tote bei Luftangriffen auf Sanaa",
+      "link": "https://www.deutschlandfunk.de/huthi-berichten-ueber-sieben-tote-bei-luftangriffen-auf-sanaa-100.html",
+      "summary": "Die Huthi-Miliz im Jemen hat neue Luftangriffe auf die von ihr kontrollierte Haupstadt Sanaa gemeldet.",
+      "image": "https://bilder.deutschlandfunk.de/be/7a/af/6a/be7aaf6a-d6dc-4cd7-87f1-93158b07a5c5/sanaa-angriffe-102-1920x1920.jpg",
+      "published": "2026-12-19T14:54:29+01:00",
+      "category": "Nachrichten",
+      "score": 66.68,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "US-Militär: „Wir sind nicht dumm“: Trump droht Südkorea mit Truppenabzug",
-            "link": "https://www.handelsblatt.com/politik/international/us-militaer-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug/100279100.html"
+            "title": "+++ Iran-Krieg +++: USA verhängen weitere Sanktionen gegen Iran-Handel",
+            "link": "https://www.handelsblatt.com/politik/international/iran-krieg-usa-verhaengen-weitere-sanktionen-gegen-iran-handel/100136895.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-635011db50e74474",
-      "source": "deutschlandfunk",
+      "id": "spiegel-3c149dc922241ca3",
+      "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Regierung übersteht Misstrauensvoten - Frankreich hat einen Haushalt für 2027",
-      "link": "https://www.deutschlandfunk.de/frankreich-hat-einen-haushalt-fuer-102.html",
-      "summary": "In Frankreich ist der Staatshaushalt für das kommende Jahr beschlossen worden.",
-      "image": "https://bilder.deutschlandfunk.de/62/4a/39/bc/624a39bc-9a4b-492e-bcd5-58296dd3b807/frankreich-nationalversammlung-tagung-misstrauensantraege-premierminister-lecornu-100-1920x1920.jpg",
-      "published": "2026-12-19T09:45:41+01:00",
-      "category": "Politik",
-      "score": 69.93,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Frankreich: Regierung von Sébastien Lecornu setzt Etat 2027 im Dezember durch",
-            "link": "https://www.spiegel.de/ausland/frankreich-regierung-von-sebastien-lecornu-setzt-etat-2027-im-dezember-durch-a-b9d1f656-7333-4983-8630-313df0e45569#ref=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-f89ffe1291597024",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
-      "link": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-102.html",
-      "summary": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide sprachen in Berlin auf einer gemeinsamen Pressekonferenz. Des Weiteren äußerten sie sich auch zur Rolle des scheidenden Parteivorsitzenden Klingbeil.",
-      "image": "https://bilder.deutschlandfunk.de/1e/d0/60/3b/1ed0603b-1b31-4485-ab10-c0928e1b466d/schwesig-heil-spd-vorstellung-100-1920x1920.jpg",
-      "published": "2026-12-19T09:45:41+01:00",
-      "category": "Politik",
-      "score": 69.93,
+      "title": "Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein",
+      "link": "https://www.spiegel.de/netzwelt/web/angst-vor-kuenstlicher-intelligenz-anthropic-schraenkt-das-training-von-claude-ein-a-b986d426-19a2-4ea9-8f0b-69c9e82aac40#ref=rss",
+      "summary": "Die führenden KI-Firmen ringen mit der Sicherheit ihrer mächtigsten Modelle: Anthropic schränkt die Forschung mit seiner nächsten Version von Claude ein, bei Google kündigt ein weiterer Forscher.",
+      "image": "https://cdn.prod.www.spiegel.de/images/8781c5a2-fb6e-4109-99e1-f94f9b9a11c0_w1200_r1.778_fpx70_fpy44.98.jpg",
+      "published": "2026-12-19T13:10:00+01:00",
+      "category": "Technologie",
+      "score": 65.14,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "SPD: „Nicht reinregieren“: Designierte SPD-Chefs geben Versprechen ab",
-            "link": "https://www.handelsblatt.com/politik/deutschland/spd-werden-nicht-als-parteispitze-in-regierungsarbeit-reinregieren/100278878.html"
+            "title": "Künstliche Intelligenz: Anthropic schränkt den Einsatz von Claude in der Forschung zum KI-Training ein",
+            "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279133.html"
           }
         ]
       }
@@ -276,31 +278,19 @@
       "image": "https://cdn.prod.www.spiegel.de/images/1ff779ee-28ee-48f9-a79c-b210677fe774_w1200_r1.778_fpx43_fpy63.jpg",
       "published": "2026-12-19T09:34:00+01:00",
       "category": "Wirtschaft",
-      "score": 69.77
+      "score": 65.14
     },
     {
-      "id": "handelsblatt-5098758416cd7a25",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "US-Kongress: US-Demokraten stellen Gesetzespläne für ihre neuen Mehrheiten vor",
-      "link": "https://www.handelsblatt.com/politik/international/us-kongress-us-demokraten-stellen-gesetzesplaene-fuer-ihre-neuen-mehrheiten-vor/100279090.html",
-      "summary": "Vor den Zwischenwahlen haben die US-Demokraten viel versprochen und haushoch gewonnen. Jetzt zeigen sie, womit sie es besonders eilig haben.",
-      "image": "https://images.handelsblatt.com/iD8UCR76z5YW/cover/900/506/400/316/98/518/0.5/0.5/hakeem-jeffries.jpeg",
-      "published": "2026-12-19T04:05:42+00:00",
-      "category": "Politik",
-      "score": 65.04
-    },
-    {
-      "id": "golem-846482d6ad65b3d3",
+      "id": "golem-7a213d3f15be4ec0",
       "source": "golem",
       "sourceWeight": 0.85,
-      "title": "Spectator: Ukraine zeigt Gewehrkamera für Blick um die Ecke",
-      "link": "https://www.golem.de/news/spectator-ukraine-zeigt-gewehrkamera-fuer-blick-um-die-ecke-2612-216562.html",
-      "summary": "Ein ukrainisches Kamerasystem soll den Blick um die Ecke ermöglichen und das Schießen aus der Deckung erleichtern. ( Ukrainekrieg , Politik )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216562&amp;page=1&amp;ts=1797611882",
-      "published": "2026-12-18T17:38:02+01:00",
-      "category": "Politik",
-      "score": 62.49
+      "title": "Anzeige: IT-Jobs in ERP-Beratung, Systemadministration und Datenanalyse",
+      "link": "https://www.golem.de/news/anzeige-it-jobs-in-erp-beratung-systemadministration-und-datenanalyse-2612-216540.html",
+      "summary": "Internationale ERP-Projekte, IT-Infrastruktur für die Astrophysik oder der Einstieg ins IT-Berufsleben - sechs Stellen bieten neue Perspektiven. ( Golem Karrierewelt , Unternehmenssoftware )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216540&amp;page=1&amp;ts=1797685202",
+      "published": "2026-12-19T14:00:02+01:00",
+      "category": "Wirtschaft",
+      "score": 58.84
     }
   ]
 }
