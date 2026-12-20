@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:39:40.401485+00:00",
+  "generatedAt": "2026-12-20T21:59:09.916022+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,19 +12,14 @@
       "image": "https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1920",
       "published": "2026-12-20T03:36:21+01:00",
       "category": "Politik",
-      "score": 89.4,
+      "score": 86.22,
       "coverage": {
-        "sourceCount": 5,
+        "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Ausschreitungen in Israel - Ministerpräsident Eisenkot ruft zur Deeskalation auf",
             "link": "https://www.deutschlandfunk.de/ministerpraesident-eisenkot-ruft-zur-deeskalation-auf-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Israel: Ausschreitungen in Tel Aviv - »Die Stimmung ist ziemlich aufgeheizt«",
-            "link": "https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss"
           },
           {
             "source": "deutsche-welle",
@@ -40,6 +35,40 @@
       }
     },
     {
+      "id": "spiegel-adcd45c3555b93d5",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Sportler des Jahres: Alexander Zverev, Emma Aicher und Hockey-Team geehrt",
+      "link": "https://www.spiegel.de/sport/sportler-des-jahres-alexander-zverev-emma-aicher-und-hockey-team-geehrt-a-d2a9b33e-96e3-4d39-b1a0-1cdbcc246fae#ref=rss",
+      "summary": "Triumph bei den French Open, Sieg bei den US Open und Weltranglistenerster: Tennisprofi Alexander Zverev krönt sein erfolgreiches Jahr mit der Wahl zum Sportler des Jahres. Bei den Sportlerinnen setzte sich Ski-Ass Emma Aicher durch.",
+      "image": "https://cdn.prod.www.spiegel.de/images/ded19902-178b-4d09-8826-848f0e175ada_w1200_r1.778_fpx30_fpy50.98.jpg",
+      "published": "2026-12-20T22:50:00+01:00",
+      "category": "Politik",
+      "score": 77.87,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Ehrung - Ski-Rennläuferin Emma Aicher ist Sportlerin des Jahres",
+            "link": "https://www.deutschlandfunk.de/ski-rennlaeuferin-emma-aicher-ist-sportlerin-des-jahres-102.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-01ec50380baafb9a",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nahost - Vier Tote nach israelischen Angriffen im Gazastreifen",
+      "link": "https://www.deutschlandfunk.de/vier-tote-nach-israelischen-angriffen-im-gazastreifen-100.html",
+      "summary": "Bei israelischen Luftangriffen auf den Gazastreifen sind vier Menschen getötet worden.",
+      "image": "https://bilder.deutschlandfunk.de/f5/18/e0/fe/f518e0fe-9f2a-4533-8686-05f5263479dc/gaza-israel-palaestina-100-1920x1920.jpg",
+      "published": "2026-12-20T22:02:56+01:00",
+      "category": "Politik",
+      "score": 77.22
+    },
+    {
       "id": "deutschlandfunk-38d90c94a2087fab",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
@@ -47,9 +76,9 @@
       "link": "https://www.deutschlandfunk.de/first-lady-melania-trump-wehrt-sich-gegen-spekulation-102.html",
       "summary": "In einem seltenen Statement hat sich die First Lady der USA öffentlich gegen eine Spekulation rund um den Epstein-Skandal gewehrt.",
       "image": "https://bilder.deutschlandfunk.de/6b/25/4b/4c/6b254b4c-1508-48ce-987d-46318ef0293d/first-lady-melania-trump-g20-100-1920x1920.jpg",
-      "published": "2026-12-20T19:26:54+01:00",
+      "published": "2026-12-20T22:02:56+01:00",
       "category": "Politik",
-      "score": 77.82,
+      "score": 77.22,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -62,16 +91,26 @@
       }
     },
     {
-      "id": "handelsblatt-40cf6c0b66455437",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
-      "summary": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“.",
-      "image": "https://images.handelsblatt.com/poccTuDVChH3/cover/900/506/0/0/323/287/0.5/0.5/russia-moscow-december-17-2026-vladimir-putin-l-president-of-russia-and-valery-gerasimov-fir.jpg",
-      "published": "2026-12-20T17:11:21+00:00",
+      "id": "spiegel-92ac7a87c2f126c4",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Landkreis Ludwigsburg: Angriff auf Geschäft mit israelischen Produkten",
+      "link": "https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten-a-b9152141-0b8f-45f3-a642-64c2d4ce66ba#ref=rss",
+      "summary": "In der Nähe von Stuttgart hat ein Unbekannter ein Geschäft angegriffen, in dem Produkte aus Israel verkauft werden. Ermittler gehen von einem möglichen extremistischen Hintergrund aus – und von versuchtem Mord.",
+      "image": "https://cdn.prod.www.spiegel.de/images/9842d0e4-dc4c-471a-a4fe-7f82d78abd96_w1200_r1.778_fpx60.66_fpy45.jpg",
+      "published": "2026-12-20T18:30:00+01:00",
       "category": "Politik",
-      "score": 75.77
+      "score": 76.29,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Extremismusverdacht: Angriff auf Israelladen - „Katastrophe entgangen“",
+            "link": "https://www.handelsblatt.com/politik/deutschland/extremismusverdacht-angriff-auf-israelladen-katastrophe-entgangen/100279296.html"
+          }
+        ]
+      }
     },
     {
       "id": "tagesschau-5c85b82bdaf8d05b",
@@ -83,7 +122,7 @@
       "image": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
       "published": "2026-12-19T21:11:20+01:00",
       "category": "Politik",
-      "score": 75.5,
+      "score": 74.9,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -101,6 +140,18 @@
       }
     },
     {
+      "id": "handelsblatt-40cf6c0b66455437",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Ukraine-Krieg: Brücke vollständig gesperrt – Russland gerät auf der Krim unter Druck",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-bruecke-vollstaendig-gesperrt-russland-geraet-auf-der-krim-unter-druck/100277185.html",
+      "summary": "Die Ukraine greift erneut die Krimbrücke an und legt den Verkehr komplett lahm. Der Kreml hat zunehmend Probleme, die Halbinsel zu versorgen. Es bleibt nur der „Highway des Todes“.",
+      "image": "https://images.handelsblatt.com/poccTuDVChH3/cover/900/506/0/0/323/287/0.5/0.5/russia-moscow-december-17-2026-vladimir-putin-l-president-of-russia-and-valery-gerasimov-fir.jpg",
+      "published": "2026-12-20T17:11:21+00:00",
+      "category": "Politik",
+      "score": 73.0
+    },
+    {
       "id": "handelsblatt-61207f652b6f6cf9",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
@@ -110,19 +161,34 @@
       "image": "https://images.handelsblatt.com/ficFd98nPFPP/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-energieanlagen.jpg",
       "published": "2026-12-20T15:20:12+00:00",
       "category": "Politik",
-      "score": 74.23
+      "score": 71.46
     },
     {
-      "id": "spiegel-66264cb975976c8d",
-      "source": "spiegel",
+      "id": "deutschlandfunk-2474b4c2d43c7ef0",
+      "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Spanien: Mann nach Sturm »Diane« im Baskenland vermisst",
-      "link": "https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss",
-      "summary": "Wegen des schweren Unwetters in Spanien stürzte im Baskenland ein Mann in den Fluss Urumea, ein weiterer wurde verletzt. Der Sturm »Diane« hat die Nordküste besonders getroffen, aber auch andernorts Spuren hinterlassen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/9f617cef-b4f7-4185-bee2-e7b7ca1b4fbb_w1200_r1.778_fpx33.34_fpy50.jpg",
-      "published": "2026-12-20T17:39:00+01:00",
-      "category": "Nachrichten",
-      "score": 73.32
+      "title": "Technologiekonzern - Google-Mutterkonzern \"Alphabet\" zahlt in EU außerhalb Irlands kaum Steuern",
+      "link": "https://www.deutschlandfunk.de/google-mutterkonzern-alphabet-zahlt-in-eu-ausserhalb-irlands-kaum-steuern-100.html",
+      "summary": "​Der Google-Mutterkonzern Alphabet hat im Jahr 2025 in der Europäischen Union außerhalb ‌Irlands lediglich ⁠362 Millionen ⁠Dollar an Ertragsteuern gezahlt.",
+      "image": "https://bilder.deutschlandfunk.de/9c/ce/e1/ab/9ccee1ab-5580-4c56-b6f5-6ebdee33b045/alphabet-google-logos-technologie-konzern-100-1920x1920.jpg",
+      "published": "2026-12-20T22:02:56+01:00",
+      "category": "Technologie",
+      "score": 70.9,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Google-Mutter Alphabet zahlt kaum Steuern in Europa",
+            "link": "https://www.spiegel.de/netzwelt/google-mutter-alphabet-zahlt-kaum-steuern-in-europa-a-9f3919f6-9a7e-44d0-a42b-a8c0aafa9d4c#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Alphabet: Google-Mutter zahlt in EU außerhalb Irlands kaum Steuern",
+            "link": "https://www.handelsblatt.com/technik/it-internet/alphabet-google-mutter-zahlt-in-eu-ausserhalb-irlands-kaum-steuern/100279297.html"
+          }
+        ]
+      }
     },
     {
       "id": "deutschlandfunk-55a9bd2b62a37266",
@@ -132,9 +198,9 @@
       "link": "https://www.deutschlandfunk.de/tesla-plant-tausende-neue-mitarbeiter-fuer-werksausbau-in-gruenheide-100.html",
       "summary": "Der US-Elektroautokonzern Tesla plant, für den Ausbau seines Werks im brandenburgischen Grünheide Tausende Mitarbeiter neu einzustellen. Werksleiter Thierig sagte der Deutschen Presse-Agentur, er gehe davon aus, dass zu den derzeit rund 13.000 Beschäftigten eine vierstellige Anzahl an Arbeitern hinzukomme.",
       "image": "https://bilder.deutschlandfunk.de/0f/e4/b4/b8/0fe4b4b8-7002-44e0-b3e3-0fc0f7232cb3/tesla-fabrik-gruenheide-werk-teil-genehmigung-werksausbau-100-1920x1920.jpg",
-      "published": "2026-12-20T19:26:54+01:00",
+      "published": "2026-12-20T22:02:56+01:00",
       "category": "Nachrichten",
-      "score": 71.5,
+      "score": 70.9,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -152,6 +218,40 @@
       }
     },
     {
+      "id": "spiegel-66264cb975976c8d",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Spanien: Mann nach Sturm »Diane« im Baskenland vermisst",
+      "link": "https://www.spiegel.de/ausland/spanien-mann-nach-sturm-diane-im-baskenland-vermisst-a-9ce02ae4-d1f8-4477-8c8f-d300fed5eb2d#ref=rss",
+      "summary": "Wegen des schweren Unwetters in Spanien stürzte im Baskenland ein Mann in den Fluss Urumea, ein weiterer wurde verletzt. Der Sturm »Diane« hat die Nordküste besonders getroffen, aber auch andernorts Spuren hinterlassen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/9f617cef-b4f7-4185-bee2-e7b7ca1b4fbb_w1200_r1.778_fpx33.34_fpy50.jpg",
+      "published": "2026-12-20T17:39:00+01:00",
+      "category": "Nachrichten",
+      "score": 70.55
+    },
+    {
+      "id": "tagesschau-5710d4f09e3f941c",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+      "summary": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/f3f4c9c9-e3fb-471d-9ae9-2a3ec0e5862b/AAABopPtS_M/AAABnSSvrFg/16x9-big/libanon-proteste-128.jpg?width=1920",
+      "published": "2026-12-20T21:43:17+01:00",
+      "category": "Politik",
+      "score": 70.22,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
+            "link": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-100.html"
+          }
+        ]
+      }
+    },
+    {
       "id": "tagesschau-cb4dc9a9e3af5046",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -161,7 +261,7 @@
       "image": "https://images.tagesschau.de/image/3efc61c2-6295-4214-80ae-88ba4558d293/AAABopKGjhU/AAABnSSvrFg/16x9-big/australien-hackerangriff-100.jpg?width=1920",
       "published": "2026-12-20T09:17:01+01:00",
       "category": "Politik",
-      "score": 70.82,
+      "score": 70.22,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -169,50 +269,6 @@
             "source": "deutschlandfunk",
             "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
             "link": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-100.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-02802cd2dd069d32",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Magdeburg - Gedenken an Opfer des Weihnachtsmarkt-Anschlags 2024",
-      "link": "https://www.deutschlandfunk.de/gedenken-an-opfer-des-weihnachtsmarkt-anschlags-100.html",
-      "summary": "In Magdeburg ist an die Opfer des Anschlags auf den Weihnachtsmarkt vor zwei Jahren erinnert worden. An einem Gedenkgottesdienst in der Johanniskirche nahmen auch Ministerpräsident Siegmund und Oberbürgermeisterin Borris teil.",
-      "image": "https://bilder.deutschlandfunk.de/ce/25/60/f3/ce2560f3-284d-4471-8f68-bdbe0a0ab5a2/magdeburg-kirche-gedenken-100-1920x1920.jpg",
-      "published": "2026-12-20T19:26:54+01:00",
-      "category": "Politik",
-      "score": 69.82,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Magdeburg gedenkt der Opfer des Weihnachtsmarkt-Anschlags",
-            "link": "https://www.spiegel.de/panorama/magdeburg-gedenkt-der-opfer-des-weihnachtsmarkt-anschlags-a-fa3b93e2-f089-43fa-a231-a502bb0eafab#ref=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-09141e6a5b276a84",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Libanon - Zehntausende Hisbollah-Anhänger demonstrieren in Beirut - Zwei Tote und mehrere Verletzte durch Schüsse",
-      "link": "https://www.deutschlandfunk.de/zehntausende-hisbollah-anhaenger-demonstrieren-in-beirut-zwei-tote-und-mehrere-verletzte-durch-schue-100.html",
-      "summary": "In der libanesischen Hauptstadt Beirut haben rund 200.000 Anhänger der Hisbollah gegen die Entscheidung der libanesischen Regierung demonstriert, die vom Iran unterstützte Hisbollah zu entwaffnen. Bei Schüssen wurden nach Behördenangaben zwei Menschen getötet und fünf verletzt. Der mutmaßliche Schütze wurde festgenommen. Der Hintergrund ist noch unklar.",
-      "image": "https://bilder.deutschlandfunk.de/94/ef/f7/44/94eff744-ce05-4227-a8d0-616d9fc096c7/hisbollah-beirut-100-1280x1280.jpg",
-      "published": "2026-12-20T19:26:54+01:00",
-      "category": "Politik",
-      "score": 69.82,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Libanon: Zehntausende Hisbollah-Anhänger protestieren in Beirut",
-            "link": "https://www.spiegel.de/ausland/libanon-zehntausende-hisbollah-anhaenger-protestieren-in-beirut-a-2e232f65-c05a-41c4-b20b-1d90e7fd1d98#ref=rss"
           }
         ]
       }
@@ -227,43 +283,7 @@
       "image": "https://images.handelsblatt.com/d4DTcgIKo6UJ/cover/900/506/14/0/35/186/0.5/0.5/konsumklima.jpg",
       "published": "2026-12-20T09:48:31+00:00",
       "category": "Wirtschaft",
-      "score": 69.62
-    },
-    {
-      "id": "spiegel-e626a4b95f0c2d33",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Zineb Bentahila: Wer ist Marokkos neue Frau in Israel?",
-      "link": "https://www.spiegel.de/ausland/zineb-bentahila-wer-ist-marokkos-neue-frau-in-israel-a-88fd6c8d-a757-4506-8944-dc8b333e0c7e#ref=rss",
-      "summary": "Zineb Bentahila ist die erste arabische Botschafterin in Israel. Washington feiert ihre Entsendung als einen Schritt zur Annäherung, ein Großteil der Marokkaner lehnen die Geste ab. Wer ist die Diplomatin?",
-      "image": "https://cdn.prod.www.spiegel.de/images/b537f35d-9aca-424f-96ce-de793fbbad18_w1200_r1.778_fpx66.63_fpy49.98.jpg",
-      "published": "2026-12-20T18:43:00+01:00",
-      "category": "Politik",
-      "score": 69.21
-    },
-    {
-      "id": "spiegel-92ac7a87c2f126c4",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Landkreis Ludwigsburg: Angriff auf Geschäft mit israelischen Produkten",
-      "link": "https://www.spiegel.de/panorama/justiz/landkreis-ludwigsburg-angriff-auf-geschaeft-mit-israelischen-produkten-a-b9152141-0b8f-45f3-a642-64c2d4ce66ba#ref=rss",
-      "summary": "In der Nähe von Stuttgart hat ein Unbekannter ein Geschäft angegriffen, in dem Produkte aus Israel verkauft werden. Ermittler gehen von einem möglichen extremistischen Hintergrund aus – und von versuchtem Mord.",
-      "image": "https://cdn.prod.www.spiegel.de/images/9842d0e4-dc4c-471a-a4fe-7f82d78abd96_w1200_r1.778_fpx60.66_fpy45.jpg",
-      "published": "2026-12-20T18:30:00+01:00",
-      "category": "Politik",
-      "score": 69.03
-    },
-    {
-      "id": "spiegel-c3eb8612eba52148",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Frankreich: David Lisnard und Jean-Luc Mélenchon laut Umfrage fast gleichauf – hinter Marine Le Pen",
-      "link": "https://www.spiegel.de/ausland/frankreich-lisnard-und-melenchon-laut-umfrage-fast-gleichauf-a-56d84862-caad-4ec7-bfc4-7f43d40dabbb#ref=rss",
-      "summary": "Bis vor Kurzem war David Lisnard kaum bekannt, jetzt liegt der Bürgermeister von Cannes vor der Präsidentschaftswahl in Frankreich fast gleichauf mit dem Linkspopulisten Jean-Luc Mélenchon. Wer von beiden schafft es in die Stichwahl?",
-      "image": "https://cdn.prod.www.spiegel.de/images/aca9208e-7b22-46a9-a5a9-50c0e561e8ad_w1200_r1.778_fpx61_fpy32.jpg",
-      "published": "2026-12-20T17:29:00+01:00",
-      "category": "Politik",
-      "score": 68.19
+      "score": 66.85
     },
     {
       "id": "deutsche-welle-6fa1b02eecca2903",
@@ -275,7 +295,7 @@
       "image": "https://static.dw.com/image/79798768_6.jpg",
       "published": "2026-12-20T16:19:00+00:00",
       "category": "Politik",
-      "score": 67.05
+      "score": 64.28
     }
   ]
 }
