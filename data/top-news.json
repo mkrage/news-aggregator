@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T07:14:54.692905+00:00",
+  "generatedAt": "2026-12-20T13:35:54.684953+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,24 +12,29 @@
       "image": "https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1920",
       "published": "2026-12-20T03:36:21+01:00",
       "category": "Politik",
-      "score": 86.85,
+      "score": 89.54,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 5,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Ausschreitungen in Israel - Polizisten bei Protest gegen Eisenkot-Regierung verletzt",
-            "link": "https://www.deutschlandfunk.de/polizisten-bei-protest-gegen-eisenkot-regierung-verletzt-102.html"
+            "title": "Ausschreitungen in Israel - Eisenkot ruft zur Deeskalation auf",
+            "link": "https://www.deutschlandfunk.de/eisenkot-ruft-zur-deeskalation-auf-102.html"
           },
           {
             "source": "spiegel",
-            "title": "Proteste in Israel: Tausende folgen Benjamin Netanyahus Aufruf zu Protesten gegen Gadi Eisenkot",
-            "link": "https://www.spiegel.de/ausland/proteste-in-israel-tausende-folgen-benjamin-netanyahus-aufruf-zu-protesten-gegen-gadi-eisenkot-a-7f8b6f2e-2542-4995-bd65-7162bd4c0a86#ref=rss"
+            "title": "Israel: Netanyahu ruft zu Regierungssturz auf, Eisenkot zur Mäßigung",
+            "link": "https://www.spiegel.de/ausland/israel-netanyahu-ruft-zu-regierungssturz-auf-eisenkot-zur-maessigung-a-bdf1847f-2bfa-4f85-84cc-7fc10d828cb5#ref=rss"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Israel: Gewaltsame Proteste - Netanjahu fordert Sturz der Regierung",
+            "link": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
           },
           {
             "source": "handelsblatt",
-            "title": "Nach Machtwechsel in Israel: Netanjahu ruft zu Protesten bis zum Regierungssturz auf",
-            "link": "https://www.handelsblatt.com/politik/international/nach-machtwechsel-in-israel-netanjahu-ruft-zu-protesten-bis-zum-regierungssturz-auf/100279198.html"
+            "title": "Israel vor neuer Zerreißprobe: Eisenkot warnt nach Gewaltprotesten vor weiterer Eskalation",
+            "link": "https://www.handelsblatt.com/politik/international/israel-vor-neuer-zerreissprobe-eisenkot-warnt-nach-gewaltprotesten-vor-weiterer-eskalation/100279198.html"
           }
         ]
       }
@@ -42,21 +47,38 @@
       "link": "https://www.deutschlandfunk.de/first-lady-melania-trump-wehrt-sich-gegen-spekulation-102.html",
       "summary": "In einem seltenen Statement hat sich die First Lady der USA öffentlich gegen eine Spekulation rund um den Epstein-Skandal gewehrt.",
       "image": "https://bilder.deutschlandfunk.de/6b/25/4b/4c/6b254b4c-1508-48ce-987d-46318ef0293d/first-lady-melania-trump-g20-100-1920x1920.jpg",
-      "published": "2026-12-20T08:04:28+01:00",
+      "published": "2026-12-20T14:33:31+01:00",
       "category": "Politik",
-      "score": 82.53,
+      "score": 77.97,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
-          {
-            "source": "spiegel",
-            "title": "Melania Trump über Jeffrey Epstein: First Lady weist Spekulationen zurück",
-            "link": "https://www.spiegel.de/ausland/melania-trump-ueber-jeffrey-epstein-first-lady-weist-spekulationen-zurueck-a-0b5ed256-e179-4034-8b0e-fc10c93dd733#ref=rss"
-          },
           {
             "source": "handelsblatt",
             "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
             "link": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-e09921e9746bc50c",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+      "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
+      "summary": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1920",
+      "published": "2026-12-20T12:20:24+01:00",
+      "category": "Politik",
+      "score": 77.12,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Israel: Schwere Ausschreitungen bei Protesten gegen neue Regierung",
+            "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zum-regierungssturz-auf-schwere-ausschreitungen-a-7e9a6617-eb50-4bcc-9384-228a0b446835#ref=rss"
           }
         ]
       }
@@ -71,19 +93,14 @@
       "image": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
       "published": "2026-12-19T21:11:20+01:00",
       "category": "Politik",
-      "score": 78.85,
+      "score": 75.65,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Großeinsatz der Polizei - Mehr als 660 Festnahmen bei erneuten Protesten in Frankreich",
             "link": "https://www.deutschlandfunk.de/mehr-als-660-festnahmen-bei-erneuten-protesten-in-frankreich-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Frankreich: 70.000 Polizisten im Einsatz gegen 73.000 Demonstranten",
-            "link": "https://www.spiegel.de/ausland/frankreich-70-000-polizisten-im-einsatz-gegen-73-000-demonstranten-a-7fadba38-6a0f-4f7b-bdf0-2717bf899da6#ref=rss"
           },
           {
             "source": "handelsblatt",
@@ -94,191 +111,154 @@
       }
     },
     {
-      "id": "tagesschau-e30dfb745ece8c36",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Bayern: Neue Doppelspitze der Freien Wähler",
-      "link": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
-      "summary": "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt: Digitalminister Mehring und Landrätin Rahm bilden das neue Führungsduo.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/c68d1d64-90a2-4c29-a13e-5793775f7aa6/AAABoo9UKeI/AAABnSSvrFg/16x9-big/freie-waehler-148.jpg?width=1920",
-      "published": "2026-12-19T18:23:07+01:00",
+      "id": "spiegel-78f79ca0c683d966",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg: Russland berichtet von erneutem Angriff auf Krimbrücke",
+      "link": "https://www.spiegel.de/ausland/ukraine-krieg-russland-berichtet-neuen-angriff-auf-krimbruecke-a-6b038cf2-5b35-4835-a7ae-4ce15f85211a#ref=rss",
+      "summary": "Erst im November stürzte ein Teil von Wladimir Putins Prestigeprojekt ein. Nun haben die Ukrainer offenbar auch die verbliebene Verkehrsverbindung unter Feuer genommen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/7128e8cf-2706-4892-bdd7-0c9c3b246130_w1200_r1.778_fpx40.17_fpy50.jpg",
+      "published": "2026-12-20T10:21:00+01:00",
       "category": "Politik",
-      "score": 78.85,
+      "score": 74.46
+    },
+    {
+      "id": "handelsblatt-b5564febce49a767",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Stimmungsbild: Umfrage zeigt – Es war es ein schlechtes Jahr für Deutschland",
+      "link": "https://www.handelsblatt.com/politik/deutschland/stimmungsbild-umfrage-zeigt-es-war-es-ein-schlechtes-jahr-fuer-deutschland/100279239.html",
+      "summary": "Krisen und Kriege im Ausland, hohe Energiepreise und AfD-Debatten im Inland: Die Deutschen schauen eher negativ auf 2026. Auf sich persönlich und das Land blicken sie dabei unterschiedlich.",
+      "image": "https://images.handelsblatt.com/d4DTcgIKo6UJ/cover/900/506/14/0/35/186/0.5/0.5/konsumklima.jpg",
+      "published": "2026-12-20T09:48:31+00:00",
+      "category": "Wirtschaft",
+      "score": 73.84
+    },
+    {
+      "id": "deutschlandfunk-589a9da0add91363",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nach Bundesratsbeschluss - AfD-Verbotsverfahren: Wüst (CDU) ruft Bund und Länder zu Kompromissbereitschaft auf",
+      "link": "https://www.deutschlandfunk.de/afd-verbotsverfahren-wuest-cdu-ruft-bund-und-laender-zu-kompromissbereitschaft-auf-100.html",
+      "summary": "In der Diskussion über die Prüfung eines AfD-Verbotsverfahrens hat der nordrhein-westfälische Ministerpräsident Wüst einen Kompromiss zwischen Bund und Ländern angemahnt. Der CDU-Politiker sagte der \"Rheinischen Post\", die Vorschläge von Bundesinnenminister Dobrindt könnten eine gute Brücke zu einem gemeinsamen Weg sein.",
+      "image": "https://bilder.deutschlandfunk.de/d5/99/6f/6d/d5996f6d-8690-40d0-8282-de3f8c04e2c9/nordrhein-westfalen-ministerpraesident-hendrik-wuest-cdu-evonik-basf-100-1920x1920.jpg",
+      "published": "2026-12-20T14:33:31+01:00",
+      "category": "Politik",
+      "score": 69.97,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 2,
         "others": [
           {
-            "source": "deutschlandfunk",
-            "title": "Nach Tod Aiwangers - Freie Wähler in Bayern: Mehring und Rahm als neue Landesvorsitzende gewählt",
-            "link": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-mehring-und-rahm-als-neue-landesvorsitzende-gewaehlt-106.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Freie Wähler: Eine Nachfolgerin von Hubert Aiwanger spielt Akkordeon",
-            "link": "https://www.spiegel.de/politik/deutschland/freie-waehler-eine-nachfolgerin-von-hubert-aiwanger-spielt-akkordeon-a-03b4f9a2-bb8d-465b-8b71-8d1946e22fb3#ref=rss"
-          },
-          {
             "source": "handelsblatt",
-            "title": "Parteitag in München: Mehring und Rahm – Bayerns Freie Wähler haben Führungsduo",
-            "link": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html"
+            "title": "Nach Bundesratsbeschluss: Wird ein AfD-Verbot geprüft? Wüst dringt auf Einigung",
+            "link": "https://www.handelsblatt.com/politik/deutschland/nach-bundesratsbeschluss-wird-ein-afd-verbot-geprueft-wuest-dringt-auf-einigung/100279207.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-6e3b2b6595bed963",
+      "id": "deutschlandfunk-7728ef33b0210246",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Russischer Angriffskrieg - Tote und Verletzte bei gegenseitigen Drohnenangriffen Russlands und der Ukraine",
-      "link": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-gegenseitigen-drohnenangriffen-russlands-und-der-ukraine-102.html",
-      "summary": "Bei gegenseitigen Luftangriffen Russlands und der Ukraine hat es wieder mehrere Todesopfer gegeben.",
-      "image": "https://bilder.deutschlandfunk.de/a5/65/19/d3/a56519d3-5597-46b3-8383-74da5412c288/ukraine-saporischschja-russischer-angriff-100-1920x1920.jpg",
-      "published": "2026-12-20T08:04:28+01:00",
+      "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
+      "link": "https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html",
+      "summary": "Das australische Innenministerium ist Ziel eines Hackerangriffs geworden.",
+      "image": "https://bilder.deutschlandfunk.de/FI/LE/_5/24/FILE_52411202320ca7816904eeb80393e143/51493597-jpg-100-768x768.jpg",
+      "published": "2026-12-20T14:33:31+01:00",
       "category": "Politik",
-      "score": 77.85
-    },
-    {
-      "id": "deutschlandfunk-adf912ca6d06b743",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Nahost - Acht Tote im Gazastreifen nach israelischen Angriffen - zwei Tote im Libanon",
-      "link": "https://www.deutschlandfunk.de/acht-tote-im-gazastreifen-nach-israelischen-angriffen-zwei-tote-im-libanon-102.html",
-      "summary": "Bei israelischen Angriffen auf den Gazastreifen sind nach Angaben örtlicher Krankenhäuser acht Menschen getötet worden.",
-      "image": "https://bilder.deutschlandfunk.de/ef/9e/30/99/ef9e3099-da42-4319-813b-c81770b3b98e/hamas-gaza-100-1920x1920.jpg",
-      "published": "2026-12-20T08:04:28+01:00",
-      "category": "Politik",
-      "score": 77.85
-    },
-    {
-      "id": "spiegel-5f4cf28103df78ac",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Kuba: Spekulationen über US-Invasion – Präsident Miguel Díaz-Canel droht Angreifern",
-      "link": "https://www.spiegel.de/ausland/kuba-spekulationen-ueber-us-invasion-praesident-miguel-diaz-canel-droht-angreifern-a-20e3f7f8-67ba-4ab8-980c-a37196c11bd4#ref=rss",
-      "summary": "Trumps Sanktionen lähmen die Wirtschaft Kubas. Das US-Militär lotet offenbar Pläne für einen Einsatz aus. Invasoren müssen mit heftiger Gegenwehr rechnen, sagt Präsident Miguel Díaz-Canel – sein Land sei vorbereitet.",
-      "image": "https://cdn.prod.www.spiegel.de/images/9c5e913f-e726-4bf2-984c-5b4fdb889624_w1200_r1.778_fpx49.2_fpy50.jpg",
-      "published": "2026-12-20T07:28:00+01:00",
-      "category": "Politik",
-      "score": 77.35,
+      "score": 69.97,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "deutsche-welle",
-            "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
-            "link": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf"
+            "title": "Australien meldet Hackerangriff auf Innenministerium",
+            "link": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
     },
     {
-      "id": "tagesschau-35a5170e9cef6aeb",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-      "summary": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/8d8f51a3-ba26-4d62-b11f-81a222fccc90/AAABopD-C10/AAABnSSvrFg/16x9-big/serbien-298.jpg?width=1920",
-      "published": "2026-12-20T02:08:18+01:00",
-      "category": "Nachrichten",
-      "score": 72.53,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "\"New York Times\" - US-Geheimdienste vermuten Russland hinter Explosionskatastrophe in serbischer Sprengstoff-Fabrik",
-            "link": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-russland-hinter-explosionskatastrophe-in-serbischer-sprengstoff-fabrik-102.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
-            "link": "https://www.handelsblatt.com/politik/international/serbien-us-geheimdienste-machen-russland-fuer-explosionen-verantwortlich/100279220.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-51e8a6f96f51c80a",
+      "id": "spiegel-97799e28e50397a2",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Australien meldet Hackerangriff auf Innenministerium",
-      "link": "https://www.spiegel.de/netzwelt/australien-meldet-hackerangriff-auf-innenministerium-a-64915165-29e8-4469-b710-922c2bda8c12#ref=rss",
-      "summary": "Supermärkte, Onlinehändler – und jetzt wieder eine Attacke auf Server der Regierung: In Australien häufen sich die Angriffe von Cyberkriminellen. Die Regierung weiß, warum.",
-      "image": "https://cdn.prod.www.spiegel.de/images/f1336092-1a16-4859-bbf1-35a79f31b5ec_w1200_r1.778_fpx55.33_fpy54.98.jpg",
-      "published": "2026-12-20T08:09:00+01:00",
+      "title": "Cartoons der Woche von Thomas Plaßmann, Klaus Stuttmann, Leonard Riegel",
+      "link": "https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-leonard-riegel-a-4ee234c5-8fe7-4228-96ae-6fcaa3524224#ref=rss",
+      "summary": "Weihnachtsstress, Merz bei Trump, Rechtsextreme in Sachsen-Anhalt: So sehen die Zeichner Thomas Plaßmann, Klaus Stuttmann und Leonard Riegel das aktuelle Geschehen. Die Cartoons der Woche.",
+      "image": "https://cdn.prod.www.spiegel.de/images/25f2f0e0-947c-49cd-9c92-4b42acfd5b03_w1200_r1.778_fpx34.9_fpy50.jpg",
+      "published": "2026-12-20T13:13:00+01:00",
       "category": "Politik",
-      "score": 69.92,
+      "score": 68.85
+    },
+    {
+      "id": "spiegel-0481253c36b14c2f",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "NDAA: US-Senat blockiert Verteidigungsgesetz",
+      "link": "https://www.spiegel.de/ausland/ndaa-us-senat-blockiert-verteidigungsgesetz-a-b8caac43-426d-4d38-a157-b42323558511#ref=rss",
+      "summary": "1,15 Billionen Dollar sollten kommendes Jahr ins US-amerikanische Militär fließen. Doch das entsprechende Gesetz dafür hat nun keine Mehrheit bekommen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/60d121c8-2ba8-4fc7-8608-0de1b133a50a_w1200_r1.778_fpx55.97_fpy49.94.jpg",
+      "published": "2026-12-20T14:05:00+01:00",
+      "category": "Technologie",
+      "score": 66.57,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "deutschlandfunk",
-            "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
-            "link": "https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html"
+            "source": "handelsblatt",
+            "title": "+++ Newsblog USA +++: US-Vizepräsident Vance auf konservativer Konferenz ausgebuht",
+            "link": "https://www.handelsblatt.com/politik/international/usa-us-vizepraesident-vance-auf-konservativer-konferenz-ausgebuht/29669594.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-04d3d80a8978098d",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Nach Wahlniederlage - CDU-Kommission in Sachsen-Anhalt soll ab Januar über Umgang mit AfD beraten",
-      "link": "https://www.deutschlandfunk.de/cdu-kommission-in-sachsen-anhalt-soll-ab-januar-ueber-umgang-mit-afd-beraten-102.html",
-      "summary": "Eine Kommission der CDU in Sachsen-Anhalt soll ab Januar über den künftigen Umgang mit der AfD beraten.",
-      "image": "https://bilder.deutschlandfunk.de/FI/LE/_6/c2/FILE_6c2bfa1e2a733fa2c4412e01112be63e/imago0105665109h-jpg-100-768x768.jpg",
-      "published": "2026-12-20T08:04:28+01:00",
-      "category": "Politik",
-      "score": 69.85
-    },
-    {
-      "id": "spiegel-d46436411c16e5d8",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "JD Vance: Buhrufe der Republikaner-Jugend beim America Fest",
-      "link": "https://www.spiegel.de/ausland/jd-vance-buhrufe-der-republikaner-jugend-beim-america-fest-a-987d5cb4-6bb7-43f0-a93f-e2f740171cbf#ref=rss",
-      "summary": "Pfiffe für JD Vance, Unmut gegen Präsident Trump: In Phoenix hardert die rechte Jugendbewegung mit ihrer Führung. Turning Point gerät zur Gruppentherapie, und der Vizepräsident redet gegen die eigene Regierung.",
-      "image": "https://cdn.prod.www.spiegel.de/images/fb247e20-2487-4f6c-a816-24960037f877_w1200_r1.778_fpx33.34_fpy50.jpg",
-      "published": "2026-12-20T06:33:00+01:00",
-      "category": "Politik",
-      "score": 68.58
-    },
-    {
-      "id": "handelsblatt-fc3afd3e148bf4d4",
+      "id": "handelsblatt-24189af7588d2136",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Nicola Leibinger-Kammüller: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
-      "link": "https://www.handelsblatt.com/politik/deutschland/nicola-leibinger-kammueller-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279203.html",
-      "summary": "Der Wirtschaftsstandort Deutschland bereitet der Chefin des Maschinenbauers Trumpf Sorgen. Die Bundesregierung hilft nicht wirklich weiter. Unternehmen reagierten und investierten massiv im Ausland.",
-      "image": "https://images.handelsblatt.com/0YuF3QRd16CD/cover/900/506/0/0/107/106/0.5/0.5/trumpf-nicola-leibinger-kammueller.jpg",
-      "published": "2026-12-20T03:00:46+00:00",
-      "category": "Politik",
-      "score": 65.47
+      "title": "Industrie: Grohe führte den japanischen Badhersteller Lixil einst in die Krise – jetzt wächst die Marke",
+      "link": "https://www.handelsblatt.com/unternehmen/industrie-grohe-fuehrte-lixil-in-die-krise-jetzt-waechst-die-marke/100278593.html",
+      "summary": "Drei Milliarden Euro zahlte der Bau- und Sanitärkonzern Lixil für die deutsche Marke. Zu viel, sagt der Chef. Der Deal zahlt sich langfristig aber aus – auch wegen Toilettentechnik aus Japan.",
+      "image": "https://images.handelsblatt.com/Yg4xtOL23iiV/cover/900/506/0/0/315/315/0.5/0.5/toilette-von-grohe.jpg",
+      "published": "2026-12-20T09:19:53+00:00",
+      "category": "Wirtschaft",
+      "score": 65.44
     },
     {
-      "id": "handelsblatt-c2ca4746e9cb2150",
+      "id": "handelsblatt-7abd73c40a9072f1",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Trump Watch: Jahresrückblick: Wir kommentieren die skurrilsten Momente Trumps 2026",
-      "link": "https://www.handelsblatt.com/audio/trump-watch-podcast/trump-watch-jahresrueckblick-wir-kommentieren-die-skurrilsten-momente-trumps-2026/100279108.html",
-      "summary": "Christian und Nicole reagieren spontan auf eine Auswahl kurioser Szenen des US-Präsidenten, die Videoredakteur René herausgesucht hat.",
-      "image": "https://images.handelsblatt.com/uC2RhJze2az6/cover/1440/810/0/0/315/315/0.5/0.5/.jpg",
-      "published": "2026-12-19T16:33:31+00:00",
+      "title": "Maschinenbau: Warum die Regierung der Trumpf-Chefin „wenig Hoffnung“ macht",
+      "link": "https://www.handelsblatt.com/unternehmen/industrie/maschinenbau-warum-die-regierung-der-trumpf-chefin-wenig-hoffnung-macht/100279235.html",
+      "summary": "Die Chefin des Laserspezialisten ist besorgt um die Lage des Landes. Die Bundesregierung helfe nicht weiter, vor allem an der SPD übt Nicola Leibinger-Kammüller Kritik.",
+      "image": "https://images.handelsblatt.com/gPSb7ThlCQEn/cover/900/506/0/0/174/1/0.5/0.5/nicola-leibinger-kammueller.jpeg",
+      "published": "2026-12-20T09:15:18+00:00",
       "category": "Politik",
-      "score": 64.76
+      "score": 65.38
     },
     {
-      "id": "handelsblatt-e424f4bfb1825107",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "+++ Ukraine-Krieg +++: Ukrainer greifen Drohnen-Stützpunkt in Russland an",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-ukrainer-greifen-russischen-drohnen-stuetzpunkt-an/27982126.html",
-      "summary": "Rumänien schießt Drohne im eigenen Luftraum ab +++ Ukraine greift Ölraffinerie in Südrussland an +++ Ukraine macht Russen für Anschlag in Kiew verantwortlich +++ Der Newsblog.",
-      "image": "https://images.handelsblatt.com/PYG3pXeZAmS1/cover/900/506/0/0/112/112/0.5/0.5/archiv-17.10.2022-ukraine-kiew-kampfdrohne-vermutlich-vom-typ-shahed-136-schahed-136-iranisch.jpg",
-      "published": "2026-12-19T15:47:00+00:00",
-      "category": "Politik",
-      "score": 64.11
+      "id": "golem-073c6957b29c268d",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher",
+      "link": "https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html",
+      "summary": "ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. ( Energiewende , Akku )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216583&amp;page=1&amp;ts=1797772861",
+      "published": "2026-12-20T14:21:01+01:00",
+      "category": "Technologie",
+      "score": 56.79
+    },
+    {
+      "id": "golem-642060deee978983",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "Epstein-Akten: KI setzt 182 geschredderte Dokumente zusammen",
+      "link": "https://www.golem.de/news/epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen-2612-216582.html",
+      "summary": "Ein Student hat per KI 182 geschredderte Dokumente von Jeffrey Epsteins Privatinsel rekonstruiert. Grundlage waren FBI-Fotos der Schnipsel. ( KI , Datenschutz )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216582&amp;page=1&amp;ts=1797770342",
+      "published": "2026-12-20T13:39:02+01:00",
+      "category": "Technologie",
+      "score": 56.21
     },
     {
       "id": "deutsche-welle-9bdde59d6437baa3",
@@ -287,10 +267,10 @@
       "title": "USA verkaufen Israel Waffen im Milliarden-Wert",
       "link": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
       "summary": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-      "image": null,
+      "image": "https://static.dw.com/image/76510534_6.jpg",
       "published": "2026-12-19T11:57:00+00:00",
       "category": "Politik",
-      "score": 60.92
+      "score": 55.63
     }
   ]
 }
