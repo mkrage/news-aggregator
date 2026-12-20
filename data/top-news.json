@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:35:54.684953+00:00",
+  "generatedAt": "2026-12-20T13:52:37.845377+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/cf8cfeca-91f5-44c8-b163-b55298f15401/AAABopCSFbM/AAABnSSvrFg/16x9-big/israel-protest-150.jpg?width=1920",
       "published": "2026-12-20T03:36:21+01:00",
       "category": "Politik",
-      "score": 89.54,
+      "score": 89.31,
       "coverage": {
         "sourceCount": 5,
         "others": [
@@ -40,28 +40,6 @@
       }
     },
     {
-      "id": "deutschlandfunk-38d90c94a2087fab",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Epstein-Skandal - First Lady Melania Trump wehrt sich gegen Spekulation",
-      "link": "https://www.deutschlandfunk.de/first-lady-melania-trump-wehrt-sich-gegen-spekulation-102.html",
-      "summary": "In einem seltenen Statement hat sich die First Lady der USA öffentlich gegen eine Spekulation rund um den Epstein-Skandal gewehrt.",
-      "image": "https://bilder.deutschlandfunk.de/6b/25/4b/4c/6b254b4c-1508-48ce-987d-46318ef0293d/first-lady-melania-trump-g20-100-1920x1920.jpg",
-      "published": "2026-12-20T14:33:31+01:00",
-      "category": "Politik",
-      "score": 77.97,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
-            "link": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html"
-          }
-        ]
-      }
-    },
-    {
       "id": "tagesschau-e09921e9746bc50c",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -71,14 +49,36 @@
       "image": "https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1920",
       "published": "2026-12-20T12:20:24+01:00",
       "category": "Politik",
-      "score": 77.12,
+      "score": 78.81,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "spiegel",
-            "title": "Israel: Schwere Ausschreitungen bei Protesten gegen neue Regierung",
-            "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zum-regierungssturz-auf-schwere-ausschreitungen-a-7e9a6617-eb50-4bcc-9384-228a0b446835#ref=rss"
+            "title": "Israel: Erneut schwere Ausschreitungen bei Protesten gegen neue Regierung",
+            "link": "https://www.spiegel.de/ausland/israel-erneut-schwere-ausschreitungen-bei-protesten-gegen-neue-regierung-a-e6ab63f9-7d48-4a88-a13a-4252270e7535#ref=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-38d90c94a2087fab",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Epstein-Skandal - First Lady Melania Trump wehrt sich gegen Spekulation",
+      "link": "https://www.deutschlandfunk.de/first-lady-melania-trump-wehrt-sich-gegen-spekulation-102.html",
+      "summary": "In einem seltenen Statement hat sich die First Lady der USA öffentlich gegen eine Spekulation rund um den Epstein-Skandal gewehrt.",
+      "image": "https://bilder.deutschlandfunk.de/6b/25/4b/4c/6b254b4c-1508-48ce-987d-46318ef0293d/first-lady-melania-trump-g20-100-1920x1920.jpg",
+      "published": "2026-12-20T14:33:31+01:00",
+      "category": "Politik",
+      "score": 77.73,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Missbrauchsskandal: Melania Trump wehrt sich gegen Spekulation zu Epstein",
+            "link": "https://www.handelsblatt.com/politik/international/missbrauchsskandal-melania-trump-wehrt-sich-gegen-spekulation-zu-epstein/100279186.html"
           }
         ]
       }
@@ -93,7 +93,7 @@
       "image": "https://images.tagesschau.de/image/21d05be0-61dd-4e46-a377-22ea6a36232b/AAABoo_uKfk/AAABnSSvrFg/16x9-big/frankreich-protest-128.jpg?width=1920",
       "published": "2026-12-19T21:11:20+01:00",
       "category": "Politik",
-      "score": 75.65,
+      "score": 75.41,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -120,7 +120,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/7128e8cf-2706-4892-bdd7-0c9c3b246130_w1200_r1.778_fpx40.17_fpy50.jpg",
       "published": "2026-12-20T10:21:00+01:00",
       "category": "Politik",
-      "score": 74.46
+      "score": 74.23
     },
     {
       "id": "handelsblatt-b5564febce49a767",
@@ -132,7 +132,7 @@
       "image": "https://images.handelsblatt.com/d4DTcgIKo6UJ/cover/900/506/14/0/35/186/0.5/0.5/konsumklima.jpg",
       "published": "2026-12-20T09:48:31+00:00",
       "category": "Wirtschaft",
-      "score": 73.84
+      "score": 73.61
     },
     {
       "id": "deutschlandfunk-589a9da0add91363",
@@ -144,7 +144,7 @@
       "image": "https://bilder.deutschlandfunk.de/d5/99/6f/6d/d5996f6d-8690-40d0-8282-de3f8c04e2c9/nordrhein-westfalen-ministerpraesident-hendrik-wuest-cdu-evonik-basf-100-1920x1920.jpg",
       "published": "2026-12-20T14:33:31+01:00",
       "category": "Politik",
-      "score": 69.97,
+      "score": 69.73,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -166,7 +166,7 @@
       "image": "https://bilder.deutschlandfunk.de/FI/LE/_5/24/FILE_52411202320ca7816904eeb80393e143/51493597-jpg-100-768x768.jpg",
       "published": "2026-12-20T14:33:31+01:00",
       "category": "Politik",
-      "score": 69.97,
+      "score": 69.73,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -188,7 +188,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/25f2f0e0-947c-49cd-9c92-4b42acfd5b03_w1200_r1.778_fpx34.9_fpy50.jpg",
       "published": "2026-12-20T13:13:00+01:00",
       "category": "Politik",
-      "score": 68.85
+      "score": 68.62
     },
     {
       "id": "spiegel-0481253c36b14c2f",
@@ -200,7 +200,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/60d121c8-2ba8-4fc7-8608-0de1b133a50a_w1200_r1.778_fpx55.97_fpy49.94.jpg",
       "published": "2026-12-20T14:05:00+01:00",
       "category": "Technologie",
-      "score": 66.57,
+      "score": 66.34,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -222,7 +222,7 @@
       "image": "https://images.handelsblatt.com/Yg4xtOL23iiV/cover/900/506/0/0/315/315/0.5/0.5/toilette-von-grohe.jpg",
       "published": "2026-12-20T09:19:53+00:00",
       "category": "Wirtschaft",
-      "score": 65.44
+      "score": 65.21
     },
     {
       "id": "handelsblatt-7abd73c40a9072f1",
@@ -234,7 +234,7 @@
       "image": "https://images.handelsblatt.com/gPSb7ThlCQEn/cover/900/506/0/0/174/1/0.5/0.5/nicola-leibinger-kammueller.jpeg",
       "published": "2026-12-20T09:15:18+00:00",
       "category": "Politik",
-      "score": 65.38
+      "score": 65.15
     },
     {
       "id": "golem-073c6957b29c268d",
@@ -246,7 +246,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216583&amp;page=1&amp;ts=1797772861",
       "published": "2026-12-20T14:21:01+01:00",
       "category": "Technologie",
-      "score": 56.79
+      "score": 56.56
     },
     {
       "id": "golem-642060deee978983",
@@ -258,7 +258,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216582&amp;page=1&amp;ts=1797770342",
       "published": "2026-12-20T13:39:02+01:00",
       "category": "Technologie",
-      "score": 56.21
+      "score": 55.98
     },
     {
       "id": "deutsche-welle-9bdde59d6437baa3",
@@ -267,10 +267,10 @@
       "title": "USA verkaufen Israel Waffen im Milliarden-Wert",
       "link": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
       "summary": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-      "image": "https://static.dw.com/image/76510534_6.jpg",
+      "image": null,
       "published": "2026-12-19T11:57:00+00:00",
       "category": "Politik",
-      "score": 55.63
+      "score": 55.39
     }
   ]
 }
