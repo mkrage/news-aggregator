@@ -1,7 +1,51 @@
 {
-  "generatedAt": "2026-12-21T19:52:36.445374+00:00",
+  "generatedAt": "2026-12-22T01:03:44.223381+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "deutschlandfunk-5ef80c8b81c53d90",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot spricht mit Trump über Iran-Krieg",
+      "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
+      "summary": "Israels neuer Ministerpräsident Eisenkot trifft heute erstmals persönlich mit US-Präsident Trump zusammen.",
+      "image": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
+      "published": "2026-12-22T01:10:17+01:00",
+      "category": "Politik",
+      "score": 85.26
+    },
+    {
+      "id": "tagesschau-0b2e5f1c76a922a5",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "summary": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/acd3c38e-55c6-45a5-b3b0-a82cd8f1bae5/AAABopp-fPc/AAABnSSvrFg/16x9-big/catherine-pollard-100.jpg?width=1920",
+      "published": "2026-12-21T22:55:27+01:00",
+      "category": "Nachrichten",
+      "score": 75.26,
+      "coverage": {
+        "sourceCount": 4,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Guterres-Nachfolge - UNO-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+            "link": "https://www.deutschlandfunk.de/uno-sicherheitsrat-nominiert-catherine-pollard-als-vorlaeufige-generalsekretaerin-110.html"
+          },
+          {
+            "source": "spiegel",
+            "title": "Uno-Sicherheitsrat nominiert erstmals vorläufige Generalsekretärin",
+            "link": "https://www.spiegel.de/ausland/uno-sicherheitsrat-nominiert-erstmals-vorlaeufige-generalsekretaerin-a-23ed0b30-39ea-4a7b-bc21-b7b50fd8f078#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Catherine Pollard: UN-Sicherheitsrat nominiert vorläufige Generalsekretärin",
+            "link": "https://www.handelsblatt.com/politik/international/catherine-pollard-un-sicherheitsrat-nominiert-vorlaeufige-generalsekretaerin/100279575.html"
+          }
+        ]
+      }
+    },
     {
       "id": "tagesschau-259c70c96f37a41d",
       "source": "tagesschau",
@@ -12,36 +56,14 @@
       "image": "https://images.tagesschau.de/image/cbb611df-59b2-490a-bf85-7d3b8a51810c/AAABophw9cc/AAABnSSvrFg/16x9-big/krim-bruecke-174.jpg?width=1920",
       "published": "2026-12-21T13:26:40+01:00",
       "category": "Politik",
-      "score": 78.85,
+      "score": 74.69,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "deutschlandfunk",
-            "title": "Krieg in der Ukraine - Zugverkehr über Krim-Brücke teilweise wieder aufgenommen",
-            "link": "https://www.deutschlandfunk.de/zugverkehr-ueber-krim-bruecke-teilweise-wieder-aufgenommen-100.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-e09921e9746bc50c",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
-      "link": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
-      "summary": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/3e2b9d69-4e1a-4f87-a65c-53c1c62d2c2a/AAABopMuc7A/AAABnSSvrFg/16x9-big/proteste-israel-194.jpg?width=1920",
-      "published": "2026-12-20T12:20:24+01:00",
-      "category": "Politik",
-      "score": 78.85,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Ausschreitungen in Israel - Bundesregierung ruft Netanjahu zur Einsicht auf",
-            "link": "https://www.deutschlandfunk.de/bundesregierung-ruft-netanjahu-zur-einsicht-auf-106.html"
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html"
           }
         ]
       }
@@ -56,100 +78,109 @@
       "image": "https://images.tagesschau.de/image/de052622-283e-4e1f-8943-4652e8c6c6cc/AAABoplgxFQ/AAABnSSvrFg/16x9-big/gaza-weihnachten-gottesdienst-100.jpg?width=1920",
       "published": "2026-12-21T20:20:02+01:00",
       "category": "Politik",
-      "score": 78.55
+      "score": 74.23
     },
     {
-      "id": "deutschlandfunk-9fe547d172e04aea",
+      "id": "deutschlandfunk-66c2b69ba672680a",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Nahostkonflikt - Mit Frankreichs Barrot betritt erstmals wieder der Außenminister eines Drittstaats den Gazastreifen",
-      "link": "https://www.deutschlandfunk.de/mit-frankreichs-barrot-betritt-erstmals-wieder-der-aussenminister-eines-drittstaats-den-gazastreifen-102.html",
-      "summary": "Erstmals seit Beginn des Gaza-Krieges hat mit dem französischen Politiker Barrot wieder der Außenminister eines Drittstaats das Palästinensergebiet betreten.",
-      "image": "https://bilder.deutschlandfunk.de/f2/ce/f7/c1/f2cef7c1-b23b-40f5-b350-d8a2e014051e/frankreich-israel-palaestinensergebiet-kerem-shalom-gazastreifen-barrot-100-1920x1920.jpg",
-      "published": "2026-12-21T20:42:09+01:00",
-      "category": "Politik",
-      "score": 77.85
-    },
-    {
-      "id": "tagesschau-50131372a60cd513",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-      "summary": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von Oliver Soos. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/b5dad209-7d9d-4eda-8609-735146842721/AAABopnDrLU/AAABnSSvrFg/16x9-big/serbien-306.jpg?width=1920",
-      "published": "2026-12-21T20:20:16+01:00",
-      "category": "Politik",
-      "score": 75.53,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Explosion in Sprengstofffabrik - Ermittler der EU unterstützen bei Aufklärung in Serbien",
-            "link": "https://www.deutschlandfunk.de/ermittler-der-eu-unterstuetzen-bei-aufklaerung-in-serbien-100.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Today: Was ein russischer Anschlag in Serbien für Europa bedeuten würde",
-            "link": "https://www.handelsblatt.com/audio/today/today-was-ein-russischer-anschlag-in-serbien-fuer-europa-bedeuten-wuerde/100279545.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-8386f7ea69b4d6fc",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Medienbericht - Arabisches Unternehmen will Rechenzentrum in Berlin für mehrere Milliarden Euro bauen",
-      "link": "https://www.deutschlandfunk.de/arabisches-unternehmen-will-rechenzentrum-in-berlin-fuer-mehrere-milliarden-euro-bauen-100.html",
-      "summary": "Das arabische Unternehmen Khazna Data Centers plant einem Medienbericht zufolge den Bau eines großen Rechenzentrums im Großraum Berlin. Wie das Handelsblatt berichtete, dürften die Gesamtinvestitionen am Ende fünf Milliarden Euro betragen.",
-      "image": "https://bilder.deutschlandfunk.de/72/90/02/9f/7290029f-0da7-41a0-a091-0bba130c5c6c/rechenzentrum-112-1920x1920.jpg",
-      "published": "2026-12-21T20:42:09+01:00",
-      "category": "Wirtschaft",
-      "score": 74.53,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Digitalisierung: Bericht: Emiratische Firma plant Rechenzentrum in Berlin",
-            "link": "https://www.handelsblatt.com/technik/it-internet/digitalisierung-bericht-emiratische-firma-plant-rechenzentrum-in-berlin/100279445.html"
-          },
-          {
-            "source": "golem",
-            "title": "Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen",
-            "link": "https://www.golem.de/news/khazna-emiratisches-unternehmen-will-ki-rechenzentrum-bei-berlin-bauen-2612-216611.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-039e60439062232f",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Mecklenburg-Vorpommern - Insolvenzverfahren für Flughafen Rostock-Laage beantragt",
-      "link": "https://www.deutschlandfunk.de/insolvenzverfahren-fuer-flughafen-rostock-laage-beantragt-100.html",
-      "summary": "Für den Flughafen Rostock-Laage ist ein Insolvenzverfahren beantragt worden.",
-      "image": "https://bilder.deutschlandfunk.de/94/c2/cd/f8/94c2cdf8-38e4-44c0-a906-51aefc4b6f36/flughafen-rostock-laage-100-1920x1920.jpg",
-      "published": "2026-12-21T20:42:09+01:00",
+      "title": "Brexit-Handelsregel - EU und Großbritannien einigen sich bei Zöllen für E-Autos",
+      "link": "https://www.deutschlandfunk.de/eu-und-grossbritannien-einigen-sich-bei-zoellen-fuer-e-autos-106.html",
+      "summary": "Die Europäische Union und Großbritannien verschieben erneut die Einführung gegenseitiger Zölle beim Handel mit Elektroautos.",
+      "image": "https://bilder.deutschlandfunk.de/95/d0/ab/43/95d0ab43-a2a1-4b3c-9407-e85d520063b6/elektroauto-deutschland-zulassung-100-1920x1920.jpg",
+      "published": "2026-12-22T01:10:17+01:00",
       "category": "Nachrichten",
-      "score": 71.53,
+      "score": 70.94,
       "coverage": {
         "sourceCount": 3,
         "others": [
           {
             "source": "spiegel",
-            "title": "Mecklenburg-Vorpommern: Flughafen Rostock-Laage muss durch vorläufiges Insolvenzverfahren",
-            "link": "https://www.spiegel.de/wirtschaft/unternehmen/mecklenburg-vorpommern-flughafen-rostock-laage-muss-durch-vorlaeufiges-insolvenzverfahren-a-a19df261-6be5-40bf-aff5-0776036d04ed#ref=rss"
+            "title": "E-Autos: EU und Großbritannien wenden Zölle erneut ab",
+            "link": "https://www.spiegel.de/wirtschaft/e-autos-eu-und-grossbritannien-wenden-zoelle-erneut-ab-a-36ec7aab-6ccf-457f-a424-091192e67312#ref=rss"
           },
           {
             "source": "handelsblatt",
-            "title": "Luftfahrt: Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
-            "link": "https://www.handelsblatt.com/politik/deutschland/luftfahrt-insolvenzverfahren-fuer-flughafen-rostock-laage-angeordnet/100279495.html"
+            "title": "Brexit-Folge: EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+            "link": "https://www.handelsblatt.com/politik/deutschland/brexit-folge-eu-und-grossbritannien-wenden-zoelle-auf-e-autos-vorerst-ab/100279555.html"
           }
         ]
       }
+    },
+    {
+      "id": "deutschlandfunk-9d1ba95047a441df",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Reederei - Meyer Werft und MSC Cruises schließen Milliardendeal ab",
+      "link": "https://www.deutschlandfunk.de/meyer-werft-und-msc-cruises-schliessen-milliardendeal-ab-110.html",
+      "summary": "Die vom Staat gerettete Meyer Werft in Niedersachsen hat einen Milliardenauftrag aus der Schweiz erhalten.",
+      "image": "https://bilder.deutschlandfunk.de/66/01/94/74/66019474-0e13-47a1-b43e-c30b18dbfbf1/meyer-werft-papenburg-100-1920x1920.jpg",
+      "published": "2026-12-22T01:10:17+01:00",
+      "category": "Nachrichten",
+      "score": 70.94,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Meyer Werft: Milliardendeal mit MSC Cruises komplett",
+            "link": "https://www.spiegel.de/wirtschaft/unternehmen/meyer-werft-milliardendeal-mit-msc-cruises-komplett-a-d78c7775-60ff-48eb-84f4-9e24461093d4#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Bau neuer Kreuzfahrtschiffe: Meyer Werft und MSC Cruises schließen Milliardendeal ab",
+            "link": "https://www.handelsblatt.com/politik/deutschland/bau-neuer-kreuzfahrtschiffe-meyer-werft-und-msc-cruises-schliessen-milliardendeal-ab/100279538.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "handelsblatt-f1c28288f89971c3",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Nach Maduro-Vorfall: US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "link": "https://www.handelsblatt.com/politik/international/nach-maduro-vorfall-us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege/100279587.html",
+      "summary": "Auf Vorhersage-Plattformen kann man Geld gewinnen, wenn man etwa auf den Ausgang von Ereignissen setzt. Der US-Kongress verbietet das nun in einigen Fällen.",
+      "image": "https://images.handelsblatt.com/Al7-MaSVIZ40/cover/900/506/0/0/177/177/0.5/0.5/nach-dem-us-angriff-auf-venezuela-maduro.jpg",
+      "published": "2026-12-21T23:35:55+00:00",
+      "category": "Wirtschaft",
+      "score": 67.78
+    },
+    {
+      "id": "spiegel-3bfe62c203f796e9",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel: Wie Benjamin Netanyahu eine Generation radikalisierter Regierungsgegner prägte",
+      "link": "https://www.spiegel.de/ausland/israel-wie-benjamin-netanyahu-eine-generation-radikalisierter-regierungsgegner-praegte-a-fbd98279-e36a-4f9f-bb8a-be3c7f994a6e#ref=rss",
+      "summary": "Offiziell mahnt Benjamin Netanyahu zu Gewaltverzicht, doch seine Anhänger sind verantwortlich für Ausschreitungen. Der Ex-Premier hat eine ganze Generation geprägt – die in der neuen Regierung nun ein Unrechtsregime sieht.",
+      "image": "https://cdn.prod.www.spiegel.de/images/b27f563a-54f3-49f6-9254-176e7ffc5225_w1200_r1.778_fpx37_fpy41.jpg",
+      "published": "2026-12-21T20:56:00+01:00",
+      "category": "Politik",
+      "score": 65.73
+    },
+    {
+      "id": "spiegel-d5af18e47c6a5a79",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Diskriminierung bei der Jobsuche: Was das neue Gesetz gegen Scheinbewerber wirklich bewirkt",
+      "link": "https://www.spiegel.de/karriere/diskriminierung-bei-der-jobsuche-was-das-neue-gesetz-gegen-scheinbewerber-wirklich-bewirkt-a-b7519abd-403e-4281-8567-3f37cc556150#ref=rss",
+      "summary": "Wer sich nur bewirbt, um für die Absage Geld zu kassieren, soll leer ausgehen. Das schreibt der Bundestag nun ins Gleichbehandlungsgesetz. Und lässt eine entscheidende Lücke bestehen, sagt Arbeitsrechtler Michael Fuhlrott.",
+      "image": "https://cdn.prod.www.spiegel.de/images/97cc55b8-e344-4802-9d20-d576b6ed8575_w1200_r1.778_fpx69_fpy54.jpg",
+      "published": "2026-12-21T20:56:00+01:00",
+      "category": "Politik",
+      "score": 65.73
+    },
+    {
+      "id": "deutsche-welle-cbb393ba6ba23e79",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+      "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf",
+      "summary": "Russlands Geheimdienste setzen in Europa offenbar zunehmend auf Sabotage. Dabei kommen immer häufiger Brandsätze und Sprengstoff zum Einsatz. Wer führt die Anschläge aus und was will Moskau erreichen?",
+      "image": "https://static.dw.com/image/80216918_6.jpg",
+      "published": "2026-12-21T20:38:00+00:00",
+      "category": "Nachrichten",
+      "score": 62.31
     },
     {
       "id": "spiegel-fcd32cf108a3b3c6",
@@ -161,7 +192,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/39e4d68e-ac68-4a5d-8b97-d7f9a5ca1d70_w1200_r1.778_fpx48.32_fpy50.jpg",
       "published": "2026-12-21T15:40:00+01:00",
       "category": "Politik",
-      "score": 66.48,
+      "score": 62.16,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -174,40 +205,38 @@
       }
     },
     {
-      "id": "spiegel-93a0492612fcafa7",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Hannah Bruns: Namhafte Linke solidarisieren sich mit radikaler Palästina-Aktivistin",
-      "link": "https://www.spiegel.de/politik/deutschland/hannah-bruns-namhafte-linke-solidarisieren-sich-mit-radikaler-palaestina-aktivistin-a-22c2b03e-a377-4281-b5f3-7131f28bcfbd#ref=rss",
-      "summary": "Die Linke Hannah Bruns könnte wegen israelfeindlicher Aussagen aus ihrer Partei ausgeschlossen werden. Nun bekommt sie Unterstützung – auch von prominenten Berliner Linken.",
-      "image": "https://cdn.prod.www.spiegel.de/images/883f41ec-f9b7-4777-ace0-1d3f3ac2d70e_w1200_r1.778_fpx47.12_fpy46.99.jpg",
-      "published": "2026-12-21T14:21:00+01:00",
-      "category": "Politik",
-      "score": 64.56
+      "id": "deutsche-welle-ff37bb46cce27777",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
+      "link": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828?maca=de-rss-de-all-1119-rdf",
+      "summary": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
+      "image": null,
+      "published": "2026-12-21T20:20:00+00:00",
+      "category": "Wissenschaft",
+      "score": 62.06
     },
     {
-      "id": "handelsblatt-8d87fbe4704be9a4",
+      "id": "handelsblatt-060ff8d8d02f5e54",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Geldanlage: Vier bis acht Prozent Rendite und ein „Notfallkoffer“: So funktionieren die Strategien der Superreichen",
-      "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-wie-superreiche-ihr-vermoegen-sicher-durch-krisen-bringen/100217036.html",
-      "summary": "Finanzprofis erklären, wie sie große Vermögen sicher durch jede Krise steuern, womit sich unnötige Steuern vermeiden lassen – und was Privatanleger von ihnen lernen können.",
-      "image": "https://images.handelsblatt.com/9hz9vqUWajqc/cover/900/506/0/0/0/0/0.5/0.5/we.jpg",
-      "published": "2026-12-21T14:15:00+00:00",
+      "title": "Digitalisierung: Bericht: Emiratische Firma plant Rechenzentrum in Berlin",
+      "link": "https://www.handelsblatt.com/technik/it-internet/digitalisierung-bericht-emiratische-firma-plant-rechenzentrum-in-berlin/100279445.html",
+      "summary": "Ein Grundstück für 310 Millionen Euro, eine mögliche Leistung von 500 Megawatt: Khazna aus den Vereinigten Arabischen Emiraten will in Berlin laut „Handelsblatt“ ein Rechenzentrum bauen.",
+      "image": "https://images.handelsblatt.com/XEGRWcZSM5V2/cover/900/506/0/0/107/106/0.5/0.5/hochleistungsrechner.jpg",
+      "published": "2026-12-21T14:19:14+00:00",
       "category": "Wirtschaft",
-      "score": 64.31
-    },
-    {
-      "id": "handelsblatt-47363938cd56bece",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Israel: Netanjahu: Eisenkot soll Plan zum Angriff auf den Iran gestoppt haben",
-      "link": "https://www.handelsblatt.com/politik/international/netanjahu-eisenkot-soll-plan-zum-angriff-auf-den-iran-gestoppt-haben/100279509.html",
-      "summary": "Gemeinsam mit den USA habe Israel einen Militärschlag gegen die Iran vorbereitet, sagt der Ex-Ministerpräsident Netanjahu. Seinem Nachfolger wirft er vor, den Plan verworfen zu haben.",
-      "image": "https://images.handelsblatt.com/eV0UaNtQeptG/cover/900/506/0/0/127/186/0.5/0.5/benjamin-netanjahu.jpg",
-      "published": "2026-12-21T14:14:53+00:00",
-      "category": "Politik",
-      "score": 64.31
+      "score": 60.05,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "golem",
+            "title": "Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen",
+            "link": "https://www.golem.de/news/khazna-emiratisches-unternehmen-will-ki-rechenzentrum-bei-berlin-bauen-2612-216611.html"
+          }
+        ]
+      }
     },
     {
       "id": "netzpolitik-808ba1802b639607",
@@ -219,43 +248,19 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago0889605672h-scaled-e1797872922547.jpg",
       "published": "2026-12-21T17:34:06+00:00",
       "category": "Politik",
-      "score": 64.08
+      "score": 59.76
     },
     {
-      "id": "spiegel-db16dc630d29527f",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Monarchie in Polen: Wahlkönig in der Adelsrepublik",
-      "link": "https://www.spiegel.de/geschichte/monarchie-in-polen-wahlkoenig-in-der-adelsrepublik-a-274770d9-3459-472a-b9a5-3908bfd78a60#ref=rss",
-      "summary": "Schon im 16. Jahrhundert versuchte sich das einstige Riesenreich Polen-Litauen an einer Republik. Erstaunliche 200 Jahre lang ging das gut. Bis die Nachbarmächte das Wahlkönigtum zermalmten.",
-      "image": "https://cdn.prod.www.spiegel.de/images/74448816-c082-4200-82f2-10ada54c9922_w1200_r1.778_fpx32.01_fpy52.99.jpg",
-      "published": "2026-12-21T13:34:00+01:00",
-      "category": "Politik",
-      "score": 63.91
-    },
-    {
-      "id": "handelsblatt-f5f6e1af427f2613",
+      "id": "handelsblatt-99c309f01c6d0ac8",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "FIRE: „Wer finanziell unabhängig wird, gerät oft in eine Existenzkrise“",
-      "link": "https://www.handelsblatt.com/finanzen/vorsorge/fire-bewegung-wer-frugal-lebt-und-bewusst-konsumiert-kauft-sich-freiheit/100149007.html",
-      "summary": "US-Autorin Vicki Robin gilt als geistige Vordenkerin der FIRE-Bewegung. Wie es ihr gelang, schon früh finanziell unabhängig zu werden – und warum sie die Frugalisten-Szene heute kritisch sieht.",
-      "image": "https://images.handelsblatt.com/AX-ptWd48RVC/cover/900/506/0/0/174/0/0.5/0.5/archiv-illustration-eine-frau-liest-am-20082011-in-einer-haengematte-am-bodensee-in-lindau-sch.jpg",
-      "published": "2026-12-21T14:20:00+00:00",
-      "category": "Technologie",
-      "score": 61.38
-    },
-    {
-      "id": "heise-f366379073c3be76",
-      "source": "heise",
-      "sourceWeight": 0.9,
-      "title": "EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung",
-      "link": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "summary": "Vor dem Start der Wallet-App d-you wachsen die Zweifel an den kryptografischen Verfahren. Nun erklärt der Bund, wann er auf Alternativen umsteigen will.",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/8/5/dyou-350ee8890fbdbdc5.jpeg",
-      "published": "2026-12-21T17:07:00+01:00",
-      "category": "Politik",
-      "score": 57.87
+      "title": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
+      "link": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
+      "summary": "Die Nasa will die Starship-Rakete nutzen, um Astronauten auf den Mond zu befördern, SpaceX hofft sogar auf den Mars. Ein erneuter Testflug zeigt nun erste Erfolge.",
+      "image": "https://images.handelsblatt.com/gWXkCXNBrSyh/cover/900/506/58/0/189/57/0.5/0.5/neuer-starship-testflug.jpg",
+      "published": "2026-12-21T22:21:26+00:00",
+      "category": "Wirtschaft",
+      "score": 58.75
     }
   ]
 }
