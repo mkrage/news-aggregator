@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-22T16:59:58.726541+00:00",
+  "generatedAt": "2026-12-22T21:43:03.770813+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "deutschlandfunk-ebe23e264b88acc1",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Verteidigung gegen Russland - Ukraine erwartet Flugabwehr-Munition aus den USA und erhält Geld von der EU",
+      "link": "https://www.deutschlandfunk.de/ukraine-erwartet-flugabwehr-munition-aus-den-usa-und-erhaelt-geld-von-der-eu-100.html",
+      "summary": "Die Ukraine erwartet in Kürze von den USA eine neue Lieferung wichtiger Munition für die Flugabwehr. Das teilte der ⁠ukrainische Präsident Selenskyj nach einem Telefonat mit US-Präsident Trump mit. Zuletzt hatte die US-Regierung Flugabwehrmunition zurückgehalten.",
+      "image": "https://bilder.deutschlandfunk.de/3f/0f/f1/f9/3f0ff1f9-bf18-4272-8bca-5c3a150b1b10/selenskyj-ukraine-praesident-104-1920x1920.jpg",
+      "published": "2026-12-22T21:59:40+01:00",
+      "category": "Politik",
+      "score": 85.4,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Selenskyj erwartet nach Telefonat mit Trump Luftabwehr-Munition",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-erwartet-nach-telefonat-mit-trump-luftabwehr-munition/27982126.html"
+          }
+        ]
+      }
+    },
     {
       "id": "tagesschau-92d14b99dae78b53",
       "source": "tagesschau",
@@ -12,15 +34,10 @@
       "image": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1920",
       "published": "2026-12-22T12:47:00+01:00",
       "category": "Politik",
-      "score": 90.71,
+      "score": 84.65,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
-          {
-            "source": "spiegel",
-            "title": "Israel-Gaza-Krieg: Wie die Hamas ihre Macht wieder gefestigt hat",
-            "link": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss"
-          },
           {
             "source": "handelsblatt",
             "title": "+++ Nahost-Konflikt +++: Israelischer Premier trifft zu Gespräch mit Trump in Florida ein",
@@ -39,7 +56,7 @@
       "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABop2TKyk/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920",
       "published": "2026-12-22T09:59:05+01:00",
       "category": "Politik",
-      "score": 86.68,
+      "score": 82.75,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -52,6 +69,18 @@
       }
     },
     {
+      "id": "spiegel-686403d485c564ed",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel-Gaza-Krieg: Wie die Hamas ihre Macht wieder gefestigt hat",
+      "link": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss",
+      "summary": "Rund 50 Millionen Dollar soll die Hamas im Monat einnehmen, sie zahlt wieder Gehälter und rekrutiert Kämpfer. Ausgerechnet Benjamin Netanyahu hat ihr dabei geholfen. Sein Nachfolger Gadi Eisenkot steht vor der Frage: Krieg oder Diplomatie?",
+      "image": "https://cdn.prod.www.spiegel.de/images/2650ee35-5c45-417a-b67f-5183809862f6_w1200_r1.778_fpx29.99_fpy55.jpg",
+      "published": "2026-12-22T15:55:00+01:00",
+      "category": "Politik",
+      "score": 80.33
+    },
+    {
       "id": "deutschlandfunk-9a655f5ed4debfdf",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
@@ -59,77 +88,79 @@
       "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-zu-treffen-mit-trump-in-florida-eingetroffen-100.html",
       "summary": "Israels neuer Ministerpräsident Eisenkot ist zu seinem ersten Treffen mit US-Präsident Trump in den Vereinigten Staaten eingetroffen.",
       "image": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
-      "published": "2026-12-22T17:39:44+01:00",
+      "published": "2026-12-22T21:59:40+01:00",
       "category": "Politik",
-      "score": 77.72
+      "score": 77.4
     },
     {
-      "id": "deutschlandfunk-b8b42a4338823e29",
+      "id": "deutschlandfunk-e9302f26a297000d",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "\"Trump Accounts\" - Millionen Kinder in den USA erhalten je zwei SpaceX-Aktien",
-      "link": "https://www.deutschlandfunk.de/millionen-kinder-in-den-usa-erhalten-je-zwei-spacex-aktien-102.html",
-      "summary": "Das US-Raumfahrtunternehmen SpaceX und sein Gründer Musk haben Millionen Aktien an amerikanische Kinder verschenkt.",
-      "image": "https://bilder.deutschlandfunk.de/ad/30/0f/93/ad300f93-02af-42b7-aeb5-2d6086e7c680/musk-trump-114-1920x1920.jpg",
-      "published": "2026-12-22T17:39:44+01:00",
-      "category": "Wirtschaft",
-      "score": 77.72,
+      "title": "Ukrainekrieg - Russland attackiert Saporischschja und Kiew",
+      "link": "https://www.deutschlandfunk.de/russland-attackiert-saporischschja-und-kiew-100.html",
+      "summary": "Russland hat am Abend wieder die Ukraine aus der Luft angegriffen.",
+      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+      "published": "2026-12-22T21:59:40+01:00",
+      "category": "Politik",
+      "score": 77.4
+    },
+    {
+      "id": "spiegel-690e1fd76568816f",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg: Wolodymyr Selenskyj meldet Volltreffer mit heimisch produzierter Rakete FP-7",
+      "link": "https://www.spiegel.de/wissenschaft/technik/ukraine-krieg-wolodymyr-selenskyj-meldet-volltreffer-mit-heimisch-produzierter-rakete-fp-7-a-e40f19e3-9199-471f-860e-eeab569fb175#ref=rss",
+      "summary": "Die Ukraine will erstmals erfolgreich eine selbst entwickelte ballistische Rakete eingesetzt haben, gegen eine russische Stellung im Süden des Landes. Ein Experte hält die Erfolgsmeldung für bedeutsam.",
+      "image": "https://cdn.prod.www.spiegel.de/images/a40eac91-ce7f-46b3-a8ab-4fc84973ceb1_w1200_r1.778_fpx47.23_fpy45.jpg",
+      "published": "2026-12-22T20:24:00+01:00",
+      "category": "Politik",
+      "score": 76.07
+    },
+    {
+      "id": "tagesschau-8da7864a855dd5f2",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
+      "summary": "Drei Menschen in China haben sich mit MERS infiziert - ein Erreger aus der Familie der Coronaviren, der vor allem auf der Arabischen Halbinsel bekannt ist. Unklar ist, wo sie sich angesteckt haben. Gibt es Anlass zur Sorge auch in Europa? Von J. Budde. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/0b261943-5f83-44bb-8e5f-9765981f2f4c/AAABop5rwT0/AAABnSSvrFg/16x9-big/krankenwagen-peking-100.jpg?width=1920",
+      "published": "2026-12-22T19:40:59+01:00",
+      "category": "Nachrichten",
+      "score": 73.47,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "spiegel",
-            "title": "Elon Musk: Milliardär spendet SpaceX-Aktien für Kinder - Eltern bleiben skeptisch",
-            "link": "https://www.spiegel.de/wirtschaft/unternehmen/elon-musk-milliardenspende-in-spacex-aktien-fuer-us-kinderkonten-a-f1e5a35d-8dcb-4c23-8818-135687a78bc3#ref=rss"
+            "title": "News des Tages: Friedrich Merz, AfD, Akademiker, Gehalt, Mers-Fälle in China",
+            "link": "https://www.spiegel.de/politik/deutschland/news-des-tages-friedrich-merz-afd-akademiker-gehalt-mers-faelle-in-china-a-7c393168-63c8-42cf-b523-442c670847a9#ref=rss"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-fc708c81980678db",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Telefonat mit Trump - Selenskyj rechnet mit US-Lieferung von Luftabwehr-Munition",
-      "link": "https://www.deutschlandfunk.de/selenskyj-rechnet-mit-us-lieferung-von-luftabwehr-munition-100.html",
-      "summary": "Der ⁠ukrainische Präsident Selenskyj erwartet nach einem Telefonat mit US-Präsident Trump in Kürze eine neue Lieferung wichtiger Munition für die Flugabwehr.",
-      "image": "https://bilder.deutschlandfunk.de/NO/VA/_d/fb/NOVA_dfb06995252110804d11aadd7cc48314/craft-13492380-asset-100-1920x1920.jpg",
-      "published": "2026-12-22T17:39:44+01:00",
-      "category": "Politik",
-      "score": 77.72,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Selenskyj erwartet nach Telefonat mit Trump Luftabwehr-Munition",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-erwartet-nach-telefonat-mit-trump-luftabwehr-munition/27982126.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-dc8b48cd68c9819b",
+      "id": "spiegel-f4241ce49150ffaa",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Mers: China meldet neue Fälle – Experten sehen keine akute Pandemiegefahr",
-      "link": "https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss",
-      "summary": "Ein Coronavirus, das überwiegend in Nahost vorkam, taucht in China auf: Die Volksrepublik meldet drei Infektionen mit dem Mers-Erreger. So schätzen Wissenschaftler die Lage ein.",
-      "image": "https://cdn.prod.www.spiegel.de/images/b30721cb-c841-4090-b4fb-7e5320eeab16_w1200_r1.778_fpx55_fpy42.jpg",
-      "published": "2026-12-22T13:50:00+01:00",
-      "category": "Wissenschaft",
-      "score": 71.53
+      "title": "Ukraine: Weihnachtsbaum unter Drohnennetz gegen Angriffe aus Russland",
+      "link": "https://www.spiegel.de/ausland/ukraine-weihnachtsbaum-unter-drohnennetz-gegen-angriffe-aus-russland-a-26cb6689-2758-4d95-acfa-9affe1c962cf#ref=rss",
+      "summary": "Anfang Dezember schlägt eine Drohne neben einem Weihnachtsbaum in Saporischschja ein und verletzt fünf Menschen. Jetzt soll ein Netz Besucher schützen. Alle hoffen über die Feiertage auf einen Moment der Ruhe.",
+      "image": "https://cdn.prod.www.spiegel.de/images/3dd08648-0d18-4a1a-a79e-b2e55b768d58_w1200_r1.778_fpx55_fpy51.jpg",
+      "published": "2026-12-22T20:25:00+01:00",
+      "category": "Politik",
+      "score": 68.08
     },
     {
-      "id": "spiegel-ddc8b5bb521db947",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Brasilien – Flávio Bolsonaro: Büro des Präsidentschaftskandidaten durchsucht",
-      "link": "https://www.spiegel.de/ausland/brasilien-flavio-bolsonaro-buero-des-praesidentschaftskandidaten-durchsucht-a-d4a2f3b6-a6d6-4e04-a7de-1238f70900e5#ref=rss",
-      "summary": "Die brasilianische Justiz geht wegen eines Korruptions- und Geldwäscheverdachts gegen Flávio Bolsonaro vor. Der Verlierer der Präsidentschaftswahl, inzwischen in die USA geflohen, soll Teil eines ganzen Systems sein.",
-      "image": "https://cdn.prod.www.spiegel.de/images/ac6b0ad3-1d25-4f3e-a7dc-522cdb8ad5fc_w1200_r1.778_fpx52_fpy42.jpg",
-      "published": "2026-12-22T17:32:00+01:00",
+      "id": "handelsblatt-5f856a553d96fd23",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Trump und Washington: Trump will Gelände des Weißen Hauses erweitern",
+      "link": "https://www.handelsblatt.com/politik/international/trump-und-washington-trump-will-gelaende-des-weissen-hauses-erweitern/100279818.html",
+      "summary": "Ein Ballsaal, ein riesiger Triumphbogen: Trump hat viele Pläne für Washington. Ein weiterer kommt dazu - samt Protest.",
+      "image": "https://images.handelsblatt.com/563ipvbzDVAI/cover/900/506/0/0/107/106/0.5/0.5/amerikanisches-rotes-kreuz-hauptquartier-in-washington.jpg",
+      "published": "2026-12-22T19:25:56+00:00",
       "category": "Politik",
-      "score": 69.61
+      "score": 67.1
     },
     {
       "id": "handelsblatt-ef0f8f272c7be259",
@@ -141,19 +172,7 @@
       "image": "https://images.handelsblatt.com/JVfsRnlAqQjk/cover/900/506/0/0/56/55/0.5/0.5/un-sucht-uebergangsloesung-fuer-guterres-nachfolge.jpg",
       "published": "2026-12-22T16:21:56+00:00",
       "category": "Wirtschaft",
-      "score": 68.47
-    },
-    {
-      "id": "handelsblatt-5c5a417dc70b568d",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Today: USA wollen Export von KI-Chips nach China verbieten – was das für Europa heißt",
-      "link": "https://www.handelsblatt.com/audio/today/today-usa-beschraenken-chip-exporte-was-das-fuer-europa-heisst/100279800.html",
-      "summary": "Wer bei Washingtons Vorhaben nicht mitzieht, riskiert Handelssperren. Chip-Experte Martin Geißler erklärt, welche Folgen das für ASML, Zeiss und Trumpf hat.",
-      "image": "https://images.handelsblatt.com/83h4TdnCCt9h/cover/900/506/0/0/656/657/0.5/0.5/today-podcast-teaser-2025.jpg",
-      "published": "2026-12-22T16:16:46+00:00",
-      "category": "Politik",
-      "score": 68.4
+      "score": 64.54
     },
     {
       "id": "netzpolitik-138dd13776422dbf",
@@ -165,7 +184,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago-demo-freiheit-statt-angst-2008-scaled-e1797946353812.jpg",
       "published": "2026-12-22T14:19:22+00:00",
       "category": "Politik",
-      "score": 63.77
+      "score": 59.84
     },
     {
       "id": "deutsche-welle-8327e6d2489e1ad1",
@@ -177,7 +196,7 @@
       "image": null,
       "published": "2026-12-22T13:31:00+00:00",
       "category": "Technologie",
-      "score": 63.1
+      "score": 59.17
     },
     {
       "id": "golem-fa9062a189f92851",
@@ -189,7 +208,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216644&amp;page=1&amp;ts=1797934322",
       "published": "2026-12-22T11:12:02+01:00",
       "category": "Politik",
-      "score": 62.33
+      "score": 58.4
     },
     {
       "id": "heise-36802ef3f913d227",
@@ -201,7 +220,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/8/0/shutterstock_1017657610-d6b29ea9bb494593.jpeg",
       "published": "2026-12-22T07:24:00+01:00",
       "category": "Technologie",
-      "score": 61.6,
+      "score": 57.67,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -212,30 +231,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "golem-5cd8b742a742d7f3",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt",
-      "link": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-      "summary": "Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit übermäßigem Datenschutz erschweren. ( Bundesbeauftragter für Datenschutz und I , Soziales Netz )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216674&amp;page=1&amp;ts=1797958561",
-      "published": "2026-12-22T17:56:01+01:00",
-      "category": "Politik",
-      "score": 59.94
-    },
-    {
-      "id": "deutsche-welle-8603351ee498fff0",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "1. FC Magdeburg: Aufstiegsträume und Protest gegen die AfD",
-      "link": "https://www.dw.com/de/1-fc-magdeburg-aufstiegsträume-und-protest-gegen-die-afd/a-80277862?maca=de-rss-de-all-1119-rdf",
-      "summary": "Beim Zweitligaspiel gegen Bochum zeigen Magdeburger Fans Protestbanner gegen die Haushaltssperre der AfD-Landesregierung. Ihr Fanprojekt ist seit fast 20 Jahren aktiv - und bangt jetzt um seine Förderung.",
-      "image": "https://static.dw.com/image/80269366_6.jpg",
-      "published": "2026-12-22T14:45:00+00:00",
-      "category": "Politik",
-      "score": 59.13
     }
   ]
 }
