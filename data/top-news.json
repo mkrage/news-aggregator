@@ -1,189 +1,67 @@
 {
-  "generatedAt": "2026-12-22T09:14:20.445419+00:00",
+  "generatedAt": "2026-12-22T16:16:47.008201+00:00",
   "count": 15,
   "articles": [
     {
-      "id": "tagesschau-ec209d075a876cdc",
+      "id": "tagesschau-92d14b99dae78b53",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-      "summary": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABopu9hRM/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920",
-      "published": "2026-12-22T09:59:05+01:00",
+      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+      "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+      "summary": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1920",
+      "published": "2026-12-22T12:47:00+01:00",
       "category": "Politik",
-      "score": 86.79,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Iran-Krieg: US-Kongress zieht Grenze bei Wetten auf Kriege und Todesfälle",
-            "link": "https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-5ef80c8b81c53d90",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot spricht mit Trump über Iran-Krieg",
-      "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
-      "summary": "Israels neuer Ministerpräsident Eisenkot trifft heute erstmals persönlich mit US-Präsident Trump zusammen.",
-      "image": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
-      "published": "2026-12-22T10:02:05+01:00",
-      "category": "Politik",
-      "score": 85.83
-    },
-    {
-      "id": "handelsblatt-8134a4158f30d241",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Kennenlernen in Florida: Trump trifft erstmals Eisenkot - darum dürfte es gehen",
-      "link": "https://www.handelsblatt.com/politik/international/kennenlernen-in-florida-trump-trifft-erstmals-eisenkot-darum-duerfte-es-gehen/100279623.html",
-      "summary": "Iran, Gazastreifen, Libanon: Beim ersten Treffen mit Trump warten auf Israels neuen Ministerpräsidenten eine ganze Reihe heikler Fragen.",
-      "image": "https://images.handelsblatt.com/mcZOcYOh7k4N/cover/900/506/0/0/146/145/0.5/0.5/us-praesident-trump.jpg",
-      "published": "2026-12-22T04:06:23+00:00",
-      "category": "Politik",
-      "score": 80.72
-    },
-    {
-      "id": "tagesschau-5f6beb15b0d1658b",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-      "summary": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/0baaa4be-255b-4223-8988-a57e5c260535/AAABopsVHnI/AAABnSSvrFg/16x9-big/containerschiff-180.jpg?width=1920",
-      "published": "2026-12-22T07:42:13+01:00",
-      "category": "Wirtschaft",
-      "score": 78.83,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Handel - US-Kongress verschärft Gesetze zu Chiplieferungen nach China - Kritik aus der EU",
-            "link": "https://www.deutschlandfunk.de/us-kongress-verschaerft-gesetze-zu-chiplieferungen-nach-china-kritik-aus-der-eu-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Nvidia: US-Kongress verschärft Exportregeln für KI-Chips nach Skandal",
-            "link": "https://www.spiegel.de/ausland/nvidia-skandal-us-kongress-erschwert-export-von-ki-chips-a-4487fde0-0c87-487d-8216-b1d5c2712e80#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
-            "link": "https://www.handelsblatt.com/technik/it-internet/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279596.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-5a2145bf1ae1b500",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
-      "summary": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/e72850f1-6d14-400f-8158-6fe44067c4c9/AAABopyQ18U/AAABnSSvrFg/16x9-big/cdu-merz-134.jpg?width=1920",
-      "published": "2026-12-22T08:45:21+01:00",
-      "category": "Nachrichten",
-      "score": 75.87,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Bundesratsbeschluss - Bundeskanzler Merz lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren ab",
-            "link": "https://www.deutschlandfunk.de/bundeskanzler-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbotsverfahren-ab-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Friedrich Merz: CDU-Kanzler lehnt Bund-Länder-Arbeitsgruppe zu AfD-Verbot ab",
-            "link": "https://www.spiegel.de/politik/friedrich-merz-lehnt-bund-laender-arbeitsgruppe-zu-afd-verbot-ab-a-2ac380b7-30a9-4317-a7fc-617be3895eca#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "AfD: Merz erteilt Bund-Länder-Arbeitsgruppe zur AfD eine Absage",
-            "link": "https://www.handelsblatt.com/politik/deutschland/afd-merz-erteilt-bund-laender-arbeitsgruppe-zur-afd-eine-absage/100279612.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "handelsblatt-0298d210884c8e76",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Schwere chronische Erkrankung: ME/CFS nach Corona: Die 16-jährige Marlene hat neue Hoffnung",
-      "link": "https://www.handelsblatt.com/technik/forschung-innovation/schwere-chronische-erkrankung-me-cfs-nach-corona-die-16-jaehrige-marlene-hat-neue-hoffnung/100279639.html",
-      "summary": "Vor sieben Jahren breitete sich das Coronavirus von Wuhan in die Welt aus, es folgte die Pandemie. Der Alltag ist zurück - doch viele leiden noch an ME/CFS, wie Marlene. Hoffnung hat sie trotzdem.",
-      "image": "https://images.handelsblatt.com/3Cu-MjyL27Ax/cover/900/506/0/0/107/106/0.5/0.5/long-covid-patientin-marlene.jpg",
-      "published": "2026-12-22T07:11:33+00:00",
-      "category": "Wirtschaft",
-      "score": 75.29
-    },
-    {
-      "id": "tagesschau-4a06fd03c548fd80",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
-      "summary": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos .[ mehr ]",
-      "image": "https://images.tagesschau.de/image/def84973-73e1-4be7-a3ef-db4d9ed5b407/AAABops6JmU/AAABnSSvrFg/16x9-big/serbien-russland-100.jpg?width=1920",
-      "published": "2026-12-22T02:22:36+01:00",
-      "category": "Politik",
-      "score": 75.2,
+      "score": 91.31,
       "coverage": {
         "sourceCount": 3,
         "others": [
           {
-            "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Russland bietet Serbien nach Explosion in Munitionsfabrik Katastrophenhilfe an",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-bietet-serbien-nach-explosion-katastrophenhilfe-an/27982126.html"
+            "source": "spiegel",
+            "title": "Israel-Gaza-Krieg: Wie die Hamas ihre Macht wieder gefestigt hat",
+            "link": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss"
           },
           {
-            "source": "deutsche-welle",
-            "title": "Serbien: Steckt Russlands Militärgeheimdienst hinter der Explosion?",
-            "link": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
+            "source": "handelsblatt",
+            "title": "+++ Nahost-Konflikt +++: Israelischer Premier trifft zu Gespräch mit Trump in Florida ein",
+            "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israelischer-premier-trifft-zu-gespraech-mit-trump-in-florida-ein/100136895.html"
           }
         ]
       }
     },
     {
-      "id": "spiegel-c5c1538db9c44970",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "News: Gadi Eisenkot, Donald Trump, Catherine Pollard, Uno, Peta, Frank Zander",
-      "link": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss",
-      "summary": "Israels neuer Premier reist zum Antrittsbesuch in die USA. Die Uno bekommt eine kommissarische Leitung. Und Tierschützer kritisieren Frank Zanders Weihnachtsessen für Obdachlose. Das ist die Lage am Dienstagmorgen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/dd17189a-707c-4b57-af32-bf59855d3d25_w1200_r1.778_fpx28.09_fpy49.93.png",
-      "published": "2026-12-22T05:40:00+01:00",
-      "category": "Politik",
-      "score": 74.19
-    },
-    {
-      "id": "deutschlandfunk-941fe2b0d1ab83f2",
+      "id": "deutschlandfunk-091c10573b56f251",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Nach Regierungsübernahme - Sternsinger kommen nicht in Staatskanzlei von AfD-Landesregierung in Sachsen-Anhalt",
-      "link": "https://www.deutschlandfunk.de/sternsinger-kommen-nicht-in-staatskanzlei-von-afd-landesregierung-in-sachsen-anhalt-100.html",
-      "summary": "Die Sternsinger verzichten im kommenden Jahr darauf, den Segen in die Staatskanzlei der AfD-Landesregierung in Magdeburg zu bringen.",
-      "image": "https://bilder.deutschlandfunk.de/95/29/9d/46/95299d46-06a5-4628-ab3a-2314e1e1abd9/aussendung-sternsinger-100-1920x1920.jpg",
-      "published": "2026-12-22T10:02:05+01:00",
+      "title": "Nahost - Israelische Einsatzkräfte räumen Siedler-Außenposten im Westjordanland",
+      "link": "https://www.deutschlandfunk.de/israelische-einsatzkraefte-raeumen-siedler-aussenposten-im-westjordanland-108.html",
+      "summary": "Im Westjordanland haben israelische Einsatzkräfte einen Außenposten von israelischen Siedlern geräumt.",
+      "image": "https://bilder.deutschlandfunk.de/2a/09/e4/9a/2a09e49a-1e94-4b18-9230-686d0f167a3a/westjordanland-israel-siedler-posten-raeumung-100-1920x1920.jpg",
+      "published": "2026-12-22T17:11:20+01:00",
       "category": "Politik",
-      "score": 69.83,
+      "score": 77.92,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "spiegel",
-            "title": "Sachsen-Anhalt: AfD-Politiker Ulrich Siegmund bekommt keinen Besuch von den Sternsingern",
-            "link": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-ulrich-siegmund-bekommt-keinen-besuch-von-den-sternsingern-a-b223ddad-17d3-4910-b2e5-1715aa0b1d0e#ref=rss"
+            "title": "Westjordanland: Israel räumt Siedler-Außenposten",
+            "link": "https://www.spiegel.de/ausland/westjordanland-israel-raeumt-siedler-aussenposten-a-85f1307f-d9d8-444b-a7f1-1034ded4e7a7#ref=rss"
           }
         ]
       }
+    },
+    {
+      "id": "deutschlandfunk-9a655f5ed4debfdf",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot zu Treffen mit Trump in Florida eingetroffen",
+      "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-zu-treffen-mit-trump-in-florida-eingetroffen-100.html",
+      "summary": "Israels neuer Ministerpräsident Eisenkot ist zu seinem ersten Treffen mit US-Präsident Trump in den Vereinigten Staaten eingetroffen.",
+      "image": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
+      "published": "2026-12-22T17:11:20+01:00",
+      "category": "Politik",
+      "score": 77.92
     },
     {
       "id": "deutschlandfunk-b8b42a4338823e29",
@@ -193,69 +71,166 @@
       "link": "https://www.deutschlandfunk.de/millionen-kinder-in-den-usa-erhalten-je-zwei-spacex-aktien-102.html",
       "summary": "Das US-Raumfahrtunternehmen SpaceX und sein Gründer Musk haben Millionen Aktien an amerikanische Kinder verschenkt.",
       "image": "https://bilder.deutschlandfunk.de/ad/30/0f/93/ad300f93-02af-42b7-aeb5-2d6086e7c680/musk-trump-114-1920x1920.jpg",
-      "published": "2026-12-22T10:02:05+01:00",
+      "published": "2026-12-22T17:11:20+01:00",
       "category": "Wirtschaft",
-      "score": 69.83
+      "score": 77.92,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Elon Musk: Milliardär spendet SpaceX-Aktien für Kinder - Eltern bleiben skeptisch",
+            "link": "https://www.spiegel.de/wirtschaft/unternehmen/elon-musk-milliardenspende-in-spacex-aktien-fuer-us-kinderkonten-a-f1e5a35d-8dcb-4c23-8818-135687a78bc3#ref=rss"
+          }
+        ]
+      }
     },
     {
-      "id": "spiegel-eacf15e5043e65cb",
+      "id": "tagesschau-ec209d075a876cdc",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+      "summary": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABop2TKyk/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920",
+      "published": "2026-12-22T09:59:05+01:00",
+      "category": "Politik",
+      "score": 72.92
+    },
+    {
+      "id": "tagesschau-0b2e5f1c76a922a5",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "summary": "Monatelang haben die Staaten im UN-Sicherheitsrat versucht, sich auf einen neuen Generalsekretär zu einigen. Nun gibt es eine Übergangslösung. Die langjährige UN-Diplomatin Pollard soll das Amt ab Januar für zwei Monate übernehmen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/acd3c38e-55c6-45a5-b3b0-a82cd8f1bae5/AAABopp-fPc/AAABnSSvrFg/16x9-big/catherine-pollard-100.jpg?width=1920",
+      "published": "2026-12-21T22:55:27+01:00",
+      "category": "Nachrichten",
+      "score": 72.6,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Vereinte Nationen - Warum die UNO mit Catherine Pollard eine Übergangs-Generalsekretärin bekommt",
+            "link": "https://www.deutschlandfunk.de/warum-die-uno-mit-catherine-pollard-eine-uebergangs-generalsekretaerin-bekommt-100.html"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Catherine Pollard: Eine Südamerikanerin soll die Vereinten Nationen stabilisieren",
+            "link": "https://www.handelsblatt.com/politik/international/catherine-pollard-suedamerikanerin-soll-vereinte-nationen-stabilisieren/100279666.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-dc8b48cd68c9819b",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Ukraine: Kyjiws Truppen gaukeln Russlands Drohnen vor, plötzlich über Lima zu sein",
-      "link": "https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss",
-      "summary": "Mit GPS-Störern versucht die Ukraine, Luftangriffe aus Russland abzuwehren – mit einigem Erfolg. Allerdings verfahren sich in Kyjiw jetzt öfter die Taxis.",
-      "image": "https://cdn.prod.www.spiegel.de/images/55cebfaf-774f-4ca2-b57b-e1903c65548d_w1200_r1.778_fpx51.33_fpy55.jpg",
-      "published": "2026-12-22T09:18:00+01:00",
-      "category": "Politik",
-      "score": 69.22
+      "title": "Mers: China meldet neue Fälle – Experten sehen keine akute Pandemiegefahr",
+      "link": "https://www.spiegel.de/wissenschaft/mers-china-meldet-neue-faelle-experten-sehen-keine-akute-pandemiegefahr-a-99f551c1-3e50-4557-92db-df44644c067f#ref=rss",
+      "summary": "Ein Coronavirus, das überwiegend in Nahost vorkam, taucht in China auf: Die Volksrepublik meldet drei Infektionen mit dem Mers-Erreger. So schätzen Wissenschaftler die Lage ein.",
+      "image": "https://cdn.prod.www.spiegel.de/images/b30721cb-c841-4090-b4fb-7e5320eeab16_w1200_r1.778_fpx55_fpy42.jpg",
+      "published": "2026-12-22T13:50:00+01:00",
+      "category": "Wissenschaft",
+      "score": 72.13
     },
     {
-      "id": "spiegel-36962183bfc9fecd",
+      "id": "spiegel-bfc66fc0eadea3ca",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Thorsten Frei: Unionsfraktionschef bereut Zustimmung zu »Rente mit 63«",
-      "link": "https://www.spiegel.de/politik/deutschland/thorsten-frei-unionsfraktionschef-bereut-zustimmung-zu-rente-mit-63-a-00248018-1f79-404d-abda-81f095a28804#ref=rss",
-      "summary": "Die abschlagsfreie Rente nach 45 Beitragsjahren ist bereits 2014 vom Bundestag verabschiedet worden. Zwölf Jahre später blickt Thorsten Frei mit Reue auf seine damalige Zustimmung – wegen der Lasten für jüngere Generationen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/2dded001-90a7-4731-875e-0b7ebb6051a8_w1200_r1.778_fpx43_fpy38.jpg",
-      "published": "2026-12-22T06:47:00+01:00",
+      "title": "AfD in Sachsen-Anhalt: Warum Migranten in Magdeburg streiken",
+      "link": "https://www.spiegel.de/panorama/gesellschaft/afd-in-sachsen-anhalt-warum-migranten-in-magdeburg-vor-der-partei-streiken-a-2dd1f382-6c6e-4dff-a478-e466063513a2#ref=rss",
+      "summary": "Dilek Toy organisiert kurz vor den Landtagswahlen in Magdeburg einen Streik von Migranten, um vor einer AfD-Regierung in Sachsen-Anhalt zu warnen. Hier berichtet sie, was dann geschah.",
+      "image": "https://cdn.prod.www.spiegel.de/images/b41eba14-0581-4364-9574-8017dbc34216_w1200_r1.778_fpx50_fpy48.42.jpg",
+      "published": "2026-12-22T16:51:00+01:00",
       "category": "Politik",
-      "score": 67.12
+      "score": 69.64
     },
     {
-      "id": "handelsblatt-b101d9c4c6dea025",
+      "id": "spiegel-7bb1e933166e5f91",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukraine – Wolodymyr Selenskyj: Andrij Janewskyj ersetzt Walerij Saluschnyj als Botschafter in London",
+      "link": "https://www.spiegel.de/ausland/ukraine-wolodymyr-selenskyj-andrij-janewskyj-ersetzt-walerij-saluschnyj-als-botschafter-in-london-a-10187130-dfa7-4f41-8498-a68e5fb32f3f#ref=rss",
+      "summary": "Andrij Janewskyj wird es: Nach dem überraschenden Rücktritt von Walerij Saluschnyj hat Kyjiw einen neuen Botschafter in London gefunden. Präsident Selenskyj zeigt sich verwundert über Saluschnyjs Vorgehen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/4f3155a0-c8b2-4a13-ba7f-614d60765f64_w1200_r1.778_fpx51_fpy29.jpg",
+      "published": "2026-12-22T16:12:00+01:00",
+      "category": "Politik",
+      "score": 69.1
+    },
+    {
+      "id": "handelsblatt-cc3b7b32d50adce3",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Personalberatung: Diese sechs Headhunter vermitteln Deutschlands Topmanager",
-      "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-wie-diese-sechs-headhunter-deutschlands-chefposten-vergeben/100256456.html",
-      "summary": "Krise und KI treffen die Branche der Headhunter hart. Doch diese sechs Personalberater platzieren weiter Vorstände und Aufsichtsräte. Wer sind sie, wie ticken sie, für wen arbeiten sie?",
-      "image": "https://images.handelsblatt.com/7em8wLb15Ojv/cover/900/506/0/0/563/562/0.5/0.5/http-i95.photobucket.com-albums-l124-jcrosemann-dancingsilhouetteszpsc930841f.jpg.jpg",
-      "published": "2026-12-22T08:31:00+00:00",
+      "title": "Konsum: US-Verbraucherstimmung trübt sich im Dezember wieder ein",
+      "link": "https://www.handelsblatt.com/politik/konjunktur/konsum-us-verbraucherstimmung-truebt-sich-im-dezember-wieder-ein/100279795.html",
+      "summary": "Nach einer leichten Entspannung infolge der Zwischenwahlen in den USA fällt das Verbrauchervertrauen im Dezember wieder. Viele Marktteilnehmer rechnen mit einer Zinserhöhung der US-Notenbank.",
+      "image": "https://images.handelsblatt.com/-kBaKdLxqNt4/cover/900/506/0/0/160/160/0.5/0.5/07032025-usa-mexiko-stadt-kunden-kaufen-in-einem-supermarkt-ein-der-mexikanische-wirtschaftsmi.jpeg",
+      "published": "2026-12-22T15:34:18+00:00",
+      "category": "Politik",
+      "score": 68.41
+    },
+    {
+      "id": "handelsblatt-d919f2af23a78fcd",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Spritkosten: Litauen führt Übergewinnsteuer für Ölkonzerne ein",
+      "link": "https://www.handelsblatt.com/politik/international/spritkosten-litauen-fuehrt-uebergewinnsteuer-fuer-oelkonzerne-ein/100279762.html",
+      "summary": "Geopolitische Krisen treiben die Ölpreise nach oben und sorgen für Gewinnsprünge bei Unternehmen der Branche. Litauen will diese Profite nun besteuern.",
+      "image": "https://images.handelsblatt.com/dYFEnCZ2K52F/cover/900/506/0/0/313/312/0.5/0.5/archiv-12.07.2023-litauen-vilnius-eine-nato-flagge-und-eine-litauische-flagge-wehen-am-veransta.jpg",
+      "published": "2026-12-22T12:45:53+00:00",
+      "category": "Wirtschaft",
+      "score": 66.07
+    },
+    {
+      "id": "handelsblatt-66d66e85d7753882",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Baden-Württembergs Finanzminister: „Ich würde nicht ausschließen, dass in Europa in einigen Jahren wieder über einen Schuldenschnitt geredet wird“",
+      "link": "https://www.handelsblatt.com/politik/deutschland/finanzpolitik-die-entwicklung-der-vergangenen-wochen-ist-eine-bankrotterklaerung/100277619.html",
+      "summary": "Baden-Württembergs Finanzminister Bayal über Haushaltstricks der Bundesregierung, die Schieflage der deutschen Staatsfinanzen und die Gefahr einer neuen Schuldenkrise in Europa.",
+      "image": "https://images.handelsblatt.com/ZvOSCw8ZilqZ/cover/900/506/189/603/428/278/0.5/0.5/danyal-bayaz.jpeg",
+      "published": "2026-12-22T12:22:18+00:00",
+      "category": "Politik",
+      "score": 65.74
+    },
+    {
+      "id": "netzpolitik-138dd13776422dbf",
+      "source": "netzpolitik",
+      "sourceWeight": 0.75,
+      "title": "Kritik an Vorratsdatenspeicherung: Drei Monate auf Vorrat – aber ohne Begründung",
+      "link": "https://netzpolitik.org/2026/kritik-an-vorratsdatenspeicherung-drei-monate-auf-vorrat-aber-ohne-begruendung/",
+      "summary": "Deutschlands Datenschutzkonferenz ist sich einig: Der Bundestag hat die Vorratsdatenspeicherung ohne jede Begründung auf drei Monate festgelegt, obwohl Polizeibehörden schon eine kürzere Frist reichen würde. Kritik gibt es auch an der Ausweitung der Funkzellenabfragen. Die Proteste gegen die Vorratsdatenspeicherung brachten rund um die 2010er-Jahre Zehntausende auf die Straße - jetzt wurde sie kurz vor Weihnachten beschlossen. (Archivbild von 2008) – Alle Rechte vorbehalten: IMAGO / IPON Die Konferenz der unabhängigen Datenschutzaufsichtsbehörden des Bundes und der Länder (DSK) kritisiert die vom Bundestag am vergangenen Freitag beschlossene Vorratsdatenspeicherung . Die Datenschützer:innen kritisieren, dass es keine „belastbare empirische Grundlage“ dafür gäbe, dass eine dreimonatige Speicherdauer für eine wirksame Strafverfolgung tatsächlich erforderlich sei. Obwohl die anlasslose Speicherung von IP-Adressen in die Grundrechte von Millionen Internetnutzer:innen eingreife, sei die Speicherdauer von drei Monaten ohne konkrete Begründung festgelegt worden. „Der Eingriff muss auf das absolut Notwendige beschränkt sein“, so die Datenschützer in der Pressemitteilung. …",
+      "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago-demo-freiheit-statt-angst-2008-scaled-e1797946353812.jpg",
+      "published": "2026-12-22T14:19:22+00:00",
+      "category": "Politik",
+      "score": 64.37
+    },
+    {
+      "id": "deutsche-welle-8327e6d2489e1ad1",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Irans Universitäten verlieren im Uni-Ranking an Boden",
+      "link": "https://www.dw.com/de/irans-universitäten-verlieren-im-uni-ranking-an-boden/a-80272828?maca=de-rss-de-all-1119-rdf",
+      "summary": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich. Und der Wissenschaftsbetrug nimmt zu.",
+      "image": null,
+      "published": "2026-12-22T13:31:00+00:00",
       "category": "Technologie",
-      "score": 65.4
+      "score": 63.7
     },
     {
-      "id": "golem-59bb33468109fabe",
+      "id": "golem-fa9062a189f92851",
       "source": "golem",
       "sourceWeight": 0.85,
-      "title": "Elektroflugzeug: Dieser Flieger soll 400 Kilometer ohne Kerosin schaffen",
-      "link": "https://www.golem.de/news/elektroflugzeug-dieser-flieger-soll-400-kilometer-ohne-kerosin-schaffen-2612-216636.html",
-      "summary": "Ein Münchner Startup will Regionalflüge elektrisch machen. Tickets sollen etwa so viel kosten wie die 1. Klasse im ICE. ( Flugzeug , Wirtschaft )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216636&amp;page=1&amp;ts=1797929581",
-      "published": "2026-12-22T09:53:01+01:00",
-      "category": "Wirtschaft",
-      "score": 59.7
-    },
-    {
-      "id": "golem-a2884627cb58b5c9",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Anzeige: Mit der E-Rechnung Effizienz gewinnen",
-      "link": "https://www.golem.de/news/anzeige-mit-der-e-rechnung-effizienz-gewinnen-2612-216616.html",
-      "summary": "E-Rechnung? Klingt erst einmal nach Pflicht und kompliziert. Tatsächlich punktet sie mit Effizienz, wenn man etwa mit DATEV Unternehmen online E-Rechnungen verarbeitet und in die eigenen Prozesse integriert. Ihre Steuerkanzlei unterstützt Sie dabei. ( Datev , Software )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216616&amp;page=1&amp;ts=1797926402",
-      "published": "2026-12-22T09:00:02+01:00",
-      "category": "Wirtschaft",
-      "score": 58.97
+      "title": "GPS-Spoofing: Ukraine lässt russische Drohnen glauben, sie seien in Peru",
+      "link": "https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html",
+      "summary": "Das Störsystem Lima soll Tausende Drohnen abgelenkt haben. Unabhängig belegt ist das nicht, in Kyjiw spinnen aber die Navis. ( Drohne , GPS )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216644&amp;page=1&amp;ts=1797934322",
+      "published": "2026-12-22T11:12:02+01:00",
+      "category": "Politik",
+      "score": 62.93
     }
   ]
 }
