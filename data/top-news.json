@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-22T08:05:55.569806+00:00",
+  "generatedAt": "2026-12-22T09:14:20.445419+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "tagesschau-ec209d075a876cdc",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+      "summary": "Der US-Kongress verbietet gewisse Wetten bei sogenannten Prediction Markets. Das soll Wetten auf Terrorismus, Attentate, Krieg, militärische Operationen der USA oder ähnliche Aktivitäten ausschließen. Nun muss US-Präsident Trump noch zustimmen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABopu9hRM/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920",
+      "published": "2026-12-22T09:59:05+01:00",
+      "category": "Politik",
+      "score": 86.79,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Iran-Krieg: US-Kongress zieht Grenze bei Wetten auf Kriege und Todesfälle",
+            "link": "https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss"
+          }
+        ]
+      }
+    },
     {
       "id": "deutschlandfunk-5ef80c8b81c53d90",
       "source": "deutschlandfunk",
@@ -10,9 +32,9 @@
       "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
       "summary": "Israels neuer Ministerpräsident Eisenkot trifft heute erstmals persönlich mit US-Präsident Trump zusammen.",
       "image": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
-      "published": "2026-12-22T08:58:41+01:00",
+      "published": "2026-12-22T10:02:05+01:00",
       "category": "Politik",
-      "score": 85.9
+      "score": 85.83
     },
     {
       "id": "handelsblatt-8134a4158f30d241",
@@ -24,7 +46,7 @@
       "image": "https://images.handelsblatt.com/mcZOcYOh7k4N/cover/900/506/0/0/146/145/0.5/0.5/us-praesident-trump.jpg",
       "published": "2026-12-22T04:06:23+00:00",
       "category": "Politik",
-      "score": 81.67
+      "score": 80.72
     },
     {
       "id": "tagesschau-5f6beb15b0d1658b",
@@ -36,7 +58,7 @@
       "image": "https://images.tagesschau.de/image/0baaa4be-255b-4223-8988-a57e5c260535/AAABopsVHnI/AAABnSSvrFg/16x9-big/containerschiff-180.jpg?width=1920",
       "published": "2026-12-22T07:42:13+01:00",
       "category": "Wirtschaft",
-      "score": 78.9,
+      "score": 78.83,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -59,18 +81,6 @@
       }
     },
     {
-      "id": "handelsblatt-0298d210884c8e76",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Schwere chronische Erkrankung: ME/CFS nach Corona: Die 16-jährige Marlene hat neue Hoffnung",
-      "link": "https://www.handelsblatt.com/technik/forschung-innovation/schwere-chronische-erkrankung-me-cfs-nach-corona-die-16-jaehrige-marlene-hat-neue-hoffnung/100279639.html",
-      "summary": "Vor sieben Jahren breitete sich das Coronavirus von Wuhan in die Welt aus, es folgte die Pandemie. Der Alltag ist zurück - doch viele leiden noch an ME/CFS, wie Marlene. Hoffnung hat sie trotzdem.",
-      "image": "https://images.handelsblatt.com/3Cu-MjyL27Ax/cover/900/506/0/0/107/106/0.5/0.5/long-covid-patientin-marlene.jpg",
-      "published": "2026-12-22T07:11:33+00:00",
-      "category": "Wirtschaft",
-      "score": 76.24
-    },
-    {
       "id": "tagesschau-5a2145bf1ae1b500",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -80,7 +90,7 @@
       "image": "https://images.tagesschau.de/image/e72850f1-6d14-400f-8158-6fe44067c4c9/AAABopyQ18U/AAABnSSvrFg/16x9-big/cdu-merz-134.jpg?width=1920",
       "published": "2026-12-22T08:45:21+01:00",
       "category": "Nachrichten",
-      "score": 75.9,
+      "score": 75.87,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -103,43 +113,16 @@
       }
     },
     {
-      "id": "spiegel-c5c1538db9c44970",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "News: Gadi Eisenkot, Donald Trump, Catherine Pollard, Uno, Peta, Frank Zander",
-      "link": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss",
-      "summary": "Israels neuer Premier reist zum Antrittsbesuch in die USA. Die Uno bekommt eine kommissarische Leitung. Und Tierschützer kritisieren Frank Zanders Weihnachtsessen für Obdachlose. Das ist die Lage am Dienstagmorgen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/dd17189a-707c-4b57-af32-bf59855d3d25_w1200_r1.778_fpx28.09_fpy49.93.png",
-      "published": "2026-12-22T05:40:00+01:00",
-      "category": "Politik",
-      "score": 75.14
-    },
-    {
-      "id": "tagesschau-dcadfe2f6d3bd0f1",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
-      "summary": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/1492f425-c622-47c3-bc6f-7153830706a3/AAABopmGEt4/AAABnSSvrFg/16x9-big/dobrindt-606.jpg?width=1920",
-      "published": "2026-12-21T17:53:50+01:00",
-      "category": "Politik",
-      "score": 74.13,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "AfD-Verbot: Alexander Dobrindt bewegt sich doch",
-            "link": "https://www.spiegel.de/politik/deutschland/afd-verbot-alexander-dobrindt-bewegt-sich-doch-a-efd15043-15ac-41cf-aae6-850606c73668#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "AfD-Verbot: Dobrindt bremst, Siegmund schafft in Sachsen-Anhalt Fakten",
-            "link": "https://www.handelsblatt.com/politik/deutschland/afd-dobrindt-bremst-siegmund-schafft-in-sachsen-anhalt-fakten-02/100279152.html"
-          }
-        ]
-      }
+      "id": "handelsblatt-0298d210884c8e76",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Schwere chronische Erkrankung: ME/CFS nach Corona: Die 16-jährige Marlene hat neue Hoffnung",
+      "link": "https://www.handelsblatt.com/technik/forschung-innovation/schwere-chronische-erkrankung-me-cfs-nach-corona-die-16-jaehrige-marlene-hat-neue-hoffnung/100279639.html",
+      "summary": "Vor sieben Jahren breitete sich das Coronavirus von Wuhan in die Welt aus, es folgte die Pandemie. Der Alltag ist zurück - doch viele leiden noch an ME/CFS, wie Marlene. Hoffnung hat sie trotzdem.",
+      "image": "https://images.handelsblatt.com/3Cu-MjyL27Ax/cover/900/506/0/0/107/106/0.5/0.5/long-covid-patientin-marlene.jpg",
+      "published": "2026-12-22T07:11:33+00:00",
+      "category": "Wirtschaft",
+      "score": 75.29
     },
     {
       "id": "tagesschau-4a06fd03c548fd80",
@@ -151,14 +134,14 @@
       "image": "https://images.tagesschau.de/image/def84973-73e1-4be7-a3ef-db4d9ed5b407/AAABops6JmU/AAABnSSvrFg/16x9-big/serbien-russland-100.jpg?width=1920",
       "published": "2026-12-22T02:22:36+01:00",
       "category": "Politik",
-      "score": 73.81,
+      "score": 75.2,
       "coverage": {
         "sourceCount": 3,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Selenskyj-Konkurrent reicht Rücktritt als Botschafter ein",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-konkurrent-reicht-ruecktritt-als-botschafter-ein/27982126.html"
+            "title": "+++ Ukraine-Krieg +++: Russland bietet Serbien nach Explosion in Munitionsfabrik Katastrophenhilfe an",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-bietet-serbien-nach-explosion-katastrophenhilfe-an/27982126.html"
           },
           {
             "source": "deutsche-welle",
@@ -169,28 +152,38 @@
       }
     },
     {
-      "id": "spiegel-7eff2261992fdff3",
+      "id": "spiegel-c5c1538db9c44970",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Iran-Krieg: US-Kongress zieht Grenze bei Wetten auf Kriege und Todesfälle",
-      "link": "https://www.spiegel.de/ausland/us-kongress-verbietet-wetten-auf-todesfaelle-und-kriege-a-bdb765ad-c4f8-4ab7-b981-74ab88d78594#ref=rss",
-      "summary": "Sollen makabre Wetten auf Kriege und Todesfälle in den USA weiterhin möglich sein? Der Kongress ist dagegen und hat ein entsprechendes Gesetz beschlossen. Nun fehlt noch die Unterschrift von Donald Trump.",
-      "image": "https://cdn.prod.www.spiegel.de/images/805d991d-465c-47d6-aff0-e1071fb74365_w1200_r1.778_fpx46.66_fpy50.jpg",
-      "published": "2026-12-22T03:27:00+01:00",
+      "title": "News: Gadi Eisenkot, Donald Trump, Catherine Pollard, Uno, Peta, Frank Zander",
+      "link": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-bei-donald-trump-catherine-pollard-soll-uno-kommissarisch-fuehren-peta-im-streit-mit-frank-zander-a-b2a8335d-5100-462f-8c15-604fd9b14285#ref=rss",
+      "summary": "Israels neuer Premier reist zum Antrittsbesuch in die USA. Die Uno bekommt eine kommissarische Leitung. Und Tierschützer kritisieren Frank Zanders Weihnachtsessen für Obdachlose. Das ist die Lage am Dienstagmorgen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/dd17189a-707c-4b57-af32-bf59855d3d25_w1200_r1.778_fpx28.09_fpy49.93.png",
+      "published": "2026-12-22T05:40:00+01:00",
       "category": "Politik",
-      "score": 73.29
+      "score": 74.19
     },
     {
-      "id": "handelsblatt-d6bd85bd275f9564",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Krieg: Merz: Vielleicht im Frühjahr Chance auf Frieden in Ukraine",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-merz-vielleicht-im-fruehjahr-chance-auf-frieden-in-ukraine/100279600.html",
-      "summary": "Russlands Angriffe auf zivile Infrastruktur machen den Winter für die Ukraine laut Bundeskanzler Merz „brutal hart“. Für die Zeit danach hat er Hoffnung – aus mehreren Gründen.",
-      "image": "https://images.handelsblatt.com/XqcS6z40Oz40/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg.jpg",
-      "published": "2026-12-22T03:03:05+00:00",
+      "id": "deutschlandfunk-941fe2b0d1ab83f2",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nach Regierungsübernahme - Sternsinger kommen nicht in Staatskanzlei von AfD-Landesregierung in Sachsen-Anhalt",
+      "link": "https://www.deutschlandfunk.de/sternsinger-kommen-nicht-in-staatskanzlei-von-afd-landesregierung-in-sachsen-anhalt-100.html",
+      "summary": "Die Sternsinger verzichten im kommenden Jahr darauf, den Segen in die Staatskanzlei der AfD-Landesregierung in Magdeburg zu bringen.",
+      "image": "https://bilder.deutschlandfunk.de/95/29/9d/46/95299d46-06a5-4628-ab3a-2314e1e1abd9/aussendung-sternsinger-100-1920x1920.jpg",
+      "published": "2026-12-22T10:02:05+01:00",
       "category": "Politik",
-      "score": 72.79
+      "score": 69.83,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Sachsen-Anhalt: AfD-Politiker Ulrich Siegmund bekommt keinen Besuch von den Sternsingern",
+            "link": "https://www.spiegel.de/politik/afd-in-sachsen-anhalt-ulrich-siegmund-bekommt-keinen-besuch-von-den-sternsingern-a-b223ddad-17d3-4910-b2e5-1715aa0b1d0e#ref=rss"
+          }
+        ]
+      }
     },
     {
       "id": "deutschlandfunk-b8b42a4338823e29",
@@ -200,31 +193,21 @@
       "link": "https://www.deutschlandfunk.de/millionen-kinder-in-den-usa-erhalten-je-zwei-spacex-aktien-102.html",
       "summary": "Das US-Raumfahrtunternehmen SpaceX und sein Gründer Musk haben Millionen Aktien an amerikanische Kinder verschenkt.",
       "image": "https://bilder.deutschlandfunk.de/ad/30/0f/93/ad300f93-02af-42b7-aeb5-2d6086e7c680/musk-trump-114-1920x1920.jpg",
-      "published": "2026-12-22T08:58:41+01:00",
+      "published": "2026-12-22T10:02:05+01:00",
       "category": "Wirtschaft",
-      "score": 69.9
+      "score": 69.83
     },
     {
-      "id": "deutschlandfunk-e12d59ef7bde5896",
-      "source": "deutschlandfunk",
+      "id": "spiegel-eacf15e5043e65cb",
+      "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Studie - Kaum noch bezahlbarer Wohnraum für Singles in Großstädten - Mietbelastung insgesamt stabil",
-      "link": "https://www.deutschlandfunk.de/kaum-noch-bezahlbarer-wohnraum-fuer-singles-in-grossstaedten-mietbelastung-insgesamt-stabil-100.html",
-      "summary": "In deutschen Großstädten gibt es insbesondere für Alleinerziehende und Singles kaum mehr bezahlbaren Wohnraum. In den acht größten Städten war im Jahr 2024 weniger als jede dritte verfügbare Wohnung mit einem Medianeinkommen finanzierbar. Das geht aus einer Studie des Kieler Instituts für Weltwirtschaft hervor.",
-      "image": "https://bilder.deutschlandfunk.de/db/40/4e/8f/db404e8f-228a-4067-8eb9-9fbe89bd8b7f/wohnungssuche-mietwohnung-angebot-100-1920x1920.jpg",
-      "published": "2026-12-22T08:58:41+01:00",
-      "category": "Wirtschaft",
-      "score": 69.9,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Wohnen: Kiel Institut: Mietbelastung ist stabil oder geht zurück",
-            "link": "https://www.handelsblatt.com/politik/deutschland/wohnen-kiel-institut-mietbelastung-ist-stabil-oder-geht-zurueck/100279614.html"
-          }
-        ]
-      }
+      "title": "Ukraine: Kyjiws Truppen gaukeln Russlands Drohnen vor, plötzlich über Lima zu sein",
+      "link": "https://www.spiegel.de/ausland/ukraine-kyjiws-truppen-gaukeln-russlands-drohnen-vor-ploetzlich-ueber-lima-zu-sein-a-22ee2a72-a2d3-46d9-a013-25da23701a27#ref=rss",
+      "summary": "Mit GPS-Störern versucht die Ukraine, Luftangriffe aus Russland abzuwehren – mit einigem Erfolg. Allerdings verfahren sich in Kyjiw jetzt öfter die Taxis.",
+      "image": "https://cdn.prod.www.spiegel.de/images/55cebfaf-774f-4ca2-b57b-e1903c65548d_w1200_r1.778_fpx51.33_fpy55.jpg",
+      "published": "2026-12-22T09:18:00+01:00",
+      "category": "Politik",
+      "score": 69.22
     },
     {
       "id": "spiegel-36962183bfc9fecd",
@@ -236,7 +219,31 @@
       "image": "https://cdn.prod.www.spiegel.de/images/2dded001-90a7-4731-875e-0b7ebb6051a8_w1200_r1.778_fpx43_fpy38.jpg",
       "published": "2026-12-22T06:47:00+01:00",
       "category": "Politik",
-      "score": 68.07
+      "score": 67.12
+    },
+    {
+      "id": "handelsblatt-b101d9c4c6dea025",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Personalberatung: Diese sechs Headhunter vermitteln Deutschlands Topmanager",
+      "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-wie-diese-sechs-headhunter-deutschlands-chefposten-vergeben/100256456.html",
+      "summary": "Krise und KI treffen die Branche der Headhunter hart. Doch diese sechs Personalberater platzieren weiter Vorstände und Aufsichtsräte. Wer sind sie, wie ticken sie, für wen arbeiten sie?",
+      "image": "https://images.handelsblatt.com/7em8wLb15Ojv/cover/900/506/0/0/563/562/0.5/0.5/http-i95.photobucket.com-albums-l124-jcrosemann-dancingsilhouetteszpsc930841f.jpg.jpg",
+      "published": "2026-12-22T08:31:00+00:00",
+      "category": "Technologie",
+      "score": 65.4
+    },
+    {
+      "id": "golem-59bb33468109fabe",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "Elektroflugzeug: Dieser Flieger soll 400 Kilometer ohne Kerosin schaffen",
+      "link": "https://www.golem.de/news/elektroflugzeug-dieser-flieger-soll-400-kilometer-ohne-kerosin-schaffen-2612-216636.html",
+      "summary": "Ein Münchner Startup will Regionalflüge elektrisch machen. Tickets sollen etwa so viel kosten wie die 1. Klasse im ICE. ( Flugzeug , Wirtschaft )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216636&amp;page=1&amp;ts=1797929581",
+      "published": "2026-12-22T09:53:01+01:00",
+      "category": "Wirtschaft",
+      "score": 59.7
     },
     {
       "id": "golem-a2884627cb58b5c9",
@@ -248,19 +255,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216616&amp;page=1&amp;ts=1797926402",
       "published": "2026-12-22T09:00:02+01:00",
       "category": "Wirtschaft",
-      "score": 59.92
-    },
-    {
-      "id": "deutsche-welle-3ef0fd0d0d908c46",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "News kompakt: UN finden Guterres-Nachfolgerin auf Zeit",
-      "link": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-rdf",
-      "summary": "Die Suche nach einem dauerhaften Nachfolger für UN-Generalsekretär António Guterres bleibt festgefahren. Die geplanten US-Exportbeschränkungen für KI-Chips stoßen auch in Europa auf Kritik. Der DW-Nachrichtenüberblick.",
-      "image": null,
-      "published": "2026-12-22T08:01:00+00:00",
-      "category": "Technologie",
-      "score": 57.93
+      "score": 58.97
     }
   ]
 }
