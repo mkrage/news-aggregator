@@ -1,18 +1,40 @@
 {
-  "generatedAt": "2026-12-22T22:13:28.311425+00:00",
+  "generatedAt": "2026-12-23T01:50:48.190506+00:00",
   "count": 15,
   "articles": [
     {
-      "id": "deutschlandfunk-ebe23e264b88acc1",
+      "id": "tagesschau-a0e76b6f14ab1e11",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+      "summary": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/15ab8380-5621-4408-b1e2-668d0c6997d8/AAABoqBELsw/AAABnSSvrFg/16x9-big/eisenkot-trump-104.jpg?width=1920",
+      "published": "2026-12-23T02:22:53+01:00",
+      "category": "Politik",
+      "score": 86.61,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "USA und Israel: Trump bei Eisenkot-Treffen: Keinen konkreten Plan zu Iran",
+            "link": "https://www.handelsblatt.com/politik/international/usa-und-israel-trump-bei-eisenkot-treffen-keinen-konkreten-plan-zu-iran/100279850.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-84783dc459f05281",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
       "title": "Verteidigung gegen Russland - Ukraine erwartet Flugabwehr-Munition aus den USA und erhält Geld von der EU",
-      "link": "https://www.deutschlandfunk.de/ukraine-erwartet-flugabwehr-munition-aus-den-usa-und-erhaelt-geld-von-der-eu-100.html",
+      "link": "https://www.deutschlandfunk.de/ukraine-erwartet-flugabwehr-munition-aus-den-usa-und-erhaelt-geld-von-der-eu-102.html",
       "summary": "Die Ukraine erwartet in Kürze von den USA eine neue Lieferung wichtiger Munition für die Flugabwehr. Das teilte der ⁠ukrainische Präsident Selenskyj nach einem Telefonat mit US-Präsident Trump mit. Zuletzt hatte die US-Regierung Flugabwehrmunition zurückgehalten.",
       "image": "https://bilder.deutschlandfunk.de/3f/0f/f1/f9/3f0ff1f9-bf18-4272-8bca-5c3a150b1b10/selenskyj-ukraine-praesident-104-1920x1920.jpg",
-      "published": "2026-12-22T21:59:40+01:00",
+      "published": "2026-12-23T02:21:35+01:00",
       "category": "Politik",
-      "score": 84.97,
+      "score": 85.59,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -20,28 +42,6 @@
             "source": "handelsblatt",
             "title": "+++ Ukraine-Krieg +++: Selenskyj erwartet nach Telefonat mit Trump Luftabwehr-Munition",
             "link": "https://www.handelsblatt.com/politik/international/ukraine-selenskyj-erwartet-nach-telefonat-mit-trump-luftabwehr-munition/27982126.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-92d14b99dae78b53",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-      "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-      "summary": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1920",
-      "published": "2026-12-22T12:47:00+01:00",
-      "category": "Politik",
-      "score": 84.23,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Nahost-Konflikt +++: Israelischer Premier trifft zu Gespräch mit Trump in Florida ein",
-            "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-israelischer-premier-trifft-zu-gespraech-mit-trump-in-florida-ein/100136895.html"
           }
         ]
       }
@@ -56,7 +56,7 @@
       "image": "https://images.tagesschau.de/image/68bcb8ae-d4fd-47b3-849f-d46facb34fce/AAABop2TKyk/AAABnSSvrFg/16x9-big/us-kongress-178.jpg?width=1920",
       "published": "2026-12-22T09:59:05+01:00",
       "category": "Politik",
-      "score": 82.33,
+      "score": 79.31,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -69,40 +69,43 @@
       }
     },
     {
-      "id": "spiegel-686403d485c564ed",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Israel-Gaza-Krieg: Wie die Hamas ihre Macht wieder gefestigt hat",
-      "link": "https://www.spiegel.de/ausland/israel-gaza-krieg-wie-die-hamas-ihre-macht-wieder-gefestigt-hat-a-0500fb5e-b6bc-4929-95c0-bf9a8a6a5fa3#ref=rss",
-      "summary": "Rund 50 Millionen Dollar soll die Hamas im Monat einnehmen, sie zahlt wieder Gehälter und rekrutiert Kämpfer. Ausgerechnet Benjamin Netanyahu hat ihr dabei geholfen. Sein Nachfolger Gadi Eisenkot steht vor der Frage: Krieg oder Diplomatie?",
-      "image": "https://cdn.prod.www.spiegel.de/images/2650ee35-5c45-417a-b67f-5183809862f6_w1200_r1.778_fpx29.99_fpy55.jpg",
-      "published": "2026-12-22T15:55:00+01:00",
-      "category": "Politik",
-      "score": 79.91
-    },
-    {
-      "id": "deutschlandfunk-9a655f5ed4debfdf",
+      "id": "deutschlandfunk-ea7b0695f48b46cc",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot zu Treffen mit Trump in Florida eingetroffen",
-      "link": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-zu-treffen-mit-trump-in-florida-eingetroffen-100.html",
-      "summary": "Israels neuer Ministerpräsident Eisenkot ist zu seinem ersten Treffen mit US-Präsident Trump in den Vereinigten Staaten eingetroffen.",
-      "image": "https://bilder.deutschlandfunk.de/89/3c/7d/12/893c7d12-289e-4c00-862c-14c15865e44d/gadi-eisenkot-110-1920x1920.jpg",
-      "published": "2026-12-22T21:59:40+01:00",
+      "title": "Antrittsbesuch von Eisenkot - US-Präsident Trump: Kein erneutes militärisches Vorgehen gegen den Iran",
+      "link": "https://www.deutschlandfunk.de/us-praesident-trump-kein-erneutes-militaerisches-vorgehen-gegen-den-iran-100.html",
+      "summary": "US-Präsident Trump und Israels neuer Ministerpräsident Eisenkot wollen derzeit nicht erneut gegen den Iran militärisch vorgehen.",
+      "image": "https://bilder.deutschlandfunk.de/8e/b5/44/07/8eb54407-79cb-4f59-a8f1-e1e3e7196895/eisenkot-trump-100-1920x1920.jpg",
+      "published": "2026-12-23T02:21:35+01:00",
       "category": "Politik",
-      "score": 76.97
+      "score": 77.59
     },
     {
-      "id": "deutschlandfunk-e9302f26a297000d",
+      "id": "deutschlandfunk-25c0f6c082a934ca",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Ukrainekrieg - Russland attackiert Saporischschja und Kiew",
-      "link": "https://www.deutschlandfunk.de/russland-attackiert-saporischschja-und-kiew-100.html",
-      "summary": "Russland hat am Abend wieder die Ukraine aus der Luft angegriffen.",
-      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
-      "published": "2026-12-22T21:59:40+01:00",
-      "category": "Politik",
-      "score": 76.97
+      "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
+      "link": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-108.html",
+      "summary": "Dem US-Raumfahrtunternehmen \"SpaceX\" ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt.",
+      "image": "https://bilder.deutschlandfunk.de/19/ed/4e/5f/19ed4e5f-2122-47d1-acd0-0abde24e097e/spacex-104-1920x1920.jpg",
+      "published": "2026-12-23T02:21:35+01:00",
+      "category": "Wirtschaft",
+      "score": 74.27,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Erstmals beide Raketenstufen bei Starship-Test aufgefangen",
+            "link": "https://www.spiegel.de/wissenschaft/erstmals-beide-raketenstufen-bei-starship-test-aufgefangen-a-cbad80d1-67a8-43d1-aa28-b5b8f7564bc9#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "Raumfahrt: Bei Starship-Test: Erstmals beide Raketenstufen aufgefangen",
+            "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-bei-starship-test-erstmals-beide-raketenstufen-aufgefangen/100279830.html"
+          }
+        ]
+      }
     },
     {
       "id": "spiegel-690e1fd76568816f",
@@ -114,7 +117,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/a40eac91-ce7f-46b3-a8ab-4fc84973ceb1_w1200_r1.778_fpx47.23_fpy45.jpg",
       "published": "2026-12-22T20:24:00+01:00",
       "category": "Politik",
-      "score": 75.65
+      "score": 72.63
     },
     {
       "id": "tagesschau-8da7864a855dd5f2",
@@ -126,7 +129,7 @@
       "image": "https://images.tagesschau.de/image/0b261943-5f83-44bb-8e5f-9765981f2f4c/AAABop5rwT0/AAABnSSvrFg/16x9-big/krankenwagen-peking-100.jpg?width=1920",
       "published": "2026-12-22T19:40:59+01:00",
       "category": "Nachrichten",
-      "score": 73.05,
+      "score": 70.03,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -139,6 +142,30 @@
       }
     },
     {
+      "id": "spiegel-da49fc9ccf38d45a",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ballistische Raketen tauchen Kyjiw in Finsternis",
+      "link": "https://www.spiegel.de/ausland/ballistische-raketen-tauchen-kyjiw-in-finsternis-a-ce9d2881-7207-42c2-bbd8-7dcdccd564a0#ref=rss",
+      "summary": "Etwa 15 Einschläge wurden am späten Abend in Kyjiw gemeldet, mehrere Stadtteile waren ohne Strom und Wasser. Kurz vor der ersten Waffenruhe startete auch die Ukraine Angriffe – Flughäfen in Moskau mussten ihren Betrieb einschränken.",
+      "image": "https://cdn.prod.www.spiegel.de/images/191c5504-49ef-4f93-a644-d7e7b8f8564b_w1200_r1.778_fpx66.67_fpy50.jpg",
+      "published": "2026-12-23T02:18:00+01:00",
+      "category": "Politik",
+      "score": 69.54
+    },
+    {
+      "id": "handelsblatt-131e9683489f460f",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Trump und Washington: Was steckt hinter Trumps Plan für ein größeres Weißes Haus?",
+      "link": "https://www.handelsblatt.com/politik/international/trump-und-washington-was-steckt-hinter-trumps-plan-fuer-ein-groesseres-weisses-haus/100279818.html",
+      "summary": "Ein Ballsaal, ein riesiger Triumphbogen: Trump hat viele Pläne für Washington. Ein weiterer kommt dazu – samt Protest.",
+      "image": "https://images.handelsblatt.com/563ipvbzDVAI/cover/900/506/0/0/107/106/0.5/0.5/amerikanisches-rotes-kreuz-hauptquartier-in-washington.jpg",
+      "published": "2026-12-23T01:09:03+00:00",
+      "category": "Politik",
+      "score": 68.42
+    },
+    {
       "id": "spiegel-f4241ce49150ffaa",
       "source": "spiegel",
       "sourceWeight": 0.95,
@@ -148,19 +175,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/3dd08648-0d18-4a1a-a79e-b2e55b768d58_w1200_r1.778_fpx55_fpy51.jpg",
       "published": "2026-12-22T20:25:00+01:00",
       "category": "Politik",
-      "score": 67.66
-    },
-    {
-      "id": "handelsblatt-5f856a553d96fd23",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Trump und Washington: Trump will Gelände des Weißen Hauses erweitern",
-      "link": "https://www.handelsblatt.com/politik/international/trump-und-washington-trump-will-gelaende-des-weissen-hauses-erweitern/100279818.html",
-      "summary": "Ein Ballsaal, ein riesiger Triumphbogen: Trump hat viele Pläne für Washington. Ein weiterer kommt dazu - samt Protest.",
-      "image": "https://images.handelsblatt.com/563ipvbzDVAI/cover/900/506/0/0/107/106/0.5/0.5/amerikanisches-rotes-kreuz-hauptquartier-in-washington.jpg",
-      "published": "2026-12-22T19:25:56+00:00",
-      "category": "Politik",
-      "score": 66.67
+      "score": 64.64
     },
     {
       "id": "handelsblatt-ef0f8f272c7be259",
@@ -172,7 +187,19 @@
       "image": "https://images.handelsblatt.com/JVfsRnlAqQjk/cover/900/506/0/0/56/55/0.5/0.5/un-sucht-uebergangsloesung-fuer-guterres-nachfolge.jpg",
       "published": "2026-12-22T16:21:56+00:00",
       "category": "Wirtschaft",
-      "score": 64.12
+      "score": 61.1
+    },
+    {
+      "id": "handelsblatt-5c5a417dc70b568d",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Today: USA wollen Export von KI-Chips nach China verbieten – was das für Europa heißt",
+      "link": "https://www.handelsblatt.com/audio/today/today-usa-beschraenken-chip-exporte-was-das-fuer-europa-heisst/100279800.html",
+      "summary": "Wer bei Washingtons Vorhaben nicht mitzieht, riskiert Handelssperren. Chip-Experte Martin Geißler erklärt, welche Folgen das für ASML, Zeiss und Trumpf hat.",
+      "image": "https://images.handelsblatt.com/83h4TdnCCt9h/cover/900/506/0/0/656/657/0.5/0.5/today-podcast-teaser-2025.jpg",
+      "published": "2026-12-22T16:16:46+00:00",
+      "category": "Politik",
+      "score": 61.03
     },
     {
       "id": "netzpolitik-138dd13776422dbf",
@@ -184,7 +211,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/imago-demo-freiheit-statt-angst-2008-scaled-e1797946353812.jpg",
       "published": "2026-12-22T14:19:22+00:00",
       "category": "Politik",
-      "score": 59.42
+      "score": 56.4
     },
     {
       "id": "deutsche-welle-8327e6d2489e1ad1",
@@ -196,7 +223,7 @@
       "image": null,
       "published": "2026-12-22T13:31:00+00:00",
       "category": "Technologie",
-      "score": 58.74
+      "score": 55.72
     },
     {
       "id": "golem-fa9062a189f92851",
@@ -208,29 +235,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216644&amp;page=1&amp;ts=1797934322",
       "published": "2026-12-22T11:12:02+01:00",
       "category": "Politik",
-      "score": 57.98
-    },
-    {
-      "id": "heise-36802ef3f913d227",
-      "source": "heise",
-      "sourceWeight": 0.9,
-      "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
-      "link": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
-      "summary": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/8/0/shutterstock_1017657610-d6b29ea9bb494593.jpeg",
-      "published": "2026-12-22T07:24:00+01:00",
-      "category": "Technologie",
-      "score": 57.24,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "golem",
-            "title": "Zum Jahreswechsel: Signal Iduna nimmt aus Sorge vor KI-Angriffen Systeme offline",
-            "link": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html"
-          }
-        ]
-      }
+      "score": 54.96
     }
   ]
 }
