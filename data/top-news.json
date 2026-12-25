@@ -1,39 +1,7 @@
 {
-  "generatedAt": "2026-12-24T23:37:54.190349+00:00",
+  "generatedAt": "2026-12-25T02:49:13.184753+00:00",
   "count": 15,
   "articles": [
-    {
-      "id": "tagesschau-95f76cfb7d5972dd",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-      "summary": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/46e772c7-ab5b-45af-ac8b-b644c210f82a/AAABoqbwA_A/AAABnSSvrFg/16x9-big/ukraine-weihnachen-feuerpause-100.jpg?width=1920",
-      "published": "2026-12-24T08:24:37+01:00",
-      "category": "Politik",
-      "score": 86.51,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
-            "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-            "link": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
-            "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
     {
       "id": "tagesschau-42c1a6199fd5da86",
       "source": "tagesschau",
@@ -44,10 +12,15 @@
       "image": "https://images.tagesschau.de/image/a827c0b1-6158-4ef5-ae0d-fc9c0335d9f6/AAABoqiWGhs/AAABnSSvrFg/16x9-big/ukraine-russland-waffenruhe-verstoesse-100.jpg?width=1920",
       "published": "2026-12-24T17:31:03+01:00",
       "category": "Politik",
-      "score": 85.75,
+      "score": 94.88,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 4,
         "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+            "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
+          },
           {
             "source": "spiegel",
             "title": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
@@ -55,8 +28,8 @@
           },
           {
             "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-merz-fuer-ausweitung-der-weihnachtswaffenruhe-in-der-ukraine/27982126.html"
+            "title": "+++ Ukraine-Krieg +++: Putin – Haben keinen Vorschlag für längere Waffenruhe erhalten",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-putin-haben-keinen-vorschlag-fuer-laengere-waffenruhe-erhalten/27982126.html"
           }
         ]
       }
@@ -71,7 +44,7 @@
       "image": "https://images.tagesschau.de/image/8c9d36d8-6a7a-49d9-bc69-689c4e394e11/AAABoqfdMNQ/AAABnSSvrFg/16x9-big/boston-flughafen-100.jpg?width=1920",
       "published": "2026-12-24T12:35:39+01:00",
       "category": "Nachrichten",
-      "score": 83.51,
+      "score": 83.88,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -93,7 +66,7 @@
       "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1920",
       "published": "2026-12-24T21:11:33+01:00",
       "category": "Technologie",
-      "score": 80.19,
+      "score": 80.56,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -111,6 +84,55 @@
       }
     },
     {
+      "id": "deutschlandfunk-aded285b058f3265",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Warnung an Havanna - Trump erhöht Druck auf Kuba",
+      "link": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
+      "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus.",
+      "image": "https://bilder.deutschlandfunk.de/38/01/91/14/38019114-c0a5-4b7e-a62b-d9ed5282f2a1/donald-trump-266-1920x1920.jpg",
+      "published": "2026-12-25T03:40:52+01:00",
+      "category": "Politik",
+      "score": 77.88,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "+++ Newsblog USA +++: Trump erhöht Druck auf Kuba – Warnung vor Waffenbesitz",
+            "link": "https://www.handelsblatt.com/politik/international/usa-trump-erhoeht-druck-auf-kuba-warnung-vor-waffenbesitz/29669594.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-95f76cfb7d5972dd",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+      "summary": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/46e772c7-ab5b-45af-ac8b-b644c210f82a/AAABoqbwA_A/AAABnSSvrFg/16x9-big/ukraine-weihnachen-feuerpause-100.jpg?width=1920",
+      "published": "2026-12-24T08:24:37+01:00",
+      "category": "Politik",
+      "score": 74.22,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+            "link": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
+            "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
       "id": "handelsblatt-2acbce97b1cd2325",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
@@ -120,7 +142,7 @@
       "image": "https://images.handelsblatt.com/JU7EEMZDVteV/cover/900/506/0/0/313/312/0.5/0.5/us-u.s.-president-trump-and-chinese-president-xi-attend-bilatera.jpg",
       "published": "2026-12-24T23:19:16+00:00",
       "category": "Politik",
-      "score": 76.74,
+      "score": 74.08,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -138,11 +160,33 @@
       "sourceWeight": 0.95,
       "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
       "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
-      "summary": "US-Präsident Trump hat angekündigt, das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips zu unterzeichnen.",
+      "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
       "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg",
-      "published": "2026-12-25T00:02:50+01:00",
+      "published": "2026-12-25T03:40:52+01:00",
       "category": "Politik",
-      "score": 69.51
+      "score": 69.88
+    },
+    {
+      "id": "deutschlandfunk-35a6c91b4919f617",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS",
+      "link": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
+      "summary": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
+      "image": "https://bilder.deutschlandfunk.de/25/d7/ae/6a/25d7ae6a-7d97-468b-981a-e6e0121c9b29/roboterarm-iss-nasa-100-1920x1920.jpg",
+      "published": "2026-12-25T03:40:52+01:00",
+      "category": "Nachrichten",
+      "score": 66.88,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+            "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten/100280174.html"
+          }
+        ]
+      }
     },
     {
       "id": "spiegel-a0b52f442c4e17e2",
@@ -154,51 +198,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/89298cf3-5561-49fc-b18f-b3a67a887e5a_w1200_r1.778_fpx65.31_fpy49.99.jpg",
       "published": "2026-12-24T12:57:00+01:00",
       "category": "Politik",
-      "score": 68.27
-    },
-    {
-      "id": "deutschlandfunk-a0152a8326c9a864",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Weihnachten - Millionen Christen feiern weltweit Heiligabend",
-      "link": "https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-116.html",
-      "summary": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnertern sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. In Bethlehem im Westjordanland kam eine traditionelle Prozession aus Jerusalem an. Angeführt wurde sie vom Lateinischen Patriarchen, Kardinal Pierbattista Pizzaballa. Bethlehem gilt der Überlieferung nach als Geburtsort Jesu.",
-      "image": "https://bilder.deutschlandfunk.de/a5/a4/d2/f6/a5a4d2f6-0369-45c0-a4fd-da48380591f6/bethlehem-heiligabend-100-1920x1920.jpg",
-      "published": "2026-12-25T00:02:50+01:00",
-      "category": "Panorama",
-      "score": 66.51,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutsche-welle",
-            "title": "Bethlehem empfängt den Patriarchen zu Weihnachten",
-            "link": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutschlandfunk-aff54ef63fa156fc",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland",
-      "link": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html",
-      "summary": "Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.",
-      "image": "https://bilder.deutschlandfunk.de/96/f7/09/60/96f70960-b4e1-4074-9980-09e79b2a3e96/muenchen-flughafen-schnee-100-1920x1920.jpg",
-      "published": "2026-12-25T00:02:50+01:00",
-      "category": "Technologie",
-      "score": 66.51,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "München: Mutter und vierjährige Tochter sitzen seit rund fünf Wochen am Flughafen fest",
-            "link": "https://www.spiegel.de/panorama/muenchen-mutter-und-vierjaehrige-tochter-sitzen-seit-rund-fuenf-wochen-am-flughafen-fest-a-596ab4d9-6922-442f-b166-25c8cd1a6da2#ref=rss"
-          }
-        ]
-      }
+      "score": 65.61
     },
     {
       "id": "spiegel-8fa68c5a2ef1eb35",
@@ -210,7 +210,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/8acf6bee-0f08-45c0-99ef-7da7c30521ee_w1200_r1.778_fpx51_fpy55.jpg",
       "published": "2026-12-24T19:12:00+01:00",
       "category": "Politik",
-      "score": 65.47
+      "score": 62.82
     },
     {
       "id": "golem-f7f0a75a2bb03ef2",
@@ -222,7 +222,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216718&amp;page=1&amp;ts=1798107782",
       "published": "2026-12-24T11:23:02+01:00",
       "category": "Politik",
-      "score": 64.96
+      "score": 62.3
     },
     {
       "id": "handelsblatt-c780fc55faa38116",
@@ -234,7 +234,31 @@
       "image": "https://images.handelsblatt.com/3jh6ID-NZuop/cover/900/506/0/0/3/443/0.5/0.5/17.12.2026-belgien-bruessel-der-ukrainische-praesident-wolodymyr-selenskyj-trifft-im-gebaeude-des-eu.jpg",
       "published": "2026-12-24T08:30:04+00:00",
       "category": "Politik",
-      "score": 64.39
+      "score": 61.73
+    },
+    {
+      "id": "spiegel-dfeff2779614cf6b",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Zuversicht in Krisenzeiten: Die Welt ist schlecht. Na und?",
+      "link": "https://www.spiegel.de/psychologie/zuversicht-in-krisenzeiten-die-welt-ist-schlecht-na-und-a-c3e102c0-550d-45a1-ad1b-72ab6683f62f#ref=rss",
+      "summary": "Falls Sie sich fragen, wie man angesichts der Lage zuversichtlich bleiben kann: Ich habe dafür eine Formel erfunden – Scheiße plus X. Es lohnt sich, nach dem X zu suchen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/dc00226c-5eed-4d85-9ad2-3ac6a3375798_w1141_r1.778_fpx50_fpy65.jpg",
+      "published": "2026-12-24T20:29:00+01:00",
+      "category": "Nachrichten",
+      "score": 60.89
+    },
+    {
+      "id": "handelsblatt-efa5b3377da49021",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Frankreich-Wahl: Mélenchon macht Weihnachten zum Wahlkampf",
+      "link": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
+      "summary": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest.",
+      "image": "https://images.handelsblatt.com/UwxzowVNEOQw/cover/900/506/0/0/184/184/0.5/0.5/jean-luc-melenchon-la-france-insoumise-lfi-candidate-in-the-2027-presidential-elections-speaks-d.jpg",
+      "published": "2026-12-24T15:22:41+00:00",
+      "category": "Politik",
+      "score": 59.46
     },
     {
       "id": "deutsche-welle-5090ebf93e1df0d9",
@@ -246,31 +270,7 @@
       "image": "https://static.dw.com/image/80013741_6.jpg",
       "published": "2026-12-24T15:28:00+00:00",
       "category": "Nachrichten",
-      "score": 59.2
-    },
-    {
-      "id": "deutsche-welle-7b1c767e9844c707",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Ausblick 2027: Die Rivalität zwischen den USA und China",
-      "link": "https://www.dw.com/de/ausblick-2027-die-rivalität-zwischen-den-usa-und-china/a-80277840?maca=de-rss-de-all-1119-rdf",
-      "summary": "Nach dem Machtwechsel im Kongress steuern die USA 2027 auf einen härteren Umgang mit China zu. Präsident Trump verliert an politischem Einfluss, während sich Xi seine vierte Amtszeit bis 2032 sichert.",
-      "image": "https://static.dw.com/image/80276172_6.jpg",
-      "published": "2026-12-24T10:36:00+00:00",
-      "category": "Politik",
-      "score": 58.14
-    },
-    {
-      "id": "golem-5d12714aa985ce34",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Marktwert stark gesunken: Trump-Kryptoprojekte verlieren 8,5 Milliarden US-Dollar",
-      "link": "https://www.golem.de/news/marktwert-stark-gesunken-trump-kryptoprojekte-verlieren-8-5-milliarden-us-dollar-2612-216719.html",
-      "summary": "Während die Krypto-Projekte der Trumps einen starken Marktwertverlust hinnehmen müssen, bleibt deren privates Vermögen geschont. ( Kryptowährung , Wirtschaft )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216719&amp;page=1&amp;ts=1798112041",
-      "published": "2026-12-24T12:34:01+01:00",
-      "category": "Politik",
-      "score": 57.95
+      "score": 56.54
     }
   ]
 }
