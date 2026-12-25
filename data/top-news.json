@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:56:33.029848+00:00",
+  "generatedAt": "2026-12-25T16:55:05.464599+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
       "published": "2026-12-25T13:16:07+01:00",
       "category": "Politik",
-      "score": 86.7,
+      "score": 86.5,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -25,53 +25,48 @@
       }
     },
     {
-      "id": "spiegel-6355ef4e5762a284",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an",
-      "link": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5#ref=rss",
-      "summary": "In seiner traditionellen Weihnachtsbotschaft lenkt Leo XIV. den Blick auf das Leid von Kindern in der Ukraine, in Gaza und im Sudan. Die Menschheit sei in der Pflicht, darauf zu reagieren.",
-      "image": "https://cdn.prod.www.spiegel.de/images/c426f35a-c78f-46f6-a9bc-fbc2cd8438c8_w1200_r1.778_fpx53.95_fpy54.97.jpg",
-      "published": "2026-12-25T13:20:00+01:00",
+      "id": "tagesschau-95f76cfb7d5972dd",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
+      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
+      "summary": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/46e772c7-ab5b-45af-ac8b-b644c210f82a/AAABoqbwA_A/AAABnSSvrFg/16x9-big/ukraine-weihnachen-feuerpause-100.jpg?width=1920",
+      "published": "2026-12-24T08:24:37+01:00",
       "category": "Politik",
-      "score": 83.83,
+      "score": 85.55,
       "coverage": {
-        "sourceCount": 2,
+        "sourceCount": 4,
         "others": [
           {
+            "source": "spiegel",
+            "title": "Ukraine: Zweitägige Waffenruhe bringt Familien in Charkiw kurze Atempause",
+            "link": "https://www.spiegel.de/ausland/ukraine-zweitaegige-waffenruhe-bringt-familien-in-charkiw-kurze-atempause-a-998bece8-9a1f-4f51-9852-71c9ee9aaac1#ref=rss"
+          },
+          {
             "source": "handelsblatt",
-            "title": "Katholische Kirche: Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-            "link": "https://www.handelsblatt.com/politik/international/katholische-kirche-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen/100280236.html"
+            "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
+            "link": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
+            "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
           }
         ]
       }
     },
     {
-      "id": "tagesschau-d9f30c3f52b8773a",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-      "summary": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/80ed989c-d3e8-47cc-9e2b-90cb8c5b8492/AAABoqwlTd4/AAABnSSvrFg/16x9-big/usa-trump-246.jpg?width=1920",
-      "published": "2026-12-25T08:40:55+01:00",
+      "id": "handelsblatt-c07b66aef6304544",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Künftige Wahlen: Fordert dieser ukrainische Kriegsheld Präsident Selenskyj heraus?",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
+      "summary": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an.",
+      "image": "https://images.handelsblatt.com/DA1FEbbqnk7B/cover/900/506/0/0/26/189/0.5/0.5/saluschni.webp",
+      "published": "2026-12-25T14:56:55+00:00",
       "category": "Politik",
-      "score": 82.64,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-            "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
-            "link": "https://www.handelsblatt.com/politik/deutschland/technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen/100280211.html"
-          }
-        ]
-      }
+      "score": 83.36
     },
     {
       "id": "tagesschau-57a24826154167cc",
@@ -83,7 +78,7 @@
       "image": "https://images.tagesschau.de/image/44afc9f8-6971-498c-b204-4d024175793a/AAABoqtDeUA/AAABnSSvrFg/16x9-big/kiew-ukraine-144.jpg?width=1920",
       "published": "2026-12-25T07:40:54+01:00",
       "category": "Politik",
-      "score": 82.48,
+      "score": 80.83,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -96,6 +91,33 @@
       }
     },
     {
+      "id": "tagesschau-5cf66d01d9f6736c",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+      "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+      "summary": "Mindestens 115 Menschen sind in den vergangenen Tagen in Kinshasa nach heftigen Regenfällen gestorben. Neben Angst vor neuen Unwettern wächst in der Hauptstadt der Demokratischen Republik Kongo die Sorge vor Krankheiten.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1920",
+      "published": "2026-12-24T21:11:33+01:00",
+      "category": "Technologie",
+      "score": 80.18,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "deutschlandfunk",
+            "title": "Afrika - 115 Tote diese Woche bei Überschwemmungen in Kongos Hauptstadt Kinshasa",
+            "link": "https://www.deutschlandfunk.de/115-tote-diese-woche-bei-ueberschwemmungen-in-kongos-hauptstadt-kinshasa-106.html"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+            "link": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
       "id": "deutschlandfunk-aded285b058f3265",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
@@ -103,9 +125,9 @@
       "link": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
       "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus. Auf die Frage von Reportern, ob ein Sturz der Regierung in Havanna das Ziel seiner Politik sei, sagte Trump lediglich, man werde sehen, was mit Kuba passiere. US-Außenminister Rubio führe derzeit Gespräche mit dem Land.",
       "image": "https://bilder.deutschlandfunk.de/38/01/91/14/38019114-c0a5-4b7e-a62b-d9ed5282f2a1/donald-trump-266-1920x1920.jpg",
-      "published": "2026-12-25T15:34:58+01:00",
+      "published": "2026-12-25T17:19:01+01:00",
       "category": "Politik",
-      "score": 77.7,
+      "score": 77.5,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -118,6 +140,42 @@
       }
     },
     {
+      "id": "spiegel-f47445700d031e3c",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Gerhard Schröder: Ex-Bundeskanzler ruft in Weihnachtsansprache zu Frieden auf – aber erwähnt Wladimir Putin mit keiner Silbe",
+      "link": "https://www.spiegel.de/politik/deutschland/gerhard-schroeder-ex-bundeskanzler-ruft-in-weihnachtsansprache-zu-frieden-auf-aber-erwaehnt-wladimir-putin-mit-keiner-silbe-a-2e1837e3-0759-4e9f-bcae-cdfbda28ade9#ref=rss",
+      "summary": "Vor einem geschmücktem Tannenbaum wirbt Altkanzler Gerhard Schröder in seiner Weihnachtsansprache für Diplomatie im Ukrainekrieg. Die Reaktionen auf die Rede fallen höchst unterschiedlich aus.",
+      "image": "https://cdn.prod.www.spiegel.de/images/108fbbc3-556a-4bb8-aa67-23311b08fdea_w1200_r1.778_fpx57.62_fpy50.jpg",
+      "published": "2026-12-25T17:19:00+01:00",
+      "category": "Politik",
+      "score": 77.5
+    },
+    {
+      "id": "spiegel-36b5eb17f802da98",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Corona-Masken: Hersteller geben auf – Vorwürfe gegen Branchenpionier",
+      "link": "https://www.spiegel.de/panorama/corona-masken-hersteller-geben-auf-vorwuerfe-gegen-branchenpionier-a-4f36b84a-7025-451d-9011-72d9aafa04a0#ref=rss",
+      "summary": "Fast alle deutschen Maskenhersteller haben nach der Pandemie aufgegeben. Ein Pionier machte weiter – und muss sich den Vorwurf gefallen lassen, Schrott verkauft zu haben.",
+      "image": "https://cdn.prod.www.spiegel.de/images/3d28876d-1ded-45a4-b108-d08b5ff9959c_w1200_r1.778_fpx46.68_fpy50.jpg",
+      "published": "2026-12-25T17:31:00+01:00",
+      "category": "Nachrichten",
+      "score": 74.67
+    },
+    {
+      "id": "handelsblatt-665ad79db459827c",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Ukraine-Krieg: Weihnachtliche Ukraine-Waffenruhe wirkt nicht an der Front",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-weihnachtliche-ukraine-waffenruhe-wirkt-nicht-an-der-front/100280183.html",
+      "summary": "Weihnachten ohne Angriffe im Hinterland, doch an der Front fliegen weiter Drohnen: Kiew und Moskau beschuldigen sich gegenseitig. Was die Waffenruhe tatsächlich gebracht hat.",
+      "image": "https://images.handelsblatt.com/Bw3xo5ukPS3A/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-weihnachten.jpg",
+      "published": "2026-12-25T13:41:47+00:00",
+      "category": "Politik",
+      "score": 74.32
+    },
+    {
       "id": "handelsblatt-fa8ded976c3aca9a",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
@@ -127,19 +185,7 @@
       "image": "https://images.handelsblatt.com/Hs6o1wg3IL0T/cover/900/506/0/0/107/106/0.5/0.5/kamele-in-china.jpg",
       "published": "2026-12-25T10:21:05+00:00",
       "category": "Wirtschaft",
-      "score": 73.17
-    },
-    {
-      "id": "spiegel-5dd5c451c2b7271b",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Kuba: Donald Trump macht Druck - doch das Regime bricht nicht",
-      "link": "https://www.spiegel.de/ausland/kuba-warum-donald-trumps-druck-das-regime-trotz-krise-nicht-bricht-a-9387659f-20a8-4045-a8dc-a5b4e92d8c14#ref=rss",
-      "summary": "Kein Sprit, kaum Strom, leere Regale: Donald Trump hat Kuba in eine der schwersten Krisen seit Jahrzehnten gestürzt. Doch das Regime gibt nicht nach – und hält so viele politische Gefangene wie nie.",
-      "image": "https://cdn.prod.www.spiegel.de/images/a7ac8b87-303d-4b65-b645-b1ee9830999b_w1200_r1.778_fpx51_fpy65.jpg",
-      "published": "2026-12-25T09:15:00+01:00",
-      "category": "Politik",
-      "score": 72.42
+      "score": 71.53
     },
     {
       "id": "deutsche-welle-d3effc80714078a7",
@@ -151,7 +197,7 @@
       "image": "https://static.dw.com/image/80295618_6.jpg",
       "published": "2026-12-25T12:28:00+00:00",
       "category": "Technologie",
-      "score": 71.94
+      "score": 70.29
     },
     {
       "id": "deutschlandfunk-39619dd8d8f92c6a",
@@ -161,9 +207,9 @@
       "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
       "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
       "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg",
-      "published": "2026-12-25T15:34:58+01:00",
+      "published": "2026-12-25T17:19:01+01:00",
       "category": "Politik",
-      "score": 69.7
+      "score": 69.5
     },
     {
       "id": "deutschlandfunk-43b104ae5ddad199",
@@ -173,9 +219,9 @@
       "link": "https://www.deutschlandfunk.de/kritik-aus-der-eu-an-neuem-us-agrargesetz-102.html",
       "summary": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht. Das kurz vor Weihnachten von Präsident Trump unterzeichnete Agrargesetz enthält eine Bestimmung, mit der die US-Regierung gegen Exporthindernisse vorgehen will.",
       "image": "https://bilder.deutschlandfunk.de/31/9d/24/90/319d2490-1371-4a11-964a-be066df48a41/oktoberfest-bier-mass-anstossen-bierkruege-100-1920x1920.jpg",
-      "published": "2026-12-25T15:34:58+01:00",
+      "published": "2026-12-25T17:19:01+01:00",
       "category": "Politik",
-      "score": 69.7
+      "score": 69.5
     },
     {
       "id": "spiegel-575b03390a61f9aa",
@@ -187,19 +233,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/7d0d7e35-cef9-47ad-abb8-59251817434b_w1200_r1.778_fpx54_fpy54.jpg",
       "published": "2026-12-25T14:21:00+01:00",
       "category": "Wirtschaft",
-      "score": 68.67
-    },
-    {
-      "id": "handelsblatt-94e9067be141f8d7",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Politiker des Jahres: „Ein Mann, der das Spiel drehen will“ – Europas bester Mann ist ein Kanadier",
-      "link": "https://www.handelsblatt.com/politik/international/geopolitik-europas-bester-mann-ist-der-kanadische-regierungschef/100275610.html",
-      "summary": "Kanadas Premier zeigt Stärken, die in unserer krisengebeutelten Zeit gebraucht werden. Er ist bereit, mit uns zusammen für den Erhalt von Freiheit, Demokratie und Souveränität zu kämpfen.",
-      "image": "https://images.handelsblatt.com/1IxBGcxow9jH/cover/900/506/0/0/0/0/0.5/0.5/menschen-des-jahres-2026politiker-cairney.jpg",
-      "published": "2026-12-25T13:00:16+00:00",
-      "category": "Wirtschaft",
-      "score": 67.38
+      "score": 67.03
     },
     {
       "id": "golem-77422520eef41bc2",
@@ -211,31 +245,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216725&amp;page=1&amp;ts=1798207081",
       "published": "2026-12-25T14:58:01+01:00",
       "category": "Politik",
-      "score": 67.19
-    },
-    {
-      "id": "handelsblatt-79659dc44382dbc4",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Inmitten eines Machtkampfs: Eisenkot trifft Netanjahu inmitten politischer Spannungen",
-      "link": "https://www.handelsblatt.com/politik/international/inmitten-eines-machtkampfs-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen/100280233.html",
-      "summary": "Israels neuer Ministerpräsident Gadi Eisenkot trifft Oppositionsführer Netanjahu – während dieser seine Anhänger zum Sturz der Regierung aufruft. Was bei dem Gespräch im Mittelpunkt stand.",
-      "image": "https://images.handelsblatt.com/6ErEclgYO30a/cover/900/506/0/0/106/105/0.5/0.5/netanjahu-und-eisenkot.jpg",
-      "published": "2026-12-25T10:49:09+00:00",
-      "category": "Politik",
-      "score": 65.56
-    },
-    {
-      "id": "golem-aa69b11dc311504a",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "World Liberty Financial: Neue Hinweise auf verdeckte Kryptozahlungen an Trump",
-      "link": "https://www.golem.de/news/world-liberty-financial-neue-hinweise-auf-verdeckte-kryptozahlungen-an-trump-2612-216722.html",
-      "summary": "Auffällige zeitliche Zusammenhänge legen nahe, dass über Donald Trumps Kryptowährungen Einfluss gekauft worden sein könnte. ( Donald Trump , Politik )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216722&amp;page=1&amp;ts=1798199822",
-      "published": "2026-12-25T12:57:02+01:00",
-      "category": "Politik",
-      "score": 65.51
+      "score": 65.54
     }
   ]
 }
