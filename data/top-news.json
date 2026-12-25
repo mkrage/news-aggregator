@@ -1,39 +1,7 @@
 {
-  "generatedAt": "2026-12-25T02:49:13.184753+00:00",
+  "generatedAt": "2026-12-25T06:33:48.250813+00:00",
   "count": 15,
   "articles": [
-    {
-      "id": "tagesschau-42c1a6199fd5da86",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-      "summary": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/a827c0b1-6158-4ef5-ae0d-fc9c0335d9f6/AAABoqiWGhs/AAABnSSvrFg/16x9-big/ukraine-russland-waffenruhe-verstoesse-100.jpg?width=1920",
-      "published": "2026-12-24T17:31:03+01:00",
-      "category": "Politik",
-      "score": 94.88,
-      "coverage": {
-        "sourceCount": 4,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
-            "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Ukraine und Russland werfen sich begrenzte Verstöße gegen Waffenruhe vor",
-            "link": "https://www.spiegel.de/ausland/ukraine-und-russland-werfen-sich-begrenzte-verstoesse-gegen-waffenruhe-vor-a-2ed3e78f-f9cb-4d1f-b125-bfe60c119f5f#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Putin – Haben keinen Vorschlag für längere Waffenruhe erhalten",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-putin-haben-keinen-vorschlag-fuer-laengere-waffenruhe-erhalten/27982126.html"
-          }
-        ]
-      }
-    },
     {
       "id": "tagesschau-5877388f4a52e4b9",
       "source": "tagesschau",
@@ -44,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/8c9d36d8-6a7a-49d9-bc69-689c4e394e11/AAABoqfdMNQ/AAABnSSvrFg/16x9-big/boston-flughafen-100.jpg?width=1920",
       "published": "2026-12-24T12:35:39+01:00",
       "category": "Nachrichten",
-      "score": 83.88,
+      "score": 83.81,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -66,7 +34,7 @@
       "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1920",
       "published": "2026-12-24T21:11:33+01:00",
       "category": "Technologie",
-      "score": 80.56,
+      "score": 80.49,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -84,16 +52,72 @@
       }
     },
     {
+      "id": "tagesschau-ae2e13105faffc3a",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+      "link": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+      "summary": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/f429fd6f-b20a-4e8c-b7c9-c51d97a7d22f/AAABoqvUshM/AAABnSSvrFg/16x9-big/bethlehem-weihnachten-mitternachtsmesse-pizzaballa-100.jpg?width=1920",
+      "published": "2026-12-25T07:12:52+01:00",
+      "category": "Politik",
+      "score": 78.71
+    },
+    {
+      "id": "spiegel-d7eebbbb3bc861d5",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+      "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
+      "summary": "Doch keine Waffenruhe im Handelsstreit? US-Präsident Trump will ein Gesetz für strengere Kontrollen von Chip-Exporten unterschreiben. China kritisiert die Entscheidung scharf und erwägt eigene Exportbeschränkungen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/a6502386-0af3-4f28-a4d8-3e6b42cb5250_w1200_r1.778_fpx66_fpy27.jpg",
+      "published": "2026-12-25T07:25:00+01:00",
+      "category": "Politik",
+      "score": 77.88,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Technologiekonflikt: China droht den USA im Chipstreit erneut mit Gegenmaßnahmen",
+            "link": "https://www.handelsblatt.com/politik/deutschland/technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen/100280211.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-427f32969cef2804",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
+      "link": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-waffenruhe-wird-weitgehend-eingehalten-100.html",
+      "summary": "Trotz der zweitägigen Waffenruhe hat es in der Ukraine in der Nacht vereinzelt Luftalarm gegeben. Betroffen waren laut der offiziellen Warn-App mehrere Regionen im Süden und Osten, darunter Mykolajiw, Teile von Dnipropetrowsk, Charkiw und die teilweise von Russland besetzten Gebiete Donezk und Saporischschja.",
+      "image": "https://bilder.deutschlandfunk.de/b2/39/07/47/b2390747-97ca-4bc8-bb9d-7f4051540260/ukraine-380-1920x1920.jpg",
+      "published": "2026-12-25T07:20:26+01:00",
+      "category": "Politik",
+      "score": 77.81,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine/100280183.html"
+          }
+        ]
+      }
+    },
+    {
       "id": "deutschlandfunk-aded285b058f3265",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
       "title": "Warnung an Havanna - Trump erhöht Druck auf Kuba",
       "link": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
-      "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus.",
+      "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus. Auf die Frage von Reportern, ob ein Sturz der Regierung in Havanna das Ziel seiner Politik sei, sagte Trump lediglich, man werde sehen, was mit Kuba passiere. US-Außenminister Rubio führe derzeit Gespräche mit dem Land.",
       "image": "https://bilder.deutschlandfunk.de/38/01/91/14/38019114-c0a5-4b7e-a62b-d9ed5282f2a1/donald-trump-266-1920x1920.jpg",
-      "published": "2026-12-25T03:40:52+01:00",
+      "published": "2026-12-25T07:20:26+01:00",
       "category": "Politik",
-      "score": 77.88,
+      "score": 77.81,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -106,53 +130,16 @@
       }
     },
     {
-      "id": "tagesschau-95f76cfb7d5972dd",
+      "id": "tagesschau-57a24826154167cc",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
-      "link": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html",
-      "summary": "Für viele Menschen in der Ukraine wird auch dieses Weihnachtsfest ein schwieriges - auch wenn eine Waffenruhe vereinbart wurde. Für einige Familien hat es allerdings ein kleines Weihnachtswunder gegeben. Von Rebecca Barth. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/46e772c7-ab5b-45af-ac8b-b644c210f82a/AAABoqbwA_A/AAABnSSvrFg/16x9-big/ukraine-weihnachen-feuerpause-100.jpg?width=1920",
-      "published": "2026-12-24T08:24:37+01:00",
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+      "summary": "An der Frontlinie scheint es sporadisch zu Kampfhandlungen zu kommen - sowohl Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es zudem vereinzelt Luftalarm.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/44afc9f8-6971-498c-b204-4d024175793a/AAABoqtDeUA/AAABnSSvrFg/16x9-big/kiew-ukraine-144.jpg?width=1920",
+      "published": "2026-12-25T05:05:58+01:00",
       "category": "Politik",
-      "score": 74.22,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Weihnachts-Feuerpause: Selenskyj will Verlängerung der Waffenruhe - Kreml bremst",
-            "link": "https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
-            "link": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "handelsblatt-2acbce97b1cd2325",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-      "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
-      "summary": "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden.",
-      "image": "https://images.handelsblatt.com/JU7EEMZDVteV/cover/900/506/0/0/313/312/0.5/0.5/us-u.s.-president-trump-and-chinese-president-xi-attend-bilatera.jpg",
-      "published": "2026-12-24T23:19:16+00:00",
-      "category": "Politik",
-      "score": 74.08,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "golem",
-            "title": "Chipkrise: China erwägt schärfere Exportkontrollen für seltene Erden",
-            "link": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html"
-          }
-        ]
-      }
+      "score": 76.95
     },
     {
       "id": "deutschlandfunk-39619dd8d8f92c6a",
@@ -162,31 +149,9 @@
       "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
       "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
       "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg",
-      "published": "2026-12-25T03:40:52+01:00",
+      "published": "2026-12-25T07:20:26+01:00",
       "category": "Politik",
-      "score": 69.88
-    },
-    {
-      "id": "deutschlandfunk-35a6c91b4919f617",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS",
-      "link": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
-      "summary": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
-      "image": "https://bilder.deutschlandfunk.de/25/d7/ae/6a/25d7ae6a-7d97-468b-981a-e6e0121c9b29/roboterarm-iss-nasa-100-1920x1920.jpg",
-      "published": "2026-12-25T03:40:52+01:00",
-      "category": "Nachrichten",
-      "score": 66.88,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
-            "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten/100280174.html"
-          }
-        ]
-      }
+      "score": 69.81
     },
     {
       "id": "spiegel-a0b52f442c4e17e2",
@@ -198,7 +163,31 @@
       "image": "https://cdn.prod.www.spiegel.de/images/89298cf3-5561-49fc-b18f-b3a67a887e5a_w1200_r1.778_fpx65.31_fpy49.99.jpg",
       "published": "2026-12-24T12:57:00+01:00",
       "category": "Politik",
-      "score": 65.61
+      "score": 62.49
+    },
+    {
+      "id": "handelsblatt-18622420a523eff4",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Regierungsbildung: Eralp zu Rot-Grün-Rot: Noch keine Einigung beim Haushalt",
+      "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-eralp-zu-rot-gruen-rot-noch-keine-einigung-beim-haushalt/100280215.html",
+      "summary": "Die Koalitionsverhandlungen zwischen Linken, Grünen und SPD in Berlin gehen in die entscheidende Phase. Diese große Hürde sieht die mögliche neue Regierende Bürgermeisterin noch.",
+      "image": "https://images.handelsblatt.com/7uCMWXuE8HQl/cover/900/506/0/0/172/172/0.5/0.5/linke-politikerin-elif-eralp.jpg",
+      "published": "2026-12-25T06:03:00+00:00",
+      "category": "Politik",
+      "score": 60.57
+    },
+    {
+      "id": "handelsblatt-5b8ab6ec2cbc3194",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Schwarz-rote Koalition: Reiche zu Reformen: „Erwartung noch einmal gestiegen“",
+      "link": "https://www.handelsblatt.com/politik/deutschland/schwarz-rote-koalition-reiche-zu-reformen-erwartung-noch-einmal-gestiegen/100280207.html",
+      "summary": "Die Bundeswirtschaftsministerin lobt die Exportstärke deutscher Unternehmen. Auch Gewerkschaften hätten sich bewegt. Jetzt sei die Politik in der Pflicht, sagt die CDU-Politikerin im dpa-Interview.",
+      "image": "https://images.handelsblatt.com/IJ3xAsMqsLzF/cover/900/506/0/0/115/114/0.5/0.5/wirtschaftsministerin-reiche.jpg",
+      "published": "2026-12-25T05:00:05+00:00",
+      "category": "Wirtschaft",
+      "score": 59.7
     },
     {
       "id": "spiegel-8fa68c5a2ef1eb35",
@@ -210,7 +199,19 @@
       "image": "https://cdn.prod.www.spiegel.de/images/8acf6bee-0f08-45c0-99ef-7da7c30521ee_w1200_r1.778_fpx51_fpy55.jpg",
       "published": "2026-12-24T19:12:00+01:00",
       "category": "Politik",
-      "score": 62.82
+      "score": 59.7
+    },
+    {
+      "id": "handelsblatt-be0015954c6f6b72",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Raumfahrt: China will 2027 neue Mondlandefähre testen",
+      "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-china-will-2027-neue-mondlandefaehre-testen/100280206.html",
+      "summary": "Noch vor 2030 will China erstmals Menschen auf den Mond bringen. Ob die dafür entwickelte Landefähre sicher auf dem Erdtrabanten arbeiten kann, soll sich schon im kommenden Jahr zeigen.",
+      "image": "https://images.handelsblatt.com/PRUla5rLUBXS/cover/900/506/0/0/107/106/0.5/0.5/mondlandefaehre-auf-einem-testgelaende-in-china.jpg",
+      "published": "2026-12-25T04:58:54+00:00",
+      "category": "Wirtschaft",
+      "score": 59.68
     },
     {
       "id": "golem-f7f0a75a2bb03ef2",
@@ -222,55 +223,19 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216718&amp;page=1&amp;ts=1798107782",
       "published": "2026-12-24T11:23:02+01:00",
       "category": "Politik",
-      "score": 62.3
+      "score": 59.18
     },
     {
-      "id": "handelsblatt-c780fc55faa38116",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine: „Der Ausblick ist düster“ – Ukraine fällt in die Rezession",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-der-ausblick-ist-duester-ukraine-faellt-in-die-rezession/100274160.html",
-      "summary": "Die russischen Angriffe treffen die ukrainische Wirtschaft hart. Ökonomen erwarten, dass sich die Krise im neuen Jahr noch verschärft. Nur ein Sektor wächst noch.",
-      "image": "https://images.handelsblatt.com/3jh6ID-NZuop/cover/900/506/0/0/3/443/0.5/0.5/17.12.2026-belgien-bruessel-der-ukrainische-praesident-wolodymyr-selenskyj-trifft-im-gebaeude-des-eu.jpg",
-      "published": "2026-12-24T08:30:04+00:00",
-      "category": "Politik",
-      "score": 61.73
-    },
-    {
-      "id": "spiegel-dfeff2779614cf6b",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Zuversicht in Krisenzeiten: Die Welt ist schlecht. Na und?",
-      "link": "https://www.spiegel.de/psychologie/zuversicht-in-krisenzeiten-die-welt-ist-schlecht-na-und-a-c3e102c0-550d-45a1-ad1b-72ab6683f62f#ref=rss",
-      "summary": "Falls Sie sich fragen, wie man angesichts der Lage zuversichtlich bleiben kann: Ich habe dafür eine Formel erfunden – Scheiße plus X. Es lohnt sich, nach dem X zu suchen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/dc00226c-5eed-4d85-9ad2-3ac6a3375798_w1141_r1.778_fpx50_fpy65.jpg",
-      "published": "2026-12-24T20:29:00+01:00",
-      "category": "Nachrichten",
-      "score": 60.89
-    },
-    {
-      "id": "handelsblatt-efa5b3377da49021",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Frankreich-Wahl: Mélenchon macht Weihnachten zum Wahlkampf",
-      "link": "https://www.handelsblatt.com/politik/international/frankreich-wahl-melenchon-macht-weihnachten-zum-wahlkampf/100279481.html",
-      "summary": "Frankreichs Linke schickt junge Anhänger mit einer Broschüre an den Weihnachtstisch. Sie sollen Oma, Onkel und Schwester für Jean-Luc Mélenchon gewinnen. Auch die Konkurrenz nutzt das Fest.",
-      "image": "https://images.handelsblatt.com/UwxzowVNEOQw/cover/900/506/0/0/184/184/0.5/0.5/jean-luc-melenchon-la-france-insoumise-lfi-candidate-in-the-2027-presidential-elections-speaks-d.jpg",
-      "published": "2026-12-24T15:22:41+00:00",
-      "category": "Politik",
-      "score": 59.46
-    },
-    {
-      "id": "deutsche-welle-5090ebf93e1df0d9",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Sudan und Äthiopien: Droht am Horn von Afrika ein neuer Krieg?",
-      "link": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-all-1119-rdf",
-      "summary": "Machtkämpfe am Horn von Afrika drohen, die Region zu erschüttern. Die Lage gleicht einem komplexen Schachspiel, bei dem der Krieg im Sudan den Nachbarstaat Äthiopien in einen größeren regionalen Konflikt hineinzieht.",
-      "image": "https://static.dw.com/image/80013741_6.jpg",
-      "published": "2026-12-24T15:28:00+00:00",
-      "category": "Nachrichten",
-      "score": 56.54
+      "id": "golem-809bfcab0ee2a795",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "Megalab München: Deutschlands Beitrag zu Intel-Technologie",
+      "link": "https://www.golem.de/news/megalab-muenchen-deutschlands-beitrag-zu-intel-technologie-2612-216592.html",
+      "summary": "Aus der Halbleiterfabrik in Magdeburg ist nichts geworden. Dennoch ist Deutschland ein wichtiger Standort für Intel. Golem hat das Megalab München besucht. Ein Bericht von Johannes Hiltscher ( Intel , Prozessor )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216592&amp;page=1&amp;ts=1798180202",
+      "published": "2026-12-25T07:30:02+01:00",
+      "category": "Panorama",
+      "score": 56.95
     }
   ]
 }
