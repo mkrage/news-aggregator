@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:55:05.464599+00:00",
+  "generatedAt": "2026-12-25T20:42:31.547927+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
       "published": "2026-12-25T13:16:07+01:00",
       "category": "Politik",
-      "score": 86.5,
+      "score": 86.73,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -34,7 +34,7 @@
       "image": "https://images.tagesschau.de/image/46e772c7-ab5b-45af-ac8b-b644c210f82a/AAABoqbwA_A/AAABnSSvrFg/16x9-big/ukraine-weihnachen-feuerpause-100.jpg?width=1920",
       "published": "2026-12-24T08:24:37+01:00",
       "category": "Politik",
-      "score": 85.55,
+      "score": 82.4,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -57,40 +57,6 @@
       }
     },
     {
-      "id": "handelsblatt-c07b66aef6304544",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Künftige Wahlen: Fordert dieser ukrainische Kriegsheld Präsident Selenskyj heraus?",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
-      "summary": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an.",
-      "image": "https://images.handelsblatt.com/DA1FEbbqnk7B/cover/900/506/0/0/26/189/0.5/0.5/saluschni.webp",
-      "published": "2026-12-25T14:56:55+00:00",
-      "category": "Politik",
-      "score": 83.36
-    },
-    {
-      "id": "tagesschau-57a24826154167cc",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-      "link": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-      "summary": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/44afc9f8-6971-498c-b204-4d024175793a/AAABoqtDeUA/AAABnSSvrFg/16x9-big/kiew-ukraine-144.jpg?width=1920",
-      "published": "2026-12-25T07:40:54+01:00",
-      "category": "Politik",
-      "score": 80.83,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Ukraine-Krieg: Kyjiw meldet zahlreiche Angriffe zu Weihnachten",
-            "link": "https://www.spiegel.de/ausland/ukraine-krieg-kyjiw-meldet-zahlreiche-angriffe-zu-weihnachten-a-33ca19f4-d42b-4aef-be8f-f9fdb621f0b9#ref=rss"
-          }
-        ]
-      }
-    },
-    {
       "id": "tagesschau-5cf66d01d9f6736c",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -100,7 +66,7 @@
       "image": "https://images.tagesschau.de/image/14652d07-fb4a-4d33-a0a1-85f1fcdb2763/AAABoqmYK70/AAABnSSvrFg/16x9-big/kongo-unwetter-100.jpg?width=1920",
       "published": "2026-12-24T21:11:33+01:00",
       "category": "Technologie",
-      "score": 80.18,
+      "score": 80.41,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -118,6 +84,52 @@
       }
     },
     {
+      "id": "handelsblatt-c07b66aef6304544",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Künftige Wahlen: Fordert dieser ukrainische Kriegsheld Präsident Selenskyj heraus?",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-fordert-dieser-kriegsheld-praesident-selenskyj-heraus/100279377.html",
+      "summary": "Bei Umfragen liegt der frühere Oberbefehlshaber Waleri Saluschnyj, bisher Botschafter in London, vorn. Nun kündigt er überraschend seine Rückkehr in die Ukraine an.",
+      "image": "https://images.handelsblatt.com/DA1FEbbqnk7B/cover/900/506/0/0/26/189/0.5/0.5/saluschni.webp",
+      "published": "2026-12-25T14:56:55+00:00",
+      "category": "Politik",
+      "score": 80.2
+    },
+    {
+      "id": "deutschlandfunk-7a805105941a007e",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Naher Osten - Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
+      "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-regelmaessige-treffen-mit-netanjahu-an-102.html",
+      "summary": "Israels neuer Ministerpräsident Eisenkot hat regelmäßige Treffen mit seinem Vorgänger, dem jetzigen Oppositionsführer Netanjahu, angekündigt. Eisenkot teilte dies nach einem Gespräch mit Netanjahu mit, über das er keine weiteren Einzelheiten bekannt gab.",
+      "image": "https://bilder.deutschlandfunk.de/NO/VA/_a/42/NOVA_a42ac2ab43f9162aa8f826961d8e0dad/craft-13587501-asset-100-1920x1920.jpg",
+      "published": "2026-12-25T21:23:07+01:00",
+      "category": "Politik",
+      "score": 77.73,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Israel: Gadi Eisenkot trifft Benjamin Netanyahu – regelmäßige Gespräche angekündigt",
+            "link": "https://www.spiegel.de/ausland/israel-gadi-eisenkot-trifft-benjamin-netanyahu-regelmaessige-gespraeche-angekuendigt-a-e6bd215a-0859-4a75-83ca-55e0abac0c8c#ref=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-7d4dad3dab46455d",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Internationale Sicherheit - \"Rücksichtslos\", \"gefährlich\", \"inakzeptabel\": Reaktionen nach Marschflugkörper-Abschuss über Finnland",
+      "link": "https://www.deutschlandfunk.de/ruecksichtslos-gefaehrlich-inakzeptabel-reaktionen-nach-marschflugkoerper-abschuss-ueber-finnland-100.html",
+      "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers über Finnland haben Verbündete des NATO-Landes das Vorgehen Moskaus verurteilt. Der Sprecher der Bundesregierung, Kornelius, erklärte, der gefährliche Vorfall unterstreiche einmal mehr, dass Russlands Angriffskrieg in der Ukraine und sein rücksichtsloses Vorgehen in ganz Europa ein Ende finden müssten.",
+      "image": "https://bilder.deutschlandfunk.de/a9/97/99/a8/a99799a8-21ae-406c-827f-b1fbe71e20b0/abschuss-finnland-100-1280x1280.jpg",
+      "published": "2026-12-25T21:23:07+01:00",
+      "category": "Politik",
+      "score": 77.73
+    },
+    {
       "id": "deutschlandfunk-aded285b058f3265",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
@@ -125,9 +137,9 @@
       "link": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
       "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus. Auf die Frage von Reportern, ob ein Sturz der Regierung in Havanna das Ziel seiner Politik sei, sagte Trump lediglich, man werde sehen, was mit Kuba passiere. US-Außenminister Rubio führe derzeit Gespräche mit dem Land.",
       "image": "https://bilder.deutschlandfunk.de/38/01/91/14/38019114-c0a5-4b7e-a62b-d9ed5282f2a1/donald-trump-266-1920x1920.jpg",
-      "published": "2026-12-25T17:19:01+01:00",
+      "published": "2026-12-25T21:23:07+01:00",
       "category": "Politik",
-      "score": 77.5,
+      "score": 77.73,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -145,11 +157,11 @@
       "sourceWeight": 0.95,
       "title": "Gerhard Schröder: Ex-Bundeskanzler ruft in Weihnachtsansprache zu Frieden auf – aber erwähnt Wladimir Putin mit keiner Silbe",
       "link": "https://www.spiegel.de/politik/deutschland/gerhard-schroeder-ex-bundeskanzler-ruft-in-weihnachtsansprache-zu-frieden-auf-aber-erwaehnt-wladimir-putin-mit-keiner-silbe-a-2e1837e3-0759-4e9f-bcae-cdfbda28ade9#ref=rss",
-      "summary": "Vor einem geschmücktem Tannenbaum wirbt Altkanzler Gerhard Schröder in seiner Weihnachtsansprache für Diplomatie im Ukrainekrieg. Die Reaktionen auf die Rede fallen höchst unterschiedlich aus.",
+      "summary": "Vor einem geschmückten Tannenbaum wirbt Altkanzler Gerhard Schröder in seiner Weihnachtsansprache für Diplomatie im Ukrainekrieg. Die Reaktionen auf die Rede fallen höchst unterschiedlich aus.",
       "image": "https://cdn.prod.www.spiegel.de/images/108fbbc3-556a-4bb8-aa67-23311b08fdea_w1200_r1.778_fpx57.62_fpy50.jpg",
       "published": "2026-12-25T17:19:00+01:00",
       "category": "Politik",
-      "score": 77.5
+      "score": 74.34
     },
     {
       "id": "spiegel-36b5eb17f802da98",
@@ -161,7 +173,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/3d28876d-1ded-45a4-b108-d08b5ff9959c_w1200_r1.778_fpx46.68_fpy50.jpg",
       "published": "2026-12-25T17:31:00+01:00",
       "category": "Nachrichten",
-      "score": 74.67
+      "score": 71.51
     },
     {
       "id": "handelsblatt-665ad79db459827c",
@@ -173,7 +185,19 @@
       "image": "https://images.handelsblatt.com/Bw3xo5ukPS3A/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-weihnachten.jpg",
       "published": "2026-12-25T13:41:47+00:00",
       "category": "Politik",
-      "score": 74.32
+      "score": 71.16
+    },
+    {
+      "id": "spiegel-2e10bb7c54594f54",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Papst Leo prangert in Weihnachtsbotschaft »schwere Verstöße gegen humanitäres Völkerrecht« an",
+      "link": "https://www.spiegel.de/panorama/papst-leo-prangert-in-weihnachtsbotschaft-schwere-verstoesse-gegen-humanitaeres-voelkerrecht-an-a-35b0d384-c551-4346-a337-a0572729edc5#ref=rss",
+      "summary": "In seiner traditionellen Weihnachtsbotschaft lenkt Leo XIV. den Blick auf das Leid von Kindern in der Ukraine, in Gaza und im Sudan. Die Menschheit sei in der Pflicht, darauf zu reagieren.",
+      "image": "https://cdn.prod.www.spiegel.de/images/c426f35a-c78f-46f6-a9bc-fbc2cd8438c8_w1200_r1.778_fpx47_fpy46.jpg",
+      "published": "2026-12-25T13:20:00+01:00",
+      "category": "Politik",
+      "score": 71.02
     },
     {
       "id": "handelsblatt-fa8ded976c3aca9a",
@@ -185,55 +209,19 @@
       "image": "https://images.handelsblatt.com/Hs6o1wg3IL0T/cover/900/506/0/0/107/106/0.5/0.5/kamele-in-china.jpg",
       "published": "2026-12-25T10:21:05+00:00",
       "category": "Wirtschaft",
-      "score": 71.53
+      "score": 68.37
     },
     {
-      "id": "deutsche-welle-d3effc80714078a7",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Papst beklagt an Weihnachten Kriege und Risiken der Technik",
-      "link": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-rdf",
-      "summary": "Mit dem Segen \"Urbi et orbi\" wendet sich der Papst an die ganze Menschheit. Dieses Jahr thematisiert Leo XIV. Risiken der Technik und die Lage in Krisengebieten. Dazu gibt es Stimmen auch deutscher Kirchen.",
-      "image": "https://static.dw.com/image/80295618_6.jpg",
-      "published": "2026-12-25T12:28:00+00:00",
-      "category": "Technologie",
-      "score": 70.29
-    },
-    {
-      "id": "deutschlandfunk-39619dd8d8f92c6a",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
-      "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
-      "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
-      "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg",
-      "published": "2026-12-25T17:19:01+01:00",
+      "id": "golem-7c479cb0a0e7044d",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
+      "link": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
+      "summary": "Die neue Strategie des US-Verteidigungsministeriums setzt stärker auf offensive Cyberoperationen. Private Unternehmen sollen dabei eine größere Rolle spielen. ( Cyberwar , Security )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216731&amp;page=1&amp;ts=1798218302",
+      "published": "2026-12-25T18:05:02+01:00",
       "category": "Politik",
-      "score": 69.5
-    },
-    {
-      "id": "deutschlandfunk-43b104ae5ddad199",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Handel - Kritik aus der EU an neuem US-Agrargesetz",
-      "link": "https://www.deutschlandfunk.de/kritik-aus-der-eu-an-neuem-us-agrargesetz-102.html",
-      "summary": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht. Das kurz vor Weihnachten von Präsident Trump unterzeichnete Agrargesetz enthält eine Bestimmung, mit der die US-Regierung gegen Exporthindernisse vorgehen will.",
-      "image": "https://bilder.deutschlandfunk.de/31/9d/24/90/319d2490-1371-4a11-964a-be066df48a41/oktoberfest-bier-mass-anstossen-bierkruege-100-1920x1920.jpg",
-      "published": "2026-12-25T17:19:01+01:00",
-      "category": "Politik",
-      "score": 69.5
-    },
-    {
-      "id": "spiegel-575b03390a61f9aa",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Deutschland ist viel besser, als die Deutschen glauben, sagt Investor Yaron Valler",
-      "link": "https://www.spiegel.de/wirtschaft/investor-yaron-valler-warum-deutschland-einer-der-besten-standorte-ist-a-b96a1113-da9b-4507-b21e-fdefde6322c2#ref=rss",
-      "summary": "Die Infrastruktur hervorragend, die Wirtschaft stark, die Unternehmen ausgezeichnet: Der israelische Investor Yaron Valler hält Deutschland für einen der besten Standorte der Welt. Nur eins müsse sich ändern.",
-      "image": "https://cdn.prod.www.spiegel.de/images/7d0d7e35-cef9-47ad-abb8-59251817434b_w1200_r1.778_fpx54_fpy54.jpg",
-      "published": "2026-12-25T14:21:00+01:00",
-      "category": "Wirtschaft",
-      "score": 67.03
+      "score": 64.98
     },
     {
       "id": "golem-77422520eef41bc2",
@@ -245,7 +233,19 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216725&amp;page=1&amp;ts=1798207081",
       "published": "2026-12-25T14:58:01+01:00",
       "category": "Politik",
-      "score": 65.54
+      "score": 62.38
+    },
+    {
+      "id": "deutsche-welle-a9744bde2b79a609",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "AfD in Sachsen-Anhalt: Widerstand gegen den Rechtsruck",
+      "link": "https://www.dw.com/de/afd-in-sachsen-anhalt-widerstand-gegen-den-rechtsruck/a-80254653?maca=de-rss-de-all-1119-rdf",
+      "summary": "Mit der AfD übernimmt eine rechtsextreme Partei erstmals die Regierung eines deutschen Bundeslandes. Wie können freie Medien, Kirchen und lokale Initiativen einer autoritären Politik entgegentreten?",
+      "image": "https://static.dw.com/image/80164706_6.jpg",
+      "published": "2026-12-25T17:53:00+00:00",
+      "category": "Politik",
+      "score": 58.65
     }
   ]
 }
