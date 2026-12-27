@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:42:32.619247+00:00",
+  "generatedAt": "2026-12-27T14:04:34.608590+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
       "published": "2026-12-27T02:45:48+01:00",
       "category": "Politik",
-      "score": 91.55,
+      "score": 91.51,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -39,14 +39,14 @@
       "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
       "published": "2026-12-27T11:11:58+01:00",
       "category": "Politik",
-      "score": 89.44,
+      "score": 89.4,
       "coverage": {
         "sourceCount": 5,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Nahost - Hisbollah bestätigt Tod ihres Generalstabschefs bei israelischem Angriff",
-            "link": "https://www.deutschlandfunk.de/hisbollah-bestaetigt-tod-ihres-generalstabschefs-bei-israelischem-angriff-102.html"
+            "title": "Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen",
+            "link": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html"
           },
           {
             "source": "spiegel",
@@ -76,7 +76,7 @@
       "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
       "published": "2026-12-27T10:37:45+01:00",
       "category": "Politik",
-      "score": 86.87,
+      "score": 86.83,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -108,7 +108,7 @@
       "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
       "published": "2026-12-27T10:38:33+01:00",
       "category": "Politik",
-      "score": 83.61,
+      "score": 83.31,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -131,6 +131,28 @@
       }
     },
     {
+      "id": "deutschlandfunk-0323d36eaddbfa5a",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nach Ende der Waffenruhe - Ukraine meldet zehn Tote nach russischen Angriffen",
+      "link": "https://www.deutschlandfunk.de/ukraine-meldet-zehn-tote-nach-russischen-angriffen-102.html",
+      "summary": "Nach Ende der Waffenruhe sind bei russischen Angriffen in der Ukraine mindestens zehn Menschen getötet worden.",
+      "image": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg",
+      "published": "2026-12-27T14:52:09+01:00",
+      "category": "Politik",
+      "score": 77.83,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Ukraine – Tote und Verletzte nach russischen Angriffen",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-tote-und-verletzte-nach-russischen-angriffen/27982126.html"
+          }
+        ]
+      }
+    },
+    {
       "id": "spiegel-df71b37d0a752bb7",
       "source": "spiegel",
       "sourceWeight": 0.95,
@@ -140,7 +162,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/a6bfb8ca-eec2-411c-806c-09b30e124ad8_w1200_r1.778_fpx46.54_fpy51.jpg",
       "published": "2026-12-27T13:56:00+01:00",
       "category": "Politik",
-      "score": 77.35,
+      "score": 77.05,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -162,19 +184,46 @@
       "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
       "published": "2026-12-27T11:29:33+00:00",
       "category": "Politik",
-      "score": 75.15
+      "score": 74.85
     },
     {
-      "id": "handelsblatt-2b23eff6f9ade3c1",
+      "id": "handelsblatt-8e56d1e2de970443",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "+++ Ukraine-Krieg +++: Ukraine – Tote und Verletzte nach russischen Angriffen",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-tote-und-verletzte-nach-russischen-angriffen/27982126.html",
-      "summary": "Ukrainische Angriffe verletzen vier Menschen in Russland +++ Ukraine: Haben russische Rüstungsfabrik angegriffen +++ Ukrainische Stellen melden zehn Tote nach russischen Angriffen +++ Der Newsblog.",
-      "image": "https://images.handelsblatt.com/vahLrPkPPjzN/cover/900/506/0/0/385/384/0.5/0.5/03.11.2026-berlin-wolodymyr-selenskyj-praesident-der-ukraine-nimmt-an-einem-gespraech-im-bundestag.jpg",
-      "published": "2026-12-27T11:28:00+00:00",
+      "title": "Ukraine-Krieg: Ukrainische Firmen stellen private Flugabwehreinheiten auf",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukrainische-firmen-stellen-private-flugabwehreinheiten-auf/100278901.html",
+      "summary": "Die Abwehr russischer Luftangriffe ist für die Ukraine eine der größten Herausforderungen des Krieges. Seit einem Jahr können auch private Akteure zum Kampf gegen Drohnen beitragen.",
+      "image": "https://images.handelsblatt.com/rsevmIplxeW9/cover/900/506/0/0/261/261/0.5/0.5/ukrainische-soldaten-in-charkiw-bereiten-drohne-vor-auf-beiden-seiten-der-front-wichtiges-kampfmaterial..jpg",
+      "published": "2026-12-27T08:33:01+00:00",
       "category": "Politik",
-      "score": 75.13
+      "score": 72.4
+    },
+    {
+      "id": "deutschlandfunk-1807f34c586f5d07",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Massenpanik - Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
+      "link": "https://www.deutschlandfunk.de/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-106.html",
+      "summary": "In Kameruns Hauptstadt Jaunde sind bei einer Massenpanik vor einem Konzert mindestens 21 Menschen ums Leben gekommen.",
+      "image": "https://bilder.deutschlandfunk.de/ea/aa/04/85/eaaa0485-822a-4346-a494-3263e75900a0/rapper-tiakola-frankreich-100-1920x1920.jpg",
+      "published": "2026-12-27T14:52:09+01:00",
+      "category": "Nachrichten",
+      "score": 71.51,
+      "coverage": {
+        "sourceCount": 3,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola",
+            "link": "https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Neun Tote bei Massenpanik in Kamerun",
+            "link": "https://www.dw.com/de/neun-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
     },
     {
       "id": "handelsblatt-4fac9f31c96704ed",
@@ -186,7 +235,7 @@
       "image": "https://images.handelsblatt.com/XiKaVASY5h-l/cover/900/506/0/0/107/107/0.5/0.5/marine-le-pen.jpg",
       "published": "2026-12-27T06:30:08+00:00",
       "category": "Politik",
-      "score": 70.99
+      "score": 70.69
     },
     {
       "id": "deutschlandfunk-aa305e88608d2f0f",
@@ -196,9 +245,9 @@
       "link": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
       "summary": "Rund 6,4 Millionen Menschen in Serbien sind heute dazu aufgerufen, einen neuen Staatspräsidenten zu wählen. Als klarer Favorit gilt der Chemieprofessor Saicic, den die bei der Parlamentswahl im Oktober erfolgreiche Studentenbewegung aufgestellt hat. Seine Wahl würde den Machtwechsel nach der Niederlage der nationalistischen SNS-Partei des Langzeitherrschers Vucic weiter festigen.",
       "image": "https://bilder.deutschlandfunk.de/4b/95/3b/64/4b953b64-d639-4ca9-88ef-ad39d804643f/wahl-serbien-stimmabgabe-saicic-100-1920x1920.jpg",
-      "published": "2026-12-27T14:32:57+01:00",
+      "published": "2026-12-27T14:52:09+01:00",
       "category": "Politik",
-      "score": 69.87
+      "score": 69.83
     },
     {
       "id": "deutschlandfunk-e24e376e2cf95b78",
@@ -208,9 +257,9 @@
       "link": "https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-100.html",
       "summary": "Sachsens Ministerpräsident Kretschmer sorgt sich um einen Vertrauensverlust der aktuellen Bundesregierung. Ein größerer Teil der Bevölkerung traue es der schwarz-roten Koalition nicht mehr zu, das Notwendige zu tun, sagte der CDU-Politiker dem Kölner Stadt-Anzeiger.",
       "image": "https://bilder.deutschlandfunk.de/0f/59/38/01/0f593801-669f-4f7b-ba68-9ab4d880626a/michael-kretschmer-cdu-100-1920x1920.jpg",
-      "published": "2026-12-27T14:32:57+01:00",
+      "published": "2026-12-27T14:52:09+01:00",
       "category": "Politik",
-      "score": 69.87,
+      "score": 69.83,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -232,7 +281,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/130fb7cd-a990-4e27-a681-c6dbfe695ba5_w1200_r1.778_fpx41.34_fpy50.jpg",
       "published": "2026-12-27T14:32:00+01:00",
       "category": "Politik",
-      "score": 69.85
+      "score": 69.55
     },
     {
       "id": "spiegel-c0d84fa563d9f864",
@@ -244,41 +293,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/e05716f0-cabc-442e-b0c7-19544a47f313_w1200_r1.778_fpx47_fpy83.jpg",
       "published": "2026-12-27T13:47:00+01:00",
       "category": "Politik",
-      "score": 69.23
-    },
-    {
-      "id": "handelsblatt-563e3200846ab93b",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/israel-mit-neuer-regierung-wadephul-an-israels-regierung-gaza-hilfe-schnell-umsetzen/100280378.html",
-      "summary": "Die neue israelische Regierung hat einen veränderten Kurs gegenüber den Palästinensern und mehr humanitäre Unterstützung für den Gazastreifen zugesagt. Wie der Bundesaußenminister die Lage sieht.",
-      "image": "https://images.handelsblatt.com/EZqvQapWf2Y8/cover/900/506/0/0/107/106/0.5/0.5/bundesaussenminister-johann-wadephul-cdu.jpg",
-      "published": "2026-12-27T04:05:05+00:00",
-      "category": "Politik",
-      "score": 68.98
-    },
-    {
-      "id": "deutschlandfunk-01e2237f1202d0d1",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Parteien - SPD-Generalsekretär Klüssendorf kündigt Kurswechsel bei Außenpolitik an",
-      "link": "https://www.deutschlandfunk.de/spd-generalsekretaer-kluessendorf-kuendigt-kurswechsel-bei-aussenpolitik-an-102.html",
-      "summary": "SPD-Generalsekretär Klüssendorf hat einen außenpolitischen Kurswechsel seiner Partei in Aussicht gestellt.",
-      "image": "https://bilder.deutschlandfunk.de/e3/35/58/e6/e33558e6-86d1-4d8d-96a1-2f523a94cf63/kluessendorf-spd-100-1920x1920.jpg",
-      "published": "2026-12-27T14:32:57+01:00",
-      "category": "Nachrichten",
-      "score": 66.87,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
-            "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss"
-          }
-        ]
-      }
+      "score": 68.92
     },
     {
       "id": "deutsche-welle-273bd4f5a13544c2",
@@ -290,7 +305,7 @@
       "image": "https://static.dw.com/image/80058605_6.jpg",
       "published": "2026-12-27T07:03:00+00:00",
       "category": "Wirtschaft",
-      "score": 63.45
+      "score": 63.14
     }
   ]
 }
