@@ -1,30 +1,88 @@
 {
-  "generatedAt": "2026-12-27T14:04:34.608590+00:00",
-  "count": 187,
+  "generatedAt": "2026-12-27T18:58:48.999332+00:00",
+  "count": 193,
   "articles": [
     {
-      "id": "tagesschau-1eee871e3d49c3db",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
-      "summary": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/fa52bc3a-4ea6-4cc4-8242-13cb81a78849/AAABorezFMM/AAABnSSvrFg/16x9-big/ebm-papst-112.jpg?width=1920",
-      "published": "2026-12-27T14:59:27+01:00",
-      "category": "Technologie",
-      "score": 59.93
-    },
-    {
-      "id": "deutschlandfunk-0323d36eaddbfa5a",
+      "id": "deutschlandfunk-3a6dc12c0741c739",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Nach Ende der Waffenruhe - Ukraine meldet zehn Tote nach russischen Angriffen",
-      "link": "https://www.deutschlandfunk.de/ukraine-meldet-zehn-tote-nach-russischen-angriffen-102.html",
-      "summary": "Nach Ende der Waffenruhe sind bei russischen Angriffen in der Ukraine mindestens zehn Menschen getötet worden.",
-      "image": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "title": "Gazastreifen - Außenminister Wadephul fordert von Israel mehr Hilfslieferungen für die Bevölkerung",
+      "link": "https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-israel-mehr-hilfslieferungen-fuer-die-bevoelkerung-100.html",
+      "summary": "Außenminister Wadephul hat die neue israelische Regierung aufgefordert, ihre Zusagen für mehr humanitäre Hilfe im Gazastreifen schnell umzusetzen.",
+      "image": "https://bilder.deutschlandfunk.de/4b/f8/f3/85/4bf8f385-e322-4100-beac-4be7647a4720/bundesaussenminister-wadephul-102-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 77.83,
+      "score": 85.98,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
+            "link": "https://www.handelsblatt.com/politik/deutschland/israel-mit-neuer-regierung-wadephul-an-israels-regierung-gaza-hilfe-schnell-umsetzen/100280378.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-19a8fb948777fab8",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Illegale Feuerwerkskörper - Roßkopf (GdP): \"Bundespolizei verstärkt Grenzkontrollen vor Silvester\"",
+      "link": "https://www.deutschlandfunk.de/rosskopf-gdp-bundespolizei-verstaerkt-grenzkontrollen-vor-silvester-100.html",
+      "summary": "Die Bundespolizei und der Zoll verstärken vor dem Jahreswechsel ihre Kontrollen an den Grenzen, um die Einfuhr illegaler Feuerwerkskörper einzudämmen.",
+      "image": "https://bilder.deutschlandfunk.de/08/f5/54/4b/08f5544b-58f0-415a-b1f7-dd3f8ed41f6f/rosskopf-gewerkschaft-der-polizei-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Panorama",
+      "score": 58.98
+    },
+    {
+      "id": "deutschlandfunk-818e7e22bea359d7",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+      "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html",
+      "summary": "Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen Spektrums seien aufgerufen, verantwortungsvoll zu handeln.",
+      "image": "https://bilder.deutschlandfunk.de/f7/3f/91/3f/f73f913f-46ec-4d50-a75e-e87f56b8b525/telavviv-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 86.98
+    },
+    {
+      "id": "deutschlandfunk-977acf7b292a84d7",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta",
+      "link": "https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-102.html",
+      "summary": "Vor der griechischen Insel Kreta ist ein Schiff mit Dutzenden Flüchtlingen an Bord gesunken.",
+      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Nachrichten",
+      "score": 58.98
+    },
+    {
+      "id": "deutschlandfunk-b7625c3e1899d31b",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
+      "link": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html",
+      "summary": "Bei russischen Angriffen in der Ukraine sind nach Angaben der dortigen Behörden zehn Menschen getötet worden. In der frontnahen Region Donezk starben nach Angaben der Regionalverwaltung vier Menschen. Die Angriffe hätten zwei Hochhäuser teilweise zerstört und zehn weitere beschädigt.",
+      "image": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 78.98
+    },
+    {
+      "id": "deutschlandfunk-a81c2ed5024459f8",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Moldau protestiert gegen Luftraumverletzungen durch russische Drohnen",
+      "link": "https://www.deutschlandfunk.de/moldau-protestiert-gegen-luftraumverletzungen-durch-russische-drohnen-100.html",
+      "summary": "Die Republik Moldau hat gegen das wiederholte Eindringen russischer Kampfdrohnen in ihren Luftraum protestiert.",
+      "image": "https://bilder.deutschlandfunk.de/79/6e/3e/86/796e3e86-e9d3-4fe4-9441-01c7d63fe8d5/flagge-moldau-100-1280x1280.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 85.98,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -44,9 +102,9 @@
       "link": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html",
       "summary": "Die islamistische Hibollah-Miliz hat nach der Tötung eines hochrangigen Kommandeurs durch Israel vor einer Eskalation gewarnt. In einer Erklärung hieß es, der Angriff werde gefährliche Konsequenzen für den Libanon und die gesamte Region haben. Auch der Iran verurteilte die Tötung von Generalstabschef Bilal Abu Issa als terroristischen Akt.",
       "image": "https://bilder.deutschlandfunk.de/19/c3/ed/fb/19c3edfb-662a-40b3-9799-7aeb3f0adaa0/libanon-israel-angriffe-102-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 89.4
+      "score": 86.98
     },
     {
       "id": "deutschlandfunk-d386c99f9de97efd",
@@ -56,9 +114,21 @@
       "link": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html",
       "summary": "In den USA mehren sich die Stimmen, die vor einem möglichen US-Einsatz gegen Kuba warnen. Wie die britische Zeitung \"The Guardian\" berichtet, gibt es aus den Reihen sowohl der Republikaner als auch der Demokraten kritische Stimmen. Zuletzt hatte die Armee Tankflugzeuge nach Florida verlegt. Außerdem war ein US-Kriegsschiff vor Kuba gesichtet worden.",
       "image": "https://bilder.deutschlandfunk.de/5f/9c/96/49/5f9c9649-5097-4411-ae21-dc4795ca7861/515875901-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 66.83
+      "score": 66.98
+    },
+    {
+      "id": "deutschlandfunk-cd60e78f44a9404f",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "\"La Boisserie\" - Anwesen von Charles de Gaulle zu historischem Denkmal erklärt",
+      "link": "https://www.deutschlandfunk.de/anwesen-von-charles-de-gaulle-zu-historischem-denkmal-erklaert-102.html",
+      "summary": "Das ehemalige Wohnhaus des früheren französischen Präsidenten de Gaulle ist zum historischen Denkmal erklärt worden.",
+      "image": "https://bilder.deutschlandfunk.de/ab/b4/07/85/abb40785-392c-49ff-bc1f-8fb9115aa4a7/la-boisserie-de-gaulle-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Nachrichten",
+      "score": 58.98
     },
     {
       "id": "deutschlandfunk-aa305e88608d2f0f",
@@ -68,21 +138,57 @@
       "link": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
       "summary": "Rund 6,4 Millionen Menschen in Serbien sind heute dazu aufgerufen, einen neuen Staatspräsidenten zu wählen. Als klarer Favorit gilt der Chemieprofessor Saicic, den die bei der Parlamentswahl im Oktober erfolgreiche Studentenbewegung aufgestellt hat. Seine Wahl würde den Machtwechsel nach der Niederlage der nationalistischen SNS-Partei des Langzeitherrschers Vucic weiter festigen.",
       "image": "https://bilder.deutschlandfunk.de/4b/95/3b/64/4b953b64-d639-4ca9-88ef-ad39d804643f/wahl-serbien-stimmabgabe-saicic-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 69.83
+      "score": 69.98
     },
     {
-      "id": "deutschlandfunk-4033b4df1c274b28",
+      "id": "deutschlandfunk-98947e77ca86b9f2",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
-      "link": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html",
-      "summary": "In Israel ist es auf einer Demonstration von tausenden Regierungsgegnern in Tel Aviv in der dritten Woche in Folge zu Ausschreitungen gekommen. Mindestens 31 Polizisten seien verletzt und 29 Tatverdächtige festgenommen worden, teilte die Polizei auf der Online-Plattform X mit.",
-      "image": "https://bilder.deutschlandfunk.de/3d/6b/f7/f2/3d6bf7f2-0552-49d0-aab3-f3fe174e6535/telaviv-demos-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "title": "Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS",
+      "link": "https://www.deutschlandfunk.de/weiterer-astronauten-einsatz-an-der-aussenseite-der-raumstation-iss-108.html",
+      "summary": "Zwei Astronauten der Internationalen Raumstation ISS haben einen weiteren Außeneinsatz begonnen.",
+      "image": "https://bilder.deutschlandfunk.de/NO/VA/_c/37/NOVA_c372626304b85da25ffb86ffdcab0557/craft-13587369-asset-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Nachrichten",
+      "score": 67.98
+    },
+    {
+      "id": "deutschlandfunk-f38a93f9f135b568",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ernährung - Bauernpräsident wirbt für tierische Erzeugnisse aus der Region",
+      "link": "https://www.deutschlandfunk.de/bauernpraesident-wirbt-fuer-tierische-erzeugnisse-aus-der-region-102.html",
+      "summary": "Der Präsident des Deutschen Bauernverbandes, Rukwied, hat dafür geworben, tierische Erzeugnisse aus der Umgebung zu beziehen.",
+      "image": "https://bilder.deutschlandfunk.de/NO/VA/_4/97/NOVA_497ad534d6416886bcc99aa848dd4060/craft-12807890-asset-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Nachrichten",
+      "score": 58.98
+    },
+    {
+      "id": "deutschlandfunk-21b9173236c0e38c",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Hacker-Szene - Chaos Computer Club Kongress in Hamburg begonnen",
+      "link": "https://www.deutschlandfunk.de/chaos-computer-club-kongress-in-hamburg-begonnen-100.html",
+      "summary": "In Hamburg hat der viertägige Jahreskongress des Chaos Computer Clubs begonnen.",
+      "image": "https://bilder.deutschlandfunk.de/32/c0/c3/9a/32c0c39a-9125-4744-b7b0-425590c9911a/chaos-computer-club-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Nachrichten",
+      "score": 58.98
+    },
+    {
+      "id": "deutschlandfunk-2c73a8267e8b599c",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Kamerun - Viele Tote und Verletzte bei Gedränge vor Konzert - Regierung spricht von Tragödie",
+      "link": "https://www.deutschlandfunk.de/viele-tote-und-verletzte-bei-gedraenge-vor-konzert-regierung-spricht-von-tragoedie-100.html",
+      "summary": "In Kameruns Hauptstadt Jaunde sind bei einer Massenpanik vor einem Konzert mindestens 21 Menschen ums Leben gekommen.",
+      "image": "https://bilder.deutschlandfunk.de/ea/aa/04/85/eaaa0485-822a-4346-a494-3263e75900a0/rapper-tiakola-frankreich-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 86.83
+      "score": 72.66
     },
     {
       "id": "deutschlandfunk-d849c17597d46d0f",
@@ -92,9 +198,21 @@
       "link": "https://www.deutschlandfunk.de/flugverkehr-nach-hisbollah-aktionen-wieder-geoeffnet-102.html",
       "summary": "In der libanesischen Hauptstadt Beirut ist der internationale Flughafen wieder geöffnet worden.",
       "image": "https://bilder.deutschlandfunk.de/95/86/6d/8d/95866d8d-d7f4-4429-ba79-beef90490dc7/hackerangriff-flughafen-beirut-100-1280x1280.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 58.83
+      "score": 58.98
+    },
+    {
+      "id": "deutschlandfunk-1ac6b5fdf4199db3",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Parteien - SPD-Politiker kündigen Kurswechsel bei Außenpolitik an",
+      "link": "https://www.deutschlandfunk.de/spd-politiker-kuendigen-kurswechsel-bei-aussenpolitik-an-100.html",
+      "summary": "Die SPD will ihre Positionen ‌in der Außen- und ⁠Sicherheitspolitik schärfen. Sowohl SPD-Generalsekretär ⁠Klüssendorf als auch der außenpolitische Sprecher der SPD, Ahmetovic, betonten, dass es eine Neujustierung brauche - ohne aber die Unterstützung der Ukraine aufzugeben.",
+      "image": "https://bilder.deutschlandfunk.de/e3/35/58/e6/e33558e6-86d1-4d8d-96a1-2f523a94cf63/kluessendorf-spd-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 69.98
     },
     {
       "id": "deutschlandfunk-c3e72de5f50f2546",
@@ -104,9 +222,9 @@
       "link": "https://www.deutschlandfunk.de/sed-opferbeauftragte-will-angriffen-auf-erinnerungskultur-entschieden-entgegentreten-100.html",
       "summary": "Die SED-Opferbeauftragte Zupke hat Widerstand gegen mögliche Angriffe auf die Erinnerungskultur angekündigt.",
       "image": "https://bilder.deutschlandfunk.de/65/d2/a9/d2/65d2a9d2-6bc9-4a8f-97d3-30d964fa37e6/zupke-berlin-opfer-sed-ddr-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 58.83
+      "score": 58.98
     },
     {
       "id": "deutschlandfunk-b7c7bc7747bc7a2a",
@@ -116,21 +234,9 @@
       "link": "https://www.deutschlandfunk.de/bald-laengere-wartezeiten-bei-einblick-in-stasi-unterlagen-100.html",
       "summary": "Beim Einblick in die Unterlagen des Staatssicherheitsdienstes der DDR dürfte es demnächst längere Wartezeiten geben. Der Präsident des Bundesarchivs, Hollmann, verwies im Gespräch mit dem Evangelischen Pressedienst auf den anhaltenden Personalabbau und begrenzte finanzielle Mittel seines Hauses.",
       "image": "https://bilder.deutschlandfunk.de/77/34/43/72/77344372-0fc5-44b7-b387-6dbdcf2a0782/stasi-akten-erfurt-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 58.83
-    },
-    {
-      "id": "deutschlandfunk-01e2237f1202d0d1",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Parteien - SPD-Generalsekretär Klüssendorf kündigt Kurswechsel bei Außenpolitik an",
-      "link": "https://www.deutschlandfunk.de/spd-generalsekretaer-kluessendorf-kuendigt-kurswechsel-bei-aussenpolitik-an-102.html",
-      "summary": "SPD-Generalsekretär Klüssendorf hat einen außenpolitischen Kurswechsel seiner Partei in Aussicht gestellt.",
-      "image": "https://bilder.deutschlandfunk.de/e3/35/58/e6/e33558e6-86d1-4d8d-96a1-2f523a94cf63/kluessendorf-spd-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Nachrichten",
-      "score": 66.83
+      "score": 58.98
     },
     {
       "id": "deutschlandfunk-e24e376e2cf95b78",
@@ -140,19 +246,9 @@
       "link": "https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-100.html",
       "summary": "Sachsens Ministerpräsident Kretschmer sorgt sich um einen Vertrauensverlust der aktuellen Bundesregierung. Ein größerer Teil der Bevölkerung traue es der schwarz-roten Koalition nicht mehr zu, das Notwendige zu tun, sagte der CDU-Politiker dem Kölner Stadt-Anzeiger.",
       "image": "https://bilder.deutschlandfunk.de/0f/59/38/01/0f593801-669f-4f7b-ba68-9ab4d880626a/michael-kretschmer-cdu-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 69.83,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Bundespolitik +++: Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“",
-            "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-koalitionsbruch-im-bund-waere-lautkretschmer-harakiri/100137034.html"
-          }
-        ]
-      }
+      "score": 69.98
     },
     {
       "id": "deutschlandfunk-66956ff635f03972",
@@ -162,9 +258,9 @@
       "link": "https://www.deutschlandfunk.de/kassen-sehen-sieben-tage-garantie-fuer-facharztbesuche-kritisch-100.html",
       "summary": "Der Spitzenverband der gesetzlichen Krankenkassen sieht in der von Bundesgesundheitsminister Linnemann angestrebten Sieben-Tage-Garantie für dringende fachärztliche Termine kein ausreichendes Instrument, um Wartezeiten nachhaltig zu verkürzen.",
       "image": "https://bilder.deutschlandfunk.de/18/5d/df/6f/185ddf6f-aec4-41bf-b5ea-e7cb5968f985/hausarzt-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 61.83
+      "score": 61.98
     },
     {
       "id": "deutschlandfunk-9636b93d409efb77",
@@ -174,9 +270,9 @@
       "link": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-102.html",
       "summary": "Die Bundesnetzagentur zeigt sich unzufrieden mit dem Baustellen-Management der Deutschen Bahn. Behördenchef Müller sagte der Rheinischen Post, zuletzt seien im Fernverkehr nur noch 17 Prozent der Baumaßnahmen angekündigt worden.",
       "image": "https://bilder.deutschlandfunk.de/FI/LE/_4/c1/FILE_4c1eac098333e205222b3d907f5df921/46830669-k-jpg-102-1280x1280.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 66.83
+      "score": 66.98
     },
     {
       "id": "deutschlandfunk-f83833310b4e2f4f",
@@ -186,21 +282,9 @@
       "link": "https://www.deutschlandfunk.de/el-ni-o-stadt-in-paraguay-wird-wegen-hochwassers-evakuiert-hitzewelle-in-bolivien-und-brasilien-100.html",
       "summary": "In Paraguay soll die Stadt Alberdi wegen drohenden Hochwassers evakuiert werden.",
       "image": "https://bilder.deutschlandfunk.de/a2/01/16/64/a2011664-f343-47f3-ba39-b5d4cc0b8bc5/paraguay-hochwasser-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 58.83
-    },
-    {
-      "id": "deutschlandfunk-9a6699e2af79a91f",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Hacker-Szene - Chaos Computer Club Kongress in Hamburg",
-      "link": "https://www.deutschlandfunk.de/chaos-computer-club-kongress-in-hamburg-100.html",
-      "summary": "In Hamburg trifft sich ab heute die Hacker-Szene.",
-      "image": "https://bilder.deutschlandfunk.de/44/b4/3e/6c/44b43e6c-f51a-47cc-acd4-7398d88b739d/kabel-computer-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Nachrichten",
-      "score": 58.83
+      "score": 58.98
     },
     {
       "id": "deutschlandfunk-28039d95ecec31ca",
@@ -210,9 +294,9 @@
       "link": "https://www.deutschlandfunk.de/osze-einigt-sich-fuer-vier-jahre-auf-vorsitzstaaten-106.html",
       "summary": "Der Ständige Rat der Organisation für Sicherheit und Zusammenarbeit in Europa hat sich für die nächsten vier Jahre auf den Vorsitz geeinigt.",
       "image": "https://bilder.deutschlandfunk.de/7d/a5/4c/de/7da54cde-4b7d-4845-aec9-350ec83245e7/osze-osce-logo-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 91.51
+      "score": 91.66
     },
     {
       "id": "deutschlandfunk-8e3d1b4dea04d546",
@@ -222,48 +306,9 @@
       "link": "https://www.deutschlandfunk.de/bundesaerztekammer-dringt-auf-boellerverbote-auf-landesebene-100.html",
       "summary": "Bundesärztekammer-Präsident Reinhardt dringt erneut darauf, den Bundesländern schon 2027 eigene Verbote von Silvesterböllern zu erlauben. Dafür fehlt bislang eine Öffnungsklausel im Sprengstoffrecht des Bundes. Wenn sich die Politik schon nicht zu einer bundesweiten Regelung durchringen könne, müssten zumindest die Länder selbst Verbote erlassen können, forderte Reinhardt.",
       "image": "https://bilder.deutschlandfunk.de/bc/03/75/0b/bc03750b-e982-4343-8f35-d48708ac8e5d/boeller-verbot-silvester-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 67.83
-    },
-    {
-      "id": "deutschlandfunk-aff73cd064a5d51f",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
-      "link": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-104.html",
-      "summary": "Nach den beiden Luftraumverletzungen in Finnland in den vergangenen Tagen meldet Polen als weiteres NATO-Land ein russisches Flugobjekt.",
-      "image": "https://bilder.deutschlandfunk.de/3a/64/b6/85/3a64b685-4fd1-488f-a6bb-11c2c1ed0d68/nato-116-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Nachrichten",
-      "score": 75.51
-    },
-    {
-      "id": "deutschlandfunk-1807f34c586f5d07",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Massenpanik - Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
-      "link": "https://www.deutschlandfunk.de/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-106.html",
-      "summary": "In Kameruns Hauptstadt Jaunde sind bei einer Massenpanik vor einem Konzert mindestens 21 Menschen ums Leben gekommen.",
-      "image": "https://bilder.deutschlandfunk.de/ea/aa/04/85/eaaa0485-822a-4346-a494-3263e75900a0/rapper-tiakola-frankreich-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Nachrichten",
-      "score": 71.51,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola",
-            "link": "https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Neun Tote bei Massenpanik in Kamerun",
-            "link": "https://www.dw.com/de/neun-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
+      "score": 67.98
     },
     {
       "id": "deutschlandfunk-044d2924bb8f30ea",
@@ -273,9 +318,9 @@
       "link": "https://www.deutschlandfunk.de/ki-veraendert-einschaetzung-nach-widerstand-selbst-bei-medizinischen-notfaellen-102.html",
       "summary": "Gängige KI-Sprachmodelle sind einer aktuellen Studie zufolge keine zuverlässigen Ratgeber in medizinischen Belangen – obwohl sie mittlerweile millionenfach dazu befragt werden. Viele Modelle gäben auf medizinische Fragen zunächst leitlinienkonforme Ratschläge, beobachteten die Wissenschaftler. Bei Widerstand rudere die KI aber schnell zurück.",
       "image": "https://bilder.deutschlandfunk.de/43/f0/db/a6/43f0dba6-f1a5-4d53-8b23-9d32aa44fa2e/digitalgipfel-in-neu-delhi-wildberger-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Wissenschaft",
-      "score": 58.83
+      "score": 58.98
     },
     {
       "id": "deutschlandfunk-7834016b447c0158",
@@ -285,33 +330,573 @@
       "link": "https://www.deutschlandfunk.de/justizministerin-hubig-fordert-tempo-bei-regulierung-von-ticket-zweitmarkt-104.html",
       "summary": "Bundesjustizministerin Hubig verlangt mehr Tempo bei der Regulierung des Zweitmarktes für Konzert- und Sport-Tickets. Es gehe darum, Spekulation und Geschäftemacherei auf Kosten der Fans zu unterbinden, sagte die SPD-Politikerin der Deutschen Presse-Agentur.",
       "image": "https://bilder.deutschlandfunk.de/67/ee/5a/bd/67ee5abd-c73d-4225-a303-5162ee4ca006/konzert-tickets-nach-corona-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 61.83
+      "score": 61.98
     },
     {
-      "id": "deutschlandfunk-32c497f787bc5f20",
+      "id": "deutschlandfunk-7de7e94e70fd8106",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS",
-      "link": "https://www.deutschlandfunk.de/weiterer-astronauten-einsatz-an-der-aussenseite-der-raumstation-iss-100.html",
-      "summary": "Zwei Astronauten der Internationalen Raumstation ISS sollen heute die Reparaturarbeiten am Kühlsystem fortsetzen.",
-      "image": "https://bilder.deutschlandfunk.de/NO/VA/_c/37/NOVA_c372626304b85da25ffb86ffdcab0557/craft-13587369-asset-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Nachrichten",
-      "score": 58.83
-    },
-    {
-      "id": "deutschlandfunk-20a19890d76f23ed",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Wetter - Bewölkt, gebietsweise Regen, in höheren Lagen Schnee, 5 bis 9 Grad",
-      "link": "https://www.deutschlandfunk.de/bewoelkt-gebietsweise-regen-in-hoeheren-lagen-schnee-5-bis-9-grad-100.html",
-      "summary": "Das Wetter: Heute viele Wolken, im Süden länger anhaltend, zeit- und gebietsweise Regen, in den höheren Lagen leichter Schneefall. Höchstwerte 5 bis 9 Grad. Morgen stark bewölkt und wechselhaft mit Schauern oder leichtem Regen. Nur zwischendurch Auflockerungen. 6 bis 12 Grad.",
+      "title": "Wetter - In der Nacht von Nordwesten aufziehender Regen - Temperaturen 8 bis 0 Grad",
+      "link": "https://www.deutschlandfunk.de/in-der-nacht-von-nordwesten-aufziehender-regen-temperaturen-8-bis-0-grad-102.html",
+      "summary": "Das Wetter: Am Abend und in der Nacht im Nordwesten einsetzender Regen, bis zum Morgen die Donauregion erreichend. Über 800 Meter Schnee. Tiefstwerte 8 bis 0 Grad.",
       "image": "https://bilder.deutschlandfunk.de/e5/f6/55/84/e5f65584-6dc2-4dce-979d-729a024cd599/wetter-grafik-nachrichten-100-768x768.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Nachrichten",
-      "score": 58.83
+      "score": 58.98
+    },
+    {
+      "id": "tagesschau-e02d925aca99b40a",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Kamerun: Mehr als 20 Tote bei Konzert in Kamerun",
+      "link": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html",
+      "summary": "Tausende Menschen wollten in Kameruns Hauptstadt zu einem Rap-Konzert. Der Andrang wurde unterschätzt, es kam zu einer Massenpanik. Die Zahl der Toten und Verletzten könnte noch steigen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/ee90da30-c000-423b-974c-e1db158aaa2a/AAABorgzzig/AAABnSSvrFg/16x9-big/konzert-jaunde-tiakola-massenpanik-100.jpg?width=1920",
+      "published": "2026-12-27T19:56:23+01:00",
+      "category": "Nachrichten",
+      "score": 72.66
+    },
+    {
+      "id": "spiegel-f65c9311f80dab40",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Krieg gegen Iran: U.S. Air Force war offenbar schlecht vorbereitet",
+      "link": "https://www.spiegel.de/ausland/krieg-gegen-iran-u-s-air-force-war-offenbar-schlecht-vorbereitet-a-c0c37dd9-4b41-467b-a22b-83d0ebd443bb#ref=rss",
+      "summary": "Zu wenig Personal, zu hoher Munitionsverbrauch: Ein neuer Report zeigt, wie die USA in den Irankrieg gestolpert sind. Die Autoren warnen, man sei »auf einen Krieg mit einem mächtigeren Rivalen wie China« nicht vorbereitet.",
+      "image": "https://cdn.prod.www.spiegel.de/images/3fb9110e-46b0-4032-a4ec-072e3d9d1153_w1200_r1.778_fpx61.98_fpy55.01.jpg",
+      "published": "2026-12-27T19:48:00+01:00",
+      "category": "Nachrichten",
+      "score": 66.85
+    },
+    {
+      "id": "tagesschau-58a0c72c6e2ee6ac",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+      "summary": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/5ff340e4-c77e-4827-ae0f-e333f7d03157/AAABori1qnM/AAABnSSvrFg/16x9-big/proteste-israel-198.jpg?width=1920",
+      "published": "2026-12-27T19:14:03+01:00",
+      "category": "Politik",
+      "score": 70.38
+    },
+    {
+      "id": "tagesschau-20630ffc3a343d91",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Nordrhein-Westfalen: Polizei findet nach Explosion Sprengstoff in Wohnhaus",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/explosion-in-juelich-100.html",
+      "summary": "Nach einer Explosion im nordrhein-westfälischen Jülich hat die Polizei Sprengstoff in einem Wohnhaus gefunden. Der 18-jährige Sohn wird vermisst, die Rettungskräfte vermuten ihn unter den Trümmern. Das Haus ist einsturzgefährdet.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/7c3243ba-fffb-43ef-a0ef-15a81f0d9c68/AAABorjPUos/AAABnSSvrFg/16x9-big/wdr-drohnenaufnahme-explosion-juelich-100.jpg?width=1920",
+      "published": "2026-12-27T19:13:00+01:00",
+      "category": "Panorama",
+      "score": 67.36
+    },
+    {
+      "id": "spiegel-0b5fc421d0a45699",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba",
+      "link": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss",
+      "summary": "Truppenbewegungen und mehrdeutige Äußerungen von Donald Trump sorgen für Verunsicherung: Steht ein US-Schlag gegen Kuba bevor? Demokraten wie Republikaner pochen auf Mitsprache im Kongress.",
+      "image": "https://cdn.prod.www.spiegel.de/images/4fdc7dcb-476a-48d3-a663-9bdc1631a25e_w1200_r1.778_fpx46_fpy34.jpg",
+      "published": "2026-12-27T19:07:00+01:00",
+      "category": "Politik",
+      "score": 86.28
+    },
+    {
+      "id": "spiegel-809b6636e05d9137",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Wal in der Ostsee: Eine Recherche zwischen Luxus und Morddrohungen",
+      "link": "https://www.spiegel.de/wissenschaft/gestrandeter-wal-in-der-ostsee-eine-recherche-zwischen-luxus-und-morddrohungen-a-2c66d4dd-51c6-4eca-bf4a-c5c4c4e9659c#ref=rss",
+      "summary": "Wie ich das Schicksal eines gestrandeten Buckelwals recherchierte – und in eine Welt aus Millionären, Verschwörungstheorien und Morddrohungen geriet.",
+      "image": "https://cdn.prod.www.spiegel.de/images/45dd3489-6115-4d0e-9426-70703d6e3cd7_w1200_r1.778_fpx38_fpy51.jpg",
+      "published": "2026-12-27T18:57:00+01:00",
+      "category": "Nachrichten",
+      "score": 58.14
+    },
+    {
+      "id": "golem-edb60d4f889c02d0",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "EUDI-Wallet: D-You vorerst \"einfach nur eine teure App\"",
+      "link": "https://www.golem.de/news/eudi-wallet-d-you-vorerst-einfach-nur-eine-teure-app-2612-216750.html",
+      "summary": "In wenigen Tagen startet die deutsche Eudi-Wallet D-You. Doch die digitale Brieftasche ist für wichtige Zwecke nicht nutzbar. Ein Bericht von Friedhelm Greis ( 40C3 , Datenschutz )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216750&amp;page=1&amp;ts=1798393982",
+      "published": "2026-12-27T18:53:02+01:00",
+      "category": "Technologie",
+      "score": 56.09
+    },
+    {
+      "id": "spiegel-fd272f39a4b0e03f",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Finnland und Russland: »Nicht erwarten, dass solche Vorfälle folgenlos bleiben«",
+      "link": "https://www.spiegel.de/ausland/finnland-und-russland-nicht-erwarten-dass-solche-vorfaelle-folgenlos-bleiben-a-ed8a2e36-5e67-4735-ac69-73cdb763b824#ref=rss",
+      "summary": "Absicht oder Versehen? Der russische Marschflugkörper über Finnland gibt Rätsel auf. Sicherheitsexperte Nico Lange sagt: »Die Flugrichtung ist ausgesprochen auffällig.«",
+      "image": "https://cdn.prod.www.spiegel.de/images/43a896c7-7ca8-4099-88ef-9d27e87bdb65_w1200_r1.778_fpx53_fpy49.jpg",
+      "published": "2026-12-27T18:21:00+01:00",
+      "category": "Nachrichten",
+      "score": 57.64
+    },
+    {
+      "id": "spiegel-5b099c6ccb246188",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Mesut Özil wehrt sich gegen Fake-Zitate über Mohamed Salah",
+      "link": "https://www.spiegel.de/sport/fussball/mesut-oezil-wehrt-sich-gegen-fake-zitate-ueber-mohamed-salah-a-518b4d9f-b424-450c-8ddb-590f41044dc3#ref=rss",
+      "summary": "Mesut Özil erklärt Mohamed Salah, wie der seinen muslimischen Glauben zu leben hat? Was einigen Medien schlüssig erscheint, entpuppt sich als Falschmeldung. Özil schaltet seinen Anwalt ein.",
+      "image": "https://cdn.prod.www.spiegel.de/images/70a81f43-ad8c-4ee5-bb63-2145524ef93b_w1200_r1.778_fpx64_fpy57.jpg",
+      "published": "2026-12-27T18:11:00+01:00",
+      "category": "Nachrichten",
+      "score": 57.5
+    },
+    {
+      "id": "spiegel-9aeca64df6d72e1c",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Carl Icahn ist offenbar kein Milliardär mehr",
+      "link": "https://www.spiegel.de/wirtschaft/grossinvestor-carl-icahn-soll-kein-milliardaer-mehr-sein-a-6446ff4c-d6ed-4629-9a41-6e9b541799e5#ref=rss",
+      "summary": "Einst stand er Pate für den skrupellosen Börsenspekulanten Gordon Gekko im Hollywoodstreifen »Wall Street«. Inzwischen hat der US-Amerikaner Carl Icahn offenbar den Großteil seines Vermögens verloren.",
+      "image": "https://cdn.prod.www.spiegel.de/images/1b0ac5c5-79ce-4d65-bb66-42a25efbe38c_w1200_r1.778_fpx52.65_fpy45.jpg",
+      "published": "2026-12-27T18:02:00+01:00",
+      "category": "Wirtschaft",
+      "score": 60.38
+    },
+    {
+      "id": "golem-239d176800519649",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "(g+) Intelligente Robotik: Die nächste KI-Revolution könnte am Fließband stattfinden",
+      "link": "https://www.golem.de/news/intelligente-robotik-die-naechste-ki-revolution-koennte-am-fliessband-stattfinden-2612-216707.html",
+      "summary": "Bei Foxconn verkürzen intelligente Roboter die Montagezeiten, bei Siemens hat KI die Produktivität einer Verpackungslinie mehr als verdoppelt. Wie lernfähige Roboter schon heute die Produktivität steigern. Von The Editorial Board ( KI , Roboter )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216707&amp;page=1&amp;ts=1798390801",
+      "published": "2026-12-27T18:00:01+01:00",
+      "category": "Technologie",
+      "score": 55.35
+    },
+    {
+      "id": "spiegel-1a8ad773e4d1963d",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Taiwan: Autofahren lernen in der Verkehrshölle",
+      "link": "https://www.spiegel.de/ausland/taiwan-autofahren-lernen-in-der-verkehrshoelle-a-42d3419e-4d7f-4a42-b80a-347088f640ba#ref=rss",
+      "summary": "Als ich in Taipeh meinen Führerschein machte, lernte ich einiges.",
+      "image": "https://cdn.prod.www.spiegel.de/images/c182ef78-ef88-4aaf-b076-45000763a2af_w1200_r1.778_fpx43_fpy76.jpg",
+      "published": "2026-12-27T17:59:00+01:00",
+      "category": "Nachrichten",
+      "score": 57.34
+    },
+    {
+      "id": "handelsblatt-d47b39f61d7b03d2",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
+      "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
+      "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation.",
+      "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
+      "published": "2026-12-27T17:54:59+00:00",
+      "category": "Politik",
+      "score": 76.11
+    },
+    {
+      "id": "spiegel-fc5220e5c671b762",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Netflix, Amazon Prime Video, Disney+, Apple TV: Wenn nicht einmal die teuerste Serie der Geschichte mehr reizt",
+      "link": "https://www.spiegel.de/kultur/tv/streamingdienste-in-der-krise-wenn-nicht-einmal-die-teuerste-serie-der-geschichte-mehr-reizt-a-95bf58f9-0783-4190-b3cf-201686371105#ref=rss",
+      "summary": "Streamingdienste wie Netflix stecken in der Krise zwischen Kunst, Kommerz und hohen Kosten. Und mit YouTube haben sie einen mächtigen Konkurrenten bekommen. Müssen wir uns von guten Serien verabschieden?",
+      "image": "https://cdn.prod.www.spiegel.de/images/1affdf1c-eb3b-406d-a870-c28774c6f554_w720_r1.778_fpx50_fpy50.jpg",
+      "published": "2026-12-27T17:49:00+01:00",
+      "category": "Technologie",
+      "score": 65.2
+    },
+    {
+      "id": "tagesschau-1bdb99dcf2a99712",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+      "summary": "Der Pullover ist zu groß, das Küchengerät wird nicht gebraucht oder das gleiche Buch liegt schon im Regal: Nicht jedes Weihnachtsgeschenk ist ein Erfolg. Wie sind die Regeln im Handel - und was die Alternativen, falls umtauschen nicht geht? Von Antonia Marquardt. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/c752223d-8131-4ec0-8597-096976d83bb0/AAABolUXSl8/AAABnSSvrFg/16x9-big/weihnachtsgeschenke-134.jpg?width=1920",
+      "published": "2026-12-27T17:28:14+01:00",
+      "category": "Nachrichten",
+      "score": 57.91
+    },
+    {
+      "id": "handelsblatt-516f5c2dd3479c6d",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
+      "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
+      "summary": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S&amp;P 500 Ende 2027 sehen.",
+      "image": "https://images.handelsblatt.com/Al706l3zIj-q/cover/900/506/0/0/0/0/0.5/0.5/wallstreet-ausblick-2027.jpg",
+      "published": "2026-12-27T17:13:10+00:00",
+      "category": "Wirtschaft",
+      "score": 59.53
+    },
+    {
+      "id": "tagesschau-a6dceb8c1f951ce8",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+      "summary": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/a9a85f3b-78a8-4b02-bfe1-ec5960bd6c0d/AAABorfhGVg/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-104.jpg?width=1920",
+      "published": "2026-12-27T17:10:27+01:00",
+      "category": "Nachrichten",
+      "score": 67.98
+    },
+    {
+      "id": "spiegel-08b548b6dc092db8",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
+      "link": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss",
+      "summary": "Unter Gadi Eisenkot zeigt Israel ein freundlicheres Gesicht. Aber wird die Welt das Land nun mit anderen Augen sehen?",
+      "image": "https://cdn.prod.www.spiegel.de/images/bc266402-d6da-4a07-8091-40bf16248e9d_w1200_r1.778_fpx63_fpy62.jpg",
+      "published": "2026-12-27T17:00:00+01:00",
+      "category": "Politik",
+      "score": 67.52
+    },
+    {
+      "id": "tagesschau-bd9002e5bf25829f",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Felix Dserschinski: Die Rückkehr eines Symbols des \"Roten Terrors\"",
+      "link": "https://www.tagesschau.de/ausland/europa/verehrung-von-felix-dserschinski-in-russland-100.html",
+      "summary": "Der \"Eiserne Felix\" war einer der gefürchtetsten Männer der frühen Sowjetunion. Dserschinskis Geheimpolizei verfolgte, folterte und ermordete. Jetzt soll seine 1991 gestürzte Statue wieder an ihren alten Platz in Moskau zurückkehren. Von S. Laack. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/a285c814-0950-4dc8-a896-c5e9833b626f/AAABop13-dU/AAABnSSvrFg/16x9-big/gedenktafel-felix-dserschinski-100.jpg?width=1920",
+      "published": "2026-12-27T16:52:15+01:00",
+      "category": "Technologie",
+      "score": 57.41
+    },
+    {
+      "id": "handelsblatt-9da0cb1cdd75fc44",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
+      "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriff-vodafone-vor-weihnachten-von-cyberangriff-getroffen/100280458.html",
+      "summary": "Der Telekommunikation-Anbieter ist Ziel eines Cyberangriffs geworden. Unbefugte verschafften sich Zugriff auf Kundeninformationen. Der Konzern informierte betroffene Kunden.",
+      "image": "https://images.handelsblatt.com/x4PM0txFGd9B/cover/900/506/0/0/417/0/0.5/0.5/vodafone.jpeg",
+      "published": "2026-12-27T16:50:29+00:00",
+      "category": "Technologie",
+      "score": 56.22
+    },
+    {
+      "id": "heise-3901946b0d296517",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "Kryptobörse Coinbase erleidet Cyberangriff",
+      "link": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/2/shutterstock_2283269045-7e1f70dfd0caf83b.jpeg",
+      "published": "2026-12-27T16:49:00+01:00",
+      "category": "Wirtschaft",
+      "score": 58.36
+    },
+    {
+      "id": "spiegel-2127d259e57c036b",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "»Tatort«-Finale heute aus Wien: »Dann sind wir Helden« im Schnellcheck",
+      "link": "https://www.spiegel.de/kultur/tv/tatort-finale-heute-aus-wien-dann-sind-wir-helden-im-schnellcheck-a-da02852b-4a79-4e62-8f76-e791559d9c79#ref=rss",
+      "summary": "Ihr Frust war unsere Lust: Adele Neuhauser und Harald Krassnitzer cruisen ein letztes Mal durch die Wiener Nacht – und mit ihnen die Hoffnung. Ein »Tatort«-Abgang mit Stil und Würde.",
+      "image": "https://cdn.prod.www.spiegel.de/images/d7539259-ffb8-45b7-9c06-c7b189331589_w1200_r1.778_fpx46.64_fpy49.98.jpg",
+      "published": "2026-12-27T16:49:00+01:00",
+      "category": "Nachrichten",
+      "score": 56.36
+    },
+    {
+      "id": "spiegel-af2644b9de373d0e",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Karin Hanczewski fürchtet, dass Rollenbilder im TV wieder enger werden",
+      "link": "https://www.spiegel.de/kultur/tv/karin-hanczewski-fuerchtet-dass-rollenbilder-im-tv-wieder-enger-werden-a-1eab0d56-0aee-47c2-b546-c6c988bec009#ref=rss",
+      "summary": "Vor fünf Jahren outete sie sich mit 184 anderen Schauspielerinnen und Schauspielern. Trotz positiver Erfahrungen sieht Karin Hanczewski die Gefahr eines Backlashs bei Geschlechterdarstellungen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/f8be49ef-275c-4dac-91e0-0538d48ed7dc_w1200_r1.778_fpx55.35_fpy49.jpg",
+      "published": "2026-12-27T16:44:00+01:00",
+      "category": "Technologie",
+      "score": 56.29
+    },
+    {
+      "id": "spiegel-42b728219953d3c6",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
+      "link": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss",
+      "summary": "Die Ukraine hat erneut eine im eigenen Land entwickelte ballistische Rakete vom Typ FP-7 eingesetzt – diesmal angeblich im russischen Hinterland.",
+      "image": "https://cdn.prod.www.spiegel.de/images/df5c334e-2b8e-4bf5-8e10-04ff6b461028_w1200_r1.778_fpx60.67_fpy54.99.jpg",
+      "published": "2026-12-27T16:40:00+01:00",
+      "category": "Politik",
+      "score": 75.24
+    },
+    {
+      "id": "spiegel-2ffcac2c1be25b16",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Friedrich Merz: Meinungsforscher sieht Kurs des Kanzlers als Treiber für AfD-Aufstieg",
+      "link": "https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97#ref=rss",
+      "summary": "Schonungslose Analyse von Meinungsforscher Matthias Jung in einem Interview: Durch »eklatante handwerkliche Defizite« habe Friedrich Merz sein Image ramponiert. Das Vertrauen in die Wirtschaftskompetenz der Union sei dahin.",
+      "image": "https://cdn.prod.www.spiegel.de/images/692ed16c-05e8-4f64-956a-1265dc23b629_w1200_r1.778_fpx50_fpy53.jpg",
+      "published": "2026-12-27T16:34:00+01:00",
+      "category": "Wirtschaft",
+      "score": 59.16
+    },
+    {
+      "id": "tagesschau-7bccfa5fb7182f81",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Mindestens vier Tote bei russischen Angriffen in der Ukraine",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+      "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens vier Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+      "published": "2026-12-27T16:19:49+01:00",
+      "category": "Politik",
+      "score": 78.98
+    },
+    {
+      "id": "handelsblatt-5bb9d4a333f9b74d",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Geschäftskunden: Qonto, Kontist, Revolut – Fintechs drängen ins Business Banking",
+      "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/geschaeftskunden-qonto-kontist-revolut-fintechs-draengen-ins-business-banking/100274173.html",
+      "summary": "Im Kreditgeschäft mit dem Mittelstand konnten sich Fintechs bislang kaum etablieren. Nun setzen sie auf Kontoführung und Zahlungsverkehr für Klein- und Gewerbekunden. Haben sie dort bessere Chancen?",
+      "image": "https://images.handelsblatt.com/ePhBJuOgIs48/cover/900/506/0/0/0/0/0.5/0.5/fintechs-business-banking-sara-koenemann.png",
+      "published": "2026-12-27T16:17:40+00:00",
+      "category": "Technologie",
+      "score": 55.76
+    },
+    {
+      "id": "heise-010e373933a13da8",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+      "link": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/7/3/Gegenhuber-Judmayer-99d4985d3af68ea1.jpeg",
+      "published": "2026-12-27T16:04:00+01:00",
+      "category": "Technologie",
+      "score": 54.74
+    },
+    {
+      "id": "deutsche-welle-6acb0bda7b7076cd",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+      "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf",
+      "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+      "image": "https://static.dw.com/image/80301288_6.jpg",
+      "published": "2026-12-27T15:55:00+00:00",
+      "category": "Politik",
+      "score": 86.28
+    },
+    {
+      "id": "golem-f82f1ad34d615161",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "KI kann keine Dächer decken: Digitalminister Wildberger rät zur Lehre",
+      "link": "https://www.golem.de/news/ki-kann-keine-daecher-decken-digitalminister-wildberger-raet-zur-lehre-2612-216746.html",
+      "summary": "Der Digitalminister sieht im Handwerk einen vergleichsweise stabilen Weg durch den KI-Wandel. Studien stützen diese Einschätzung mit Einschränkungen. ( Karsten Wildberger , KI )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216746&amp;page=1&amp;ts=1798383001",
+      "published": "2026-12-27T15:50:01+01:00",
+      "category": "Politik",
+      "score": 56.54
+    },
+    {
+      "id": "tagesschau-62e0346ee49d8c2c",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Noch schnell tanken vor dem Jahreswechsel?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+      "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?[ mehr ]",
+      "image": "https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1920",
+      "published": "2026-12-27T15:45:22+01:00",
+      "category": "Nachrichten",
+      "score": 56.48
+    },
+    {
+      "id": "handelsblatt-0d7307e7c8ae549f",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Geldanlage: Rally an Spaniens Aktienmarkt – auch nach dem Regierungswechsel?",
+      "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-rally-an-spaniens-aktienmarkt-auch-nach-dem-regierungswechsel/100278214.html",
+      "summary": "Nach dem Rekordjahr 2025 verzeichnet der spanische Aktienmarkt auch in diesem Jahr eine solide Wertentwicklung. Jetzt steht im Land ein Regierungswechsel an. Worauf es ankommt.",
+      "image": "https://images.handelsblatt.com/bhmv5ma466FX/cover/900/506/0/0/313/312/0.5/0.5/demonstrators-shout-slogans-as-they-pack-sant-jaume-square-in-barcelona-on-november-30-2026-to-prot.jpg",
+      "published": "2026-12-27T15:43:27+00:00",
+      "category": "Politik",
+      "score": 58.29
+    },
+    {
+      "id": "handelsblatt-568817ed78e6ab8b",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Vergesellschaftung: Vonovia-Chef will nicht mehr mit Linke sprechen",
+      "link": "https://www.handelsblatt.com/politik/deutschland/vergesellschaftung-vonovia-chef-will-nicht-mehr-mit-linke-sprechen/100280441.html",
+      "summary": "Ein geplantes Gespräch über Berlins Wohnungspolitik platzte im Oktober kurzfristig. Nun lehnt Vonovia-Chef Luka Mucic weitere Gespräche mit der Linken vorerst ab.",
+      "image": "https://images.handelsblatt.com/iPspWn4EwLu3/cover/900/506/0/0/107/106/0.5/0.5/vonovia-chef-luka-mucic.jpg",
+      "published": "2026-12-27T15:36:36+00:00",
+      "category": "Wirtschaft",
+      "score": 58.19
+    },
+    {
+      "id": "spiegel-3477191029f52b0b",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Wolfram Weimer: Ärger um Kulturpolitik und die Frage nach Kunst und Freiheit",
+      "link": "https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss",
+      "summary": "Staatsminister Wolfram Weimer ist konservativ. Der Kulturbetrieb ist es überwiegend nicht. Zu welchen Auffahrunfällen das führt und was das für die Milliarden Euro bedeutet, die es zu verteilen gibt.",
+      "image": "https://cdn.prod.www.spiegel.de/images/bc124764-a6b1-4bf0-9b00-32e4b633e07d_w1200_r1.778_fpx49_fpy44.jpg",
+      "published": "2026-12-27T15:31:00+01:00",
+      "category": "Politik",
+      "score": 58.28
+    },
+    {
+      "id": "spiegel-29f1dcacc7b32a7c",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Jeffrey Epstein: Bill Gates, Bill Clinton, Donald Trump - alle wollten zu ihm",
+      "link": "https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss",
+      "summary": "Trump, Clinton, Gates und Royals: Die Epstein-Files zeigen, wie bereitwillig sich die Weltelite mit einem verurteilten Sexualstraftäter einließ. Geschenke, Gefälligkeiten, Geschäfte – und keiner will etwas gewusst haben.",
+      "image": "https://cdn.prod.www.spiegel.de/images/64f7fe74-49a3-47bc-b2d0-a1f8716c3010_w1200_r1.778_fpx50_fpy52.jpg",
+      "published": "2026-12-27T15:27:00+01:00",
+      "category": "Politik",
+      "score": 66.22
+    },
+    {
+      "id": "spiegel-6f7f6d4f0c6888d1",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Frühgeburt – zwischen Leben und Tod: »Das Herz des Jungen hat einfach weitergeschlagen«",
+      "link": "https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss",
+      "summary": "Extrem frühgeborene Kinder sind dem Tod manchmal näher als dem Leben. Die Neonatologin Katja Schneider erlebt regelmäßig solche Grenzsituationen. Und manchmal Wendungen, die sie nie für möglich gehalten hätte.",
+      "image": "https://cdn.prod.www.spiegel.de/images/94954998-82cc-4fca-9b22-122dfb558bac_w1200_r1.778_fpx44_fpy39.jpg",
+      "published": "2026-12-27T15:24:00+01:00",
+      "category": "Technologie",
+      "score": 55.18
+    },
+    {
+      "id": "spiegel-ab019c87db86e9e9",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Eiskunstlauf: Tatjana Tarassowa – russische Trainerin mit 79 Jahren tot",
+      "link": "https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss",
+      "summary": "Sie brachte Olympiasieger, Welt- und Europameister im Eiskunstlauf hervor und wurde selbst in die »Hall of Fame« des Sports aufgenommen. Nun ist die russische Trainerinnenlegende Tatjana Tarassowa gestorben.",
+      "image": "https://cdn.prod.www.spiegel.de/images/70034146-a953-4850-854c-4abfd9df4d6d_w1200_r1.778_fpx39_fpy45.jpg",
+      "published": "2026-12-27T15:23:00+01:00",
+      "category": "Nachrichten",
+      "score": 55.17
+    },
+    {
+      "id": "handelsblatt-c9d3264e3b05c9f9",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
+      "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
+      "summary": "Weder Sorgen vor einem Ende des KI-Booms noch die hohe Staatsverschuldung schrecken Anleger ab, beobachtet Jakob Blume. Sie kaufen im großen Stil US-Wertpapiere – und stützen so den Dollar.",
+      "image": "https://images.handelsblatt.com/tNNU7U3MRjYH/cover/900/506/0/0/0/0/0.5/0.5/maerkte-insight.png",
+      "published": "2026-12-27T15:16:22+00:00",
+      "category": "Technologie",
+      "score": 54.91
+    },
+    {
+      "id": "heise-484e14d29a23389d",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "40C3: Datenschutz könnte unter den Omnibus geraten",
+      "link": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Der bekannte österreichische Datenschutzaktivist Max Schrems warnt beim Chaos Communication Congress vor heimlichem Aushöhlen der Datenschutzrechte.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/5/4/Schrems-C3_DSC6496_1-3083bb3b10b69ec0.png",
+      "published": "2026-12-27T15:15:00+01:00",
+      "category": "Technologie",
+      "score": 54.06
+    },
+    {
+      "id": "golem-b9c7b644e6eaa2ae",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "Jailbreak: Neue PS5-Firmware nach nur neun Tagen geknackt",
+      "link": "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html",
+      "summary": "Jailbreaks sind schon immer ein Katz-und-Maus-Spiel gewesen. Sony versucht sie mit mehr Updates zu verhindern - wegen KI mit mäßigem Erfolg. ( Playstation 5 , Sony )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216749&amp;page=1&amp;ts=1798380722",
+      "published": "2026-12-27T15:12:02+01:00",
+      "category": "Technologie",
+      "score": 53.02
+    },
+    {
+      "id": "spiegel-6af3984d4aa7b094",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ernesto Colnago: Gründer des italienischen Radherstellers mit 94 Jahren gestorben",
+      "link": "https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss",
+      "summary": "Fünfmal gewann Tadej Pogačar auf Rädern von Colnago die Tour de France. Nun ist der Gründer des Herstellers gestorben: Ernesto Colnago wurde 94 Jahre alt. Pogačar würdigt ihn als »eine wahre Legende unseres Sports«.",
+      "image": "https://cdn.prod.www.spiegel.de/images/247006cf-1121-4232-b481-fd7735076ec0_w1200_r1.778_fpx48_fpy45.jpg",
+      "published": "2026-12-27T15:08:00+01:00",
+      "category": "Nachrichten",
+      "score": 54.96
+    },
+    {
+      "id": "handelsblatt-abc800ae427a54a9",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
+      "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
+      "summary": "Straßenblockaden, Hisbollah-Proteste und israelische Luftangriffe: Der Libanon kommt nicht zur Ruhe. Droht eine weitere Eskalation?",
+      "image": "https://images.handelsblatt.com/ckbym6P1xWbW/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-libanon.jpg",
+      "published": "2026-12-27T15:02:14+00:00",
+      "category": "Politik",
+      "score": 65.71
+    },
+    {
+      "id": "deutsche-welle-54fdacc83143d974",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Mehr als 20 Tote bei Massenpanik in Kamerun",
+      "link": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
+      "summary": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen mindestens 21 Menschen ums Leben.",
+      "image": "https://static.dw.com/image/80300905_6.jpg",
+      "published": "2026-12-27T15:01:00+00:00",
+      "category": "Nachrichten",
+      "score": 72.66
+    },
+    {
+      "id": "tagesschau-1eee871e3d49c3db",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+      "summary": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/fa52bc3a-4ea6-4cc4-8242-13cb81a78849/AAABorezFMM/AAABnSSvrFg/16x9-big/ebm-papst-112.jpg?width=1920",
+      "published": "2026-12-27T14:59:27+01:00",
+      "category": "Technologie",
+      "score": 55.84
+    },
+    {
+      "id": "handelsblatt-2aec9ef63581684c",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Immobilien: „Warum Mieten für Wohlhabende deckeln?“ – Vonovia-Chef will Mieten stärker ans Einkommen koppeln",
+      "link": "https://www.handelsblatt.com/politik/deutschland/immobilien-vonovia-chef-will-mieten-staerker-ans-einkommen-koppeln/100280436.html",
+      "summary": "Luka Mucic spricht sich für eine umfassende Reform des Mietrechts zulasten von Gutverdienern aus. Diskussionen mit den Linken schließt der Vonovia-Chef dagegen vorerst aus.",
+      "image": "https://images.handelsblatt.com/dHRcoXeV0wku/cover/900/506/0/0/379/246/0.5/0.5/hauptversammlung-des-wohnungsunternehmens-vonovia-nur-far-redaktionelle-zwecke-editorial-use.jpg",
+      "published": "2026-12-27T14:50:54+00:00",
+      "category": "Wirtschaft",
+      "score": 58.19
+    },
+    {
+      "id": "handelsblatt-bac5820aee56f4da",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Kommentar: Trumps riskantes Kuba-Kalkül",
+      "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-trumps-riskantes-kuba-kalkuel/100280423.html",
+      "summary": "Die Anzeichen für eine US-Militäroperation auf Kuba verdichten sich. Wie so oft dürfte der US-Präsident die Folgen nicht zu Ende gedacht haben. Doch das macht sie nicht weniger riskant.",
+      "image": "https://images.handelsblatt.com/29rTnpLG4fXm/cover/900/506/0/0/313/312/0.5/0.5/protest-gegen-eine-drohende-us-intervention-in-kuba.jpg",
+      "published": "2026-12-27T14:48:11+00:00",
+      "category": "Politik",
+      "score": 65.52
     },
     {
       "id": "spiegel-609d2b0981ea3c12",
@@ -323,7 +908,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/6e0eee5e-7521-484d-8d15-c848404ae354_w1200_r1.778_fpx33.34_fpy50.jpg",
       "published": "2026-12-27T14:46:00+01:00",
       "category": "Nachrichten",
-      "score": 58.74
+      "score": 67.36
     },
     {
       "id": "golem-a5302b23f28d8eda",
@@ -335,7 +920,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216747&amp;page=1&amp;ts=1798378982",
       "published": "2026-12-27T14:43:02+01:00",
       "category": "Technologie",
-      "score": 56.7
+      "score": 52.61
     },
     {
       "id": "spiegel-eeef991f9379e7af",
@@ -347,7 +932,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/130fb7cd-a990-4e27-a681-c6dbfe695ba5_w1200_r1.778_fpx41.34_fpy50.jpg",
       "published": "2026-12-27T14:32:00+01:00",
       "category": "Politik",
-      "score": 69.55
+      "score": 65.46
     },
     {
       "id": "spiegel-f408370503631bdd",
@@ -359,7 +944,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/ce8541b5-1c6c-4dbc-86d0-3eb61f8b8d5c_w1200_r1.778_fpx46.77_fpy55.jpg",
       "published": "2026-12-27T14:31:00+01:00",
       "category": "Wirtschaft",
-      "score": 61.53
+      "score": 57.45
     },
     {
       "id": "spiegel-df71b37d0a752bb7",
@@ -367,11 +952,11 @@
       "sourceWeight": 0.95,
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
       "link": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss",
-      "summary": "Die Grünen wollen die Prüfung eines AfD-Verbots zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
+      "summary": "Die Grünen wollen die Prüfung eines AfD-Verbotsantrags zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
       "image": "https://cdn.prod.www.spiegel.de/images/a6bfb8ca-eec2-411c-806c-09b30e124ad8_w1200_r1.778_fpx46.54_fpy51.jpg",
       "published": "2026-12-27T13:56:00+01:00",
       "category": "Politik",
-      "score": 77.05,
+      "score": 72.96,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -384,18 +969,6 @@
       }
     },
     {
-      "id": "tagesschau-62e0346ee49d8c2c",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Noch schnell tanken vor dem Jahreswechsel?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
-      "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?[ mehr ]",
-      "image": "https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1920",
-      "published": "2026-12-27T13:51:28+01:00",
-      "category": "Nachrichten",
-      "score": 58.98
-    },
-    {
       "id": "golem-04c8838bb4f4e8c7",
       "source": "golem",
       "sourceWeight": 0.85,
@@ -405,19 +978,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216748&amp;page=1&amp;ts=1798375802",
       "published": "2026-12-27T13:50:02+01:00",
       "category": "Wirtschaft",
-      "score": 58.96
-    },
-    {
-      "id": "deutsche-welle-c4f5b2ee8f1d51ee",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Neun Tote bei Massenpanik in Kamerun",
-      "link": "https://www.dw.com/de/neun-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf",
-      "summary": "Deutlich mehr Menschen als erwartet wollten das Konzert des französischen Rappers Tiakola in Kameruns Hauptstadt Jaunde sehen. Inmitten des Besucheransturms kamen offenbar mindestens neun junge Frauen ums Leben.",
-      "image": "https://static.dw.com/image/80300905_6.jpg",
-      "published": "2026-12-27T13:50:00+00:00",
-      "category": "Nachrichten",
-      "score": 71.51
+      "score": 54.88
     },
     {
       "id": "spiegel-c0d84fa563d9f864",
@@ -429,7 +990,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/e05716f0-cabc-442e-b0c7-19544a47f313_w1200_r1.778_fpx47_fpy83.jpg",
       "published": "2026-12-27T13:47:00+01:00",
       "category": "Politik",
-      "score": 68.92
+      "score": 64.84
     },
     {
       "id": "handelsblatt-2b23eff6f9ade3c1",
@@ -441,7 +1002,7 @@
       "image": "https://images.handelsblatt.com/vahLrPkPPjzN/cover/900/506/0/0/385/384/0.5/0.5/03.11.2026-berlin-wolodymyr-selenskyj-praesident-der-ukraine-nimmt-an-einem-gespraech-im-bundestag.jpg",
       "published": "2026-12-27T13:46:00+00:00",
       "category": "Politik",
-      "score": 77.83
+      "score": 85.98
     },
     {
       "id": "spiegel-6f4914b55e3f1f00",
@@ -453,7 +1014,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/7bebe716-e778-4fbd-b2e7-ed8dac42c3f8_w1200_r1.778_fpx37_fpy42.jpg",
       "published": "2026-12-27T13:43:00+01:00",
       "category": "Technologie",
-      "score": 57.87
+      "score": 53.78
     },
     {
       "id": "tagesschau-c564bd803cc761f6",
@@ -465,7 +1026,7 @@
       "image": "https://images.tagesschau.de/image/783f6cd0-5eb6-4d34-808b-3082b9224a4c/AAABorH2Z_k/AAABnSSvrFg/16x9-big/bad-saarow-100.jpg?width=1920",
       "published": "2026-12-27T13:38:43+01:00",
       "category": "Nachrichten",
-      "score": 58.81
+      "score": 54.72
     },
     {
       "id": "handelsblatt-3414e4b9b9be2915",
@@ -477,7 +1038,7 @@
       "image": "https://images.handelsblatt.com/whLjtmniy2b-/cover/900/506/0/0/107/106/0.5/0.5/coinbase.jpeg",
       "published": "2026-12-27T13:24:53+00:00",
       "category": "Wirtschaft",
-      "score": 60.45
+      "score": 56.36
     },
     {
       "id": "golem-74ed5e6d81c01064",
@@ -489,19 +1050,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216745&amp;page=1&amp;ts=1798374241",
       "published": "2026-12-27T13:24:01+01:00",
       "category": "Technologie",
-      "score": 55.6
-    },
-    {
-      "id": "handelsblatt-5bc0c9b27863a3b9",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Immobilien: Vonovia-Chef Mucic – Gespräche mit der Linken derzeit nicht sinnvoll",
-      "link": "https://www.handelsblatt.com/politik/deutschland/vonovia-chef-mucic-gespraeche-mit-der-linken-derzeit-nicht-sinnvoll/100280436.html",
-      "summary": "Vonovia-Chef Luka Mucic will nicht weiter mit der Linken in Berlin über die Vergesellschaftung von Wohnungen verhandeln. Er wirft der Partei diffamierende Sprache vor.",
-      "image": "https://images.handelsblatt.com/dHRcoXeV0wku/cover/900/506/0/0/379/246/0.5/0.5/hauptversammlung-des-wohnungsunternehmens-vonovia-nur-far-redaktionelle-zwecke-editorial-use.jpg",
-      "published": "2026-12-27T13:22:22+00:00",
-      "category": "Wirtschaft",
-      "score": 60.41
+      "score": 51.52
     },
     {
       "id": "spiegel-58ca22088dc77a50",
@@ -513,19 +1062,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/bb67b0d9-7149-48f8-8f6a-18522603f244_w1200_r1.778_fpx63.33_fpy45.jpg",
       "published": "2026-12-27T13:22:00+01:00",
       "category": "Nachrichten",
-      "score": 57.58
-    },
-    {
-      "id": "handelsblatt-abc800ae427a54a9",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
-      "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
-      "summary": "Straßenblockaden, Hisbollah-Proteste und israelische Luftangriffe: Der Libanon kommt nicht zur Ruhe. Droht eine weitere Eskalation?",
-      "image": "https://images.handelsblatt.com/ckbym6P1xWbW/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-libanon.jpg",
-      "published": "2026-12-27T13:19:06+00:00",
-      "category": "Politik",
-      "score": 68.37
+      "score": 53.49
     },
     {
       "id": "handelsblatt-6d08e7a2ef27da81",
@@ -537,19 +1074,7 @@
       "image": "https://images.handelsblatt.com/fvYsSOZ7F8O0/cover/900/506/0/0/319/319/0.5/0.5/families-play-on-swings-at-a-park-in-beijing-on-march-7-2026.-the-worldaposs-second-most-populous.jpg",
       "published": "2026-12-27T13:17:06+00:00",
       "category": "Technologie",
-      "score": 57.34
-    },
-    {
-      "id": "handelsblatt-137565b8aa530175",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Vergesellschaftung: Bericht: Vonovia-Chef will nicht mehr mit Linke sprechen",
-      "link": "https://www.handelsblatt.com/politik/deutschland/vergesellschaftung-bericht-vonovia-chef-will-nicht-mehr-mit-linke-sprechen/100280441.html",
-      "summary": "Ein geplantes Gespräch über Berlins Wohnungspolitik platzte im Oktober kurzfristig. Nun lehnt Vonovia-Chef Luka Mucic weitere Gespräche mit der Linken vorerst ab.",
-      "image": "https://images.handelsblatt.com/iPspWn4EwLu3/cover/900/506/0/0/107/106/0.5/0.5/vonovia-chef-luka-mucic.jpg",
-      "published": "2026-12-27T13:15:52+00:00",
-      "category": "Wirtschaft",
-      "score": 60.41
+      "score": 53.25
     },
     {
       "id": "handelsblatt-bf58710731d8ab76",
@@ -561,7 +1086,7 @@
       "image": "https://images.handelsblatt.com/Q2u13yttzO1a/cover/900/506/0/0/107/106/0.5/0.5/person-mit-geldbuendel.jpg",
       "published": "2026-12-27T13:11:05+00:00",
       "category": "Wissenschaft",
-      "score": 57.26
+      "score": 53.17
     },
     {
       "id": "spiegel-ef2d918133011570",
@@ -573,7 +1098,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/58066e12-1875-491f-bc85-c4af27012145_w1200_r1.778_fpx52.66_fpy55.01.jpg",
       "published": "2026-12-27T12:59:00+01:00",
       "category": "Nachrichten",
-      "score": 57.26
+      "score": 53.17
     },
     {
       "id": "golem-e8e70d697f3b5104",
@@ -585,7 +1110,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216744&amp;page=1&amp;ts=1798372262",
       "published": "2026-12-27T12:51:02+01:00",
       "category": "Technologie",
-      "score": 55.15
+      "score": 51.06
     },
     {
       "id": "handelsblatt-e62191b800fe001b",
@@ -597,7 +1122,7 @@
       "image": "https://images.handelsblatt.com/QzWkRftijcMQ/cover/900/506/0/0/0/625/0.5/0.5/archiv-12.05.2026-belgien-bruessel-der-finnische-verteidigungsminister-antti-haekkaenen-spricht-mi.jpg",
       "published": "2026-12-27T12:48:56+00:00",
       "category": "Wirtschaft",
-      "score": 75.51
+      "score": 65.86
     },
     {
       "id": "handelsblatt-72288de9738a3b6b",
@@ -609,7 +1134,7 @@
       "image": "https://images.handelsblatt.com/FWPyvX0bxIis/cover/900/506/0/0/0/625/0.5/0.5/jeannette-zu-fuerstenberg.jpg",
       "published": "2026-12-27T12:44:36+00:00",
       "category": "Wirtschaft",
-      "score": 59.89
+      "score": 55.8
     },
     {
       "id": "handelsblatt-2ef75e32828f3fcc",
@@ -621,7 +1146,7 @@
       "image": "https://images.handelsblatt.com/VKWIkSKqXdhF/cover/900/506/0/0/309/308/0.5/0.5/archiv-28.06.2025-china-peking-an-der-vorderseite-des-chinesischen-handelsministeriums-steht-an.jpg",
       "published": "2026-12-27T12:41:40+00:00",
       "category": "Politik",
-      "score": 67.85
+      "score": 63.76
     },
     {
       "id": "spiegel-309b45d1c97f3efa",
@@ -633,7 +1158,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/00fbe61e-4d67-43e7-8d61-4d827779d910_w1200_r1.778_fpx36_fpy51.jpg",
       "published": "2026-12-27T12:37:00+01:00",
       "category": "Nachrichten",
-      "score": 56.95
+      "score": 52.86
     },
     {
       "id": "golem-469008e83943e5ba",
@@ -645,7 +1170,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216740&amp;page=1&amp;ts=1798370462",
       "published": "2026-12-27T12:21:02+01:00",
       "category": "Technologie",
-      "score": 54.73
+      "score": 50.64
     },
     {
       "id": "handelsblatt-f13d4af3a9c15d58",
@@ -657,7 +1182,7 @@
       "image": "https://images.handelsblatt.com/8RAOJSgygBgl/cover/900/506/0/0/106/105/0.5/0.5/chinas-handelsministerium.jpg",
       "published": "2026-12-27T12:16:37+00:00",
       "category": "Politik",
-      "score": 67.85
+      "score": 63.76
     },
     {
       "id": "tagesschau-ea59fcff61867a29",
@@ -669,7 +1194,7 @@
       "image": "https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1920",
       "published": "2026-12-27T12:02:27+01:00",
       "category": "Nachrichten",
-      "score": 67.83
+      "score": 67.98
     },
     {
       "id": "golem-6e7e2f01ce4a5fba",
@@ -681,7 +1206,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216742&amp;page=1&amp;ts=1798369081",
       "published": "2026-12-27T11:58:01+01:00",
       "category": "Technologie",
-      "score": 54.41
+      "score": 50.32
     },
     {
       "id": "spiegel-dfa23cf4e190f617",
@@ -693,7 +1218,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/4653602c-c8d9-4175-b819-f5739956805c_w1200_r1.778_fpx50_fpy50.png",
       "published": "2026-12-27T11:57:00+01:00",
       "category": "Nachrichten",
-      "score": 56.39
+      "score": 52.31
     },
     {
       "id": "spiegel-5f018407fad3eee0",
@@ -705,7 +1230,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/9eaf614e-3bd9-4247-918f-da1ee488b905_w1200_r1.778_fpx33.34_fpy50.jpg",
       "published": "2026-12-27T11:46:00+01:00",
       "category": "Nachrichten",
-      "score": 66.83
+      "score": 66.98
     },
     {
       "id": "spiegel-02b9e83099d81d6d",
@@ -717,19 +1242,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/4019c65f-e102-4d8b-b35c-c2a10b853746_w1200_r1.778_fpx52_fpy29.jpg",
       "published": "2026-12-27T11:45:00+01:00",
       "category": "Nachrichten",
-      "score": 56.23
-    },
-    {
-      "id": "spiegel-5f73681a1705bde7",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Cartoons der Woche von Thomas Plaßmann, Klaus Stuttmann, Miriam Wurster",
-      "link": "https://www.spiegel.de/kultur/literatur/cartoons-der-woche-von-thomas-plassmann-klaus-stuttmann-miriam-wurster-a-74177eea-3c98-4ca5-b604-5cbb32d79d54#ref=rss",
-      "summary": "Warum Friedrich Merz kein guter Pfarrer geworden wäre, wie man mit Humor altert und was sonst noch auf dem Wunschzettel stand: hier die gesammelten Cartoons der Woche.",
-      "image": "https://cdn.prod.www.spiegel.de/images/f6b91d72-d0fc-4b8b-9f12-bc333a0ab878_w1200_r1.778_fpx64.19_fpy49.96.jpg",
-      "published": "2026-12-27T11:42:00+01:00",
-      "category": "Nachrichten",
-      "score": 56.19
+      "score": 52.14
     },
     {
       "id": "deutsche-welle-4d70c69d72292dc1",
@@ -741,7 +1254,7 @@
       "image": "https://static.dw.com/image/79148502_6.jpg",
       "published": "2026-12-27T11:39:00+00:00",
       "category": "Nachrichten",
-      "score": 55.98
+      "score": 51.89
     },
     {
       "id": "handelsblatt-6535893be409a17d",
@@ -753,7 +1266,7 @@
       "image": "https://images.handelsblatt.com/95PUKm4uqVZS/cover/900/506/0/0/557/556/0.5/0.5/archiv-09.10.2025-berlin-stefanie-stoff-ahnis-stellvertretende-vorstandsvorsitzende-des-gkv-spi.jpg",
       "published": "2026-12-27T11:37:47+00:00",
       "category": "Wirtschaft",
-      "score": 58.96
+      "score": 54.87
     },
     {
       "id": "golem-b57aae433219bddc",
@@ -765,31 +1278,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216738&amp;page=1&amp;ts=1798367762",
       "published": "2026-12-27T11:36:02+01:00",
       "category": "Technologie",
-      "score": 54.1
-    },
-    {
-      "id": "handelsblatt-d47b39f61d7b03d2",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
-      "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-      "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation.",
-      "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
-      "published": "2026-12-27T11:29:33+00:00",
-      "category": "Politik",
-      "score": 74.85
-    },
-    {
-      "id": "spiegel-aa02b46d4c175d7e",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola",
-      "link": "https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss",
-      "summary": "15.000 Karten waren verkauft, doch zum Auftritt des französischen Musikers wollten noch deutlich mehr Menschen. Der Abend endete in einer Katastrophe.",
-      "image": "https://cdn.prod.www.spiegel.de/images/1d1c0668-bf41-4e6d-a523-487e5feef9f3_w1200_r1.778_fpx66.67_fpy50.jpg",
-      "published": "2026-12-27T11:20:00+01:00",
-      "category": "Nachrichten",
-      "score": 71.51
+      "score": 50.02
     },
     {
       "id": "golem-bf10dec12ce7a018",
@@ -801,7 +1290,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216739&amp;page=1&amp;ts=1798366562",
       "published": "2026-12-27T11:16:02+01:00",
       "category": "Technologie",
-      "score": 53.83
+      "score": 49.74
     },
     {
       "id": "tagesschau-359db740a16b802d",
@@ -813,19 +1302,14 @@
       "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
       "published": "2026-12-27T11:11:58+01:00",
       "category": "Politik",
-      "score": 89.4,
+      "score": 86.98,
       "coverage": {
-        "sourceCount": 5,
+        "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen",
             "link": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
-            "link": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss"
           },
           {
             "source": "handelsblatt",
@@ -841,30 +1325,6 @@
       }
     },
     {
-      "id": "spiegel-38aed4e2a3cf7ff0",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Stuhltransplantation bei Morbus-Crohn: Fäkaltherapie wird zur bewährten Medizin",
-      "link": "https://www.spiegel.de/wissenschaft/sehr-kalte-smarties-a-c0e5d025-5428-4785-a58e-98bc2b2e94ed#ref=rss",
-      "summary": "Eine Stuhltransplantation zwischen gesundem Spender und krankem Empfänger verändert die Darmflora des Patienten. Die Wissenschaft findet nach und nach heraus, welche Leiden sich so behandeln lassen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/baffcb5d-d7f2-40da-a84a-a96b19d22226_w1200_r1.778_fpx51_fpy52.jpg",
-      "published": "2026-12-27T11:09:00+01:00",
-      "category": "Wissenschaft",
-      "score": 55.73
-    },
-    {
-      "id": "spiegel-32c574ca94abc04f",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Böllern an Silvester: Ärzte und Umweltschützer drängen auf Verbote durch Länder",
-      "link": "https://www.spiegel.de/panorama/gesellschaft/boellern-an-silvester-aerzte-und-umweltschuetzer-draengen-auf-verbote-durch-laender-a-1313c5e3-7040-4d65-bf04-3d2473799bc7#ref=rss",
-      "summary": "Lärm, Gestank, schwere Verletzungen, gestresste Tiere: Gegner der Silvesterböllerei zählen einige Argumente auf. Ärzte und Umweltschützer fordern mehr Durchgriffsrechte für die Länder.",
-      "image": "https://cdn.prod.www.spiegel.de/images/5a9dc57f-09f1-4f61-8886-186e895bc852_w1200_r1.778_fpx60.65_fpy44.97.jpg",
-      "published": "2026-12-27T11:03:00+01:00",
-      "category": "Nachrichten",
-      "score": 55.64
-    },
-    {
       "id": "deutsche-welle-e76f1fcfe24608f1",
       "source": "deutsche-welle",
       "sourceWeight": 0.9,
@@ -874,7 +1334,7 @@
       "image": "https://static.dw.com/image/80299321_6.jpg",
       "published": "2026-12-27T10:59:00+00:00",
       "category": "Politik",
-      "score": 86.83
+      "score": 86.98
     },
     {
       "id": "handelsblatt-812306f714044122",
@@ -886,7 +1346,7 @@
       "image": "https://images.handelsblatt.com/aj2JvVghUfnc/cover/900/506/0/0/76/19/0.5/0.5/arbeiterin-mit-zylinderkopfdichtung.jpeg",
       "published": "2026-12-27T10:40:15+00:00",
       "category": "Wirtschaft",
-      "score": 58.16
+      "score": 54.08
     },
     {
       "id": "handelsblatt-924d604d5c30ce97",
@@ -898,7 +1358,7 @@
       "image": "https://images.handelsblatt.com/Sp2XRjpXR3Kf/cover/900/506/0/0/121/121/0.5/0.5/bundespolizei.jpg",
       "published": "2026-12-27T10:40:03+00:00",
       "category": "Wirtschaft",
-      "score": 58.16
+      "score": 54.07
     },
     {
       "id": "golem-2a47fb147bce0b9d",
@@ -910,7 +1370,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216741&amp;page=1&amp;ts=1798364342",
       "published": "2026-12-27T10:39:02+01:00",
       "category": "Wissenschaft",
-      "score": 53.31
+      "score": 49.23
     },
     {
       "id": "tagesschau-a62e6f04e59d57d2",
@@ -922,24 +1382,24 @@
       "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
       "published": "2026-12-27T10:38:33+01:00",
       "category": "Politik",
-      "score": 83.31,
+      "score": 86.28,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
             "source": "spiegel",
-            "title": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
-            "link": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-            "link": "https://www.handelsblatt.com/politik/international/kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280406.html"
+            "title": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba",
+            "link": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
           },
           {
             "source": "deutsche-welle",
             "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
             "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+            "link": "https://www.handelsblatt.com/politik/international/kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280406.html"
           }
         ]
       }
@@ -954,14 +1414,14 @@
       "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
       "published": "2026-12-27T10:37:45+01:00",
       "category": "Politik",
-      "score": 86.83,
+      "score": 86.98,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
-            "link": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html"
+            "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+            "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html"
           },
           {
             "source": "deutsche-welle",
@@ -977,18 +1437,6 @@
       }
     },
     {
-      "id": "spiegel-8dd2b17738181fdc",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Sex in der Partnerschaft: »Die Person, die weniger Sex will, ist mächtiger in der Beziehung«",
-      "link": "https://www.spiegel.de/partnerschaft/sex-in-der-partnerschaft-die-person-die-weniger-sex-will-ist-maechtiger-in-der-beziehung-a-3c3946e0-0ce7-4e90-8498-1e7d3cef02d7#ref=rss",
-      "summary": "Wann sind wir zufrieden im Bett? Der Paartherapeut Ulrich Clement erklärt, warum Frauen heute selbstbewusster Nein sagen. Und was Paare tun können, wenn einer mehr Lust hat als der andere.",
-      "image": "https://cdn.prod.www.spiegel.de/images/13cd5236-ed14-4f19-97be-df5d91230b77_w1200_r1.778_fpx55_fpy35.jpg",
-      "published": "2026-12-27T10:37:00+01:00",
-      "category": "Nachrichten",
-      "score": 55.28
-    },
-    {
       "id": "handelsblatt-56c32e9e03a19111",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
@@ -998,31 +1446,7 @@
       "image": "https://images.handelsblatt.com/EpNRXbHrIV5P/cover/900/506/0/0/625/0/0.5/0.5/israeli-army-launches-airstrike-on-lebanon-s-mount-lebanon-governorate-mount-lebanon-governorate-le.jpg",
       "published": "2026-12-27T10:34:49+00:00",
       "category": "Politik",
-      "score": 89.4
-    },
-    {
-      "id": "spiegel-e24562b0fc76d9aa",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "»Harry Potter«: J. K. Rowling verteidigt den neuen Snape gegen Kritik",
-      "link": "https://www.spiegel.de/kultur/tv/harry-potter-j-k-rowling-verteidigt-den-neuen-snape-gegen-kritik-a-fcc389da-c4ff-4264-80dc-2a9a99c66a37#ref=rss",
-      "summary": "Der schwarze Schauspieler Paapa Essiedu verkörpert Severus Snape in der neuen »Harry Potter«-Serie. Autorin J. K. Rowling schaltet sich nun persönlich in die Diskussion über die Besetzung ein.",
-      "image": "https://cdn.prod.www.spiegel.de/images/086f1c49-fac8-4b37-ad36-944689a3c004_w1200_r1.778_fpx45.35_fpy44.98.jpg",
-      "published": "2026-12-27T10:28:00+01:00",
-      "category": "Nachrichten",
-      "score": 55.16
-    },
-    {
-      "id": "spiegel-9b0f8ac217be00f8",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Markus Söder: Geldstrafe für Tomatenwurf auf CSU-Chef",
-      "link": "https://www.spiegel.de/politik/markus-soeder-geldstrafe-fuer-tomatenwurf-auf-csu-chef-a-1c84ee3f-bb43-45ac-8b74-8fe05b3015cd#ref=rss",
-      "summary": "Bei einem Fest in Bernau am Chiemsee flogen im vergangenen Juli plötzlich Tomaten, eine davon traf den bayerischen Ministerpräsidenten Markus Söder. Das Urteil in dem Fall ist jetzt rechtskräftig.",
-      "image": "https://cdn.prod.www.spiegel.de/images/380d2a39-cce1-431d-bc19-35573c3fe5fe_w1200_r1.778_fpx50.21_fpy50.97.jpg",
-      "published": "2026-12-27T10:18:00+01:00",
-      "category": "Politik",
-      "score": 66.02
+      "score": 86.98
     },
     {
       "id": "handelsblatt-6e922ffe05cbd319",
@@ -1034,7 +1458,7 @@
       "image": "https://images.handelsblatt.com/yS3DwswZE0z6/cover/900/506/0/0/0/521/0.5/0.5/switzerlandaposs-foreign-minister-ignazio-cassis-attends-an-election-session-at-the-federal-assemb.jpg",
       "published": "2026-12-27T10:14:25+00:00",
       "category": "Wirtschaft",
-      "score": 91.51
+      "score": 91.66
     },
     {
       "id": "tagesschau-68c0d28f8d576421",
@@ -1046,7 +1470,7 @@
       "image": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1920",
       "published": "2026-12-27T10:13:39+01:00",
       "category": "Politik",
-      "score": 66.96
+      "score": 54.87
     },
     {
       "id": "handelsblatt-1d8e16fb2a4ae241",
@@ -1058,7 +1482,7 @@
       "image": "https://images.handelsblatt.com/nvWfGLjAk-hF/cover/900/506/0/0/0/0/0.5/0.5/archiv-11.07.2023-china-peking-eine-luftaufnahme-zeigt-chinesische-autos-mit-hybrid-oder-elekt.jpg",
       "published": "2026-12-27T10:04:39+00:00",
       "category": "Wirtschaft",
-      "score": 65.67
+      "score": 61.58
     },
     {
       "id": "golem-563909f122832153",
@@ -1070,7 +1494,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216696&amp;page=1&amp;ts=1798362002",
       "published": "2026-12-27T10:00:02+01:00",
       "category": "Technologie",
-      "score": 52.77
+      "score": 48.68
     },
     {
       "id": "handelsblatt-7a43c798f4e0fbba",
@@ -1082,7 +1506,7 @@
       "image": "https://images.handelsblatt.com/GgjaPK4ZH7Fp/cover/900/506/0/0/313/312/0.5/0.5/abd007020260203-wien-oesterreich-themenbild-illustration-zu-den-themen-gold-edelmetalle.jpg",
       "published": "2026-12-27T09:55:56+00:00",
       "category": "Technologie",
-      "score": 54.55
+      "score": 50.46
     },
     {
       "id": "handelsblatt-b2adbed272f4e645",
@@ -1094,7 +1518,7 @@
       "image": "https://images.handelsblatt.com/FaBjnrkIOCX1/cover/900/506/0/0/0/454/0.5/0.5/21.12.2026-sachsen-dresden-michael-kretschmer-cdu-ministerpraesident-von-sachsen-spricht-im-pl.jpg",
       "published": "2026-12-27T09:51:00+00:00",
       "category": "Politik",
-      "score": 69.83
+      "score": 69.98
     },
     {
       "id": "handelsblatt-9791bbd341e09aaf",
@@ -1106,19 +1530,7 @@
       "image": "https://images.handelsblatt.com/1mzJRz59r5ZU/cover/900/506/0/0/0/620/0.5/0.5/ein-arbeiter-schweisst-in-der-produktionsstrasse-des-gepanzerten-transport-kraftfahrzeug-gtk-boxer.jpg",
       "published": "2026-12-27T09:41:00+00:00",
       "category": "Wirtschaft",
-      "score": 57.34
-    },
-    {
-      "id": "spiegel-82dec4074f0e6d90",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
-      "link": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss",
-      "summary": "Günstige E-Autos aus China sind für deutsche Hersteller eine starke Konkurrenz. Doch aktuelle Zahlen zeigen: Trotz hoher Exporte sind die Gewinne der chinesischen Produzenten abgesackt.",
-      "image": "https://cdn.prod.www.spiegel.de/images/ccee812c-b963-4e44-b51b-fe2236669147_w1200_r1.778_fpx33.26_fpy49.98.jpg",
-      "published": "2026-12-27T09:30:00+01:00",
-      "category": "Nachrichten",
-      "score": 54.35
+      "score": 53.25
     },
     {
       "id": "deutsche-welle-bce0b1d9e0ce27be",
@@ -1130,7 +1542,7 @@
       "image": "https://static.dw.com/image/80299544_6.jpg",
       "published": "2026-12-27T09:24:00+00:00",
       "category": "Politik",
-      "score": 89.4
+      "score": 86.98
     },
     {
       "id": "handelsblatt-bcc32e5f9946388f",
@@ -1142,7 +1554,7 @@
       "image": "https://images.handelsblatt.com/WaMyk5A-mh4n/cover/900/506/0/0/313/312/0.5/0.5/december-27-2026-srinagar-jammu-and-kashmir-india-people-walk-on-wooden-bridge-amid-heavy-snowf.jpg",
       "published": "2026-12-27T09:05:00+00:00",
       "category": "Wirtschaft",
-      "score": 56.84
+      "score": 52.75
     },
     {
       "id": "handelsblatt-93f382420c96ff02",
@@ -1154,7 +1566,7 @@
       "image": "https://images.handelsblatt.com/j9L2pBy3z3A3/cover/900/506/0/0/107/106/0.5/0.5/demonstration-von-regierungsgegnern-in-tel-aviv.jpg",
       "published": "2026-12-27T08:57:15+00:00",
       "category": "Politik",
-      "score": 86.83
+      "score": 86.98
     },
     {
       "id": "handelsblatt-cc9a724ec5a89dec",
@@ -1166,19 +1578,7 @@
       "image": "https://images.handelsblatt.com/VM7X2zC5XY1c/cover/900/506/740/280/854/351/0.5/0.5/the-national-capitol-building-ahead-of-christmas-eve-dinner-celebrations-in-havana-cuba-december-2.jpg",
       "published": "2026-12-27T08:57:06+00:00",
       "category": "Wirtschaft",
-      "score": 83.31
-    },
-    {
-      "id": "spiegel-2f002833f21096c5",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
-      "link": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss",
-      "summary": "Es ist der erste Schlag dieser Art unter dem neuen Ministerpräsidenten Gadi Eisenkot: Israel hat durch einen Luftschlag einen führenden Kommandeur der Hisbollah getötet. In Beirut soll es nun einen Trauerzug geben.",
-      "image": "https://cdn.prod.www.spiegel.de/images/2e4aabe4-3a6d-488e-b26a-f58bdaaad60d_w1200_r1.778_fpx54_fpy50.jpg",
-      "published": "2026-12-27T08:50:00+01:00",
-      "category": "Politik",
-      "score": 89.4
+      "score": 86.28
     },
     {
       "id": "tagesschau-39542d38b00eac77",
@@ -1190,7 +1590,7 @@
       "image": "https://images.tagesschau.de/image/f10d44d5-f70a-4ccd-b226-93c543c33d99/AAABorbM0H4/AAABnSSvrFg/16x9-big/waermflasche-100.jpg?width=1920",
       "published": "2026-12-27T08:45:16+01:00",
       "category": "Nachrichten",
-      "score": 54.73
+      "score": 50.65
     },
     {
       "id": "handelsblatt-783d9e7b8d35cf04",
@@ -1202,7 +1602,7 @@
       "image": "https://images.handelsblatt.com/R6p3AoFHSd8c/cover/900/506/0/0/0/580/0.5/0.5/serbias-students-list-presidential-candidate-radomir-saicic-front-left-prepares-his-ballot-for-t.jpg",
       "published": "2026-12-27T08:38:22+00:00",
       "category": "Wirtschaft",
-      "score": 74.47
+      "score": 70.38
     },
     {
       "id": "handelsblatt-8e56d1e2de970443",
@@ -1214,19 +1614,7 @@
       "image": "https://images.handelsblatt.com/rsevmIplxeW9/cover/900/506/0/0/261/261/0.5/0.5/ukrainische-soldaten-in-charkiw-bereiten-drohne-vor-auf-beiden-seiten-der-front-wichtiges-kampfmaterial..jpg",
       "published": "2026-12-27T08:33:01+00:00",
       "category": "Politik",
-      "score": 72.4
-    },
-    {
-      "id": "spiegel-ecf78c89050f6498",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "ARD-Doku über Uli Hoeneß: Menschenfreund und Steuerhinterzieher, Wüterich und Charmeur",
-      "link": "https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss",
-      "summary": "Eine Dokumentation der ARD widmet sich dem Leben von Bayern-Patriarch Uli Hoeneß. Aber was soll man von einem Mann noch berichten, von dem man schon alles zu wissen glaubt?",
-      "image": "https://cdn.prod.www.spiegel.de/images/da4e884d-1a5f-4dbb-8e03-e95999c6fb41_w1200_r1.778_fpx53_fpy33.jpg",
-      "published": "2026-12-27T08:25:00+01:00",
-      "category": "Nachrichten",
-      "score": 53.45
+      "score": 85.98
     },
     {
       "id": "handelsblatt-b28822c1ec1fe66e",
@@ -1238,67 +1626,7 @@
       "image": "https://images.handelsblatt.com/dY3N535S3XMM/cover/900/506/0/0/312/312/0.5/0.5/junge-menschen-shoppen.jpg",
       "published": "2026-12-27T08:16:46+00:00",
       "category": "Wirtschaft",
-      "score": 56.17
-    },
-    {
-      "id": "spiegel-1069bb77c163eac7",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
-      "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss",
-      "summary": "Gespräche mit Russland und ein Umdenken bei der Aufrüstung: Ein »Manifest« sorgte in der SPD vor anderthalb Jahren für einen Knall. Beim anstehenden Parteitag könnte das Folgen haben.",
-      "image": "https://cdn.prod.www.spiegel.de/images/3a8d994d-f538-4fe3-b4d7-b159eb161758_w1200_r1.778_fpx51_fpy51.jpg",
-      "published": "2026-12-27T08:16:00+01:00",
-      "category": "Politik",
-      "score": 66.83
-    },
-    {
-      "id": "spiegel-60a233b14da34be8",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Geldanlage: »Von einer Blase zu sprechen wäre absurd. Die Ausgangslage für ETF-Investoren ist gut«",
-      "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss",
-      "summary": "Auch wenn die Börsen wackeln: Fondsexperte Gerd Kommer glaubt weiter an ordentliche Renditen. Hier erklärt er außerdem, warum 2027 zum Schnäppchenjahr für Immobilienkäufer werden könnte.",
-      "image": "https://cdn.prod.www.spiegel.de/images/7362d8ef-932a-40b2-ae6d-3fe492045df4_w1200_r1.778_fpx42.07_fpy44.99.jpg",
-      "published": "2026-12-27T08:16:00+01:00",
-      "category": "Wirtschaft",
-      "score": 56.33
-    },
-    {
-      "id": "deutsche-welle-6acb0bda7b7076cd",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
-      "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf",
-      "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
-      "image": "https://static.dw.com/image/77536223_6.jpg",
-      "published": "2026-12-27T08:13:00+00:00",
-      "category": "Politik",
-      "score": 83.31
-    },
-    {
-      "id": "spiegel-e1252d910e3043eb",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Saint Petersburg in Florida: Drei Kinder und eine Frau erstochen",
-      "link": "https://www.spiegel.de/ausland/st-petersburg-in-florida-drei-kinder-und-eine-frau-erstochen-a-ca99e3fd-ba44-412c-a600-1e98f87d74e5#ref=rss",
-      "summary": "Am zweiten Weihnachtstag sind in der US-Stadt Saint Petersburg drei Kinder und eine Frau getötet worden. Zwei weitere Kinder wurden schwer verletzt. Der Vizepolizeichef äußerte sich schockiert über die Tat.",
-      "image": "https://cdn.prod.www.spiegel.de/images/fe85d1aa-d6b6-4041-84b9-8f0274514c30_w1200_r1.778_fpx29.98_fpy44.96.jpg",
-      "published": "2026-12-27T08:11:00+01:00",
-      "category": "Technologie",
-      "score": 53.26
-    },
-    {
-      "id": "spiegel-a1cf75c78a4422e2",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Krankenkassen halten Sieben-Tage-Garantie für Facharzttermin für unzureichend",
-      "link": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss",
-      "summary": "Kassenpatienten sollen schneller an Facharzttermine kommen, Gesundheitsminister Linnemann strebt eine Sieben-Tage-Garantie an. Aus Sicht des GKV-Spitzenverbands reicht das nicht aus.",
-      "image": "https://cdn.prod.www.spiegel.de/images/35c406af-f92f-4054-b709-54fc891edc68_w1200_r1.778_fpx50.87_fpy50.jpg",
-      "published": "2026-12-27T07:39:00+01:00",
-      "category": "Politik",
-      "score": 66.96
+      "score": 52.08
     },
     {
       "id": "golem-dd26414f7fa3cc47",
@@ -1310,7 +1638,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216637&amp;page=1&amp;ts=1798353002",
       "published": "2026-12-27T07:30:02+01:00",
       "category": "Technologie",
-      "score": 50.69
+      "score": 46.6
     },
     {
       "id": "deutsche-welle-90ceaa453ee8924a",
@@ -1322,19 +1650,7 @@
       "image": "https://static.dw.com/image/73540010_6.jpg",
       "published": "2026-12-27T07:22:00+00:00",
       "category": "Technologie",
-      "score": 52.41
-    },
-    {
-      "id": "spiegel-13754a7148a2abd4",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
-      "link": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss",
-      "summary": "Militärübungen vor Kuba, Kriegsschiffe nahe der Küste, Tankflugzeuge verlegt: Washington verstärkt seine Drohgebärden gegen Havanna. US-Medien berichten über ein mögliches Angriffsziel.",
-      "image": "https://cdn.prod.www.spiegel.de/images/ae3807c0-a1d9-4f1f-8cbe-37d1acd6407d_w1200_r1.778_fpx46.66_fpy49.99.jpg",
-      "published": "2026-12-27T07:18:00+01:00",
-      "category": "Nachrichten",
-      "score": 83.31
+      "score": 48.32
     },
     {
       "id": "deutsche-welle-273bd4f5a13544c2",
@@ -1346,7 +1662,7 @@
       "image": "https://static.dw.com/image/80058605_6.jpg",
       "published": "2026-12-27T07:03:00+00:00",
       "category": "Wirtschaft",
-      "score": 63.14
+      "score": 59.06
     },
     {
       "id": "handelsblatt-e4831da376b1a23f",
@@ -1358,7 +1674,7 @@
       "image": "https://images.handelsblatt.com/A8zWsfQUlSpx/cover/900/506/0/0/0/417/0.5/0.5/immobilien.jpeg",
       "published": "2026-12-27T07:00:00+00:00",
       "category": "Wirtschaft",
-      "score": 55.1
+      "score": 51.02
     },
     {
       "id": "netzpolitik-a4189e33f7cdf999",
@@ -1370,31 +1686,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/wegweiser.jpg",
       "published": "2026-12-27T06:57:12+00:00",
       "category": "Politik",
-      "score": 52.06
-    },
-    {
-      "id": "spiegel-bf1988792b59616b",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Rätsel der Woche: Wie groß ist das Quadrat?",
-      "link": "https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss",
-      "summary": "Wir kennen die Längen von drei Strecken in einem Quadrat: 7, 8 und 30. Die beiden kurzen Strecken stehen senkrecht auf der langen. Welche Fläche hat dieses Quadrat?",
-      "image": "https://cdn.prod.www.spiegel.de/images/0939e1b8-2998-4488-b69b-de0de95b6c91_w1200_r1.778_fpx50_fpy48.png",
-      "published": "2026-12-27T06:53:00+01:00",
-      "category": "Nachrichten",
-      "score": 52.17
-    },
-    {
-      "id": "spiegel-f964493668427b7c",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Rente: Reformstau in Berlin – warum die Frührente zum Fluch wird",
-      "link": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss",
-      "summary": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/2bc27af4-34e7-4123-a27a-89159c80f14d_w1200_r1.778_fpx64_fpy50.jpg",
-      "published": "2026-12-27T06:40:00+01:00",
-      "category": "Nachrichten",
-      "score": 51.99
+      "score": 47.98
     },
     {
       "id": "handelsblatt-4fac9f31c96704ed",
@@ -1406,19 +1698,7 @@
       "image": "https://images.handelsblatt.com/XiKaVASY5h-l/cover/900/506/0/0/107/107/0.5/0.5/marine-le-pen.jpg",
       "published": "2026-12-27T06:30:08+00:00",
       "category": "Politik",
-      "score": 70.69
-    },
-    {
-      "id": "spiegel-56b6440d6a2ccba5",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Sie haben an den Feiertagen gemerkt: Sie wollen sich trennen. Aber ist jetzt der ideale Zeitpunkt dafür?",
-      "link": "https://www.spiegel.de/kultur/sie-haben-an-den-feiertagen-gemerkt-sie-wollen-sich-trennen-aber-ist-jetzt-der-ideale-zeitpunkt-dafuer-a-3166617a-00f4-4d73-9785-9fc03f2ab515#ref=rss",
-      "summary": "Gerade über Weihnachten geraten Paare in die Krise. Warum ist das so? Und woran spürt man, dass man die Beziehung wirklich beenden will? Trennungsexpertin Carlotta Welding gibt Rat.",
-      "image": "https://cdn.prod.www.spiegel.de/images/faa2ae92-9224-4a53-9347-8b3ac3148288_w1200_r1.778_fpx38_fpy54.jpg",
-      "published": "2026-12-27T06:16:00+01:00",
-      "category": "Nachrichten",
-      "score": 59.66
+      "score": 66.6
     },
     {
       "id": "handelsblatt-2d1c4d90ab7644af",
@@ -1430,7 +1710,7 @@
       "image": "https://images.handelsblatt.com/LcfdP8hrBWjo/cover/900/506/0/0/86/86/0.5/0.5/koalitionsverhandlungen-im-berliner-abgeordnetenhaus.jpg",
       "published": "2026-12-27T06:01:05+00:00",
       "category": "Politik",
-      "score": 54.28
+      "score": 50.2
     },
     {
       "id": "handelsblatt-40fafd9ec1c76d58",
@@ -1442,7 +1722,7 @@
       "image": "https://images.handelsblatt.com/BqQ-EQnzkt4i/cover/900/506/0/0/107/106/0.5/0.5/werftarbeiten.jpg",
       "published": "2026-12-27T06:00:07+00:00",
       "category": "Wirtschaft",
-      "score": 54.27
+      "score": 50.18
     },
     {
       "id": "handelsblatt-ab1896d279107bc2",
@@ -1454,7 +1734,7 @@
       "image": "https://images.handelsblatt.com/pKyBF6FlGqmf/cover/900/506/0/0/86/86/0.5/0.5/bto-podcast-teaser-2025.png",
       "published": "2026-12-27T05:30:00+00:00",
       "category": "Wirtschaft",
-      "score": 53.85
+      "score": 49.77
     },
     {
       "id": "tagesschau-2dc34d42bcba9f4a",
@@ -1466,7 +1746,7 @@
       "image": "https://images.tagesschau.de/image/20e9c0c6-e1f6-4bec-b910-6f4f6ed7f0f8/AAABorbtHWE/AAABnSSvrFg/16x9-big/radomir-saicic-104.jpg?width=1920",
       "published": "2026-12-27T05:03:54+01:00",
       "category": "Politik",
-      "score": 74.47
+      "score": 70.38
     },
     {
       "id": "tagesschau-2c87b40dbdbdda7e",
@@ -1478,7 +1758,7 @@
       "image": "https://images.tagesschau.de/image/b52728e8-92b2-4f13-9558-79788760b999/AAABorVywrU/AAABnSSvrFg/16x9-big/brasilien-hitze-100.jpg?width=1920",
       "published": "2026-12-27T04:51:34+01:00",
       "category": "Nachrichten",
-      "score": 59.49
+      "score": 55.4
     },
     {
       "id": "handelsblatt-1e012db4f55f799c",
@@ -1490,7 +1770,7 @@
       "image": "https://images.handelsblatt.com/FxTpKUTVopJs/cover/900/506/0/0/107/107/0.5/0.5/francis-ford-coppola-winery-in-geyserville.jpg",
       "published": "2026-12-27T04:43:08+00:00",
       "category": "Wirtschaft",
-      "score": 53.2
+      "score": 49.12
     },
     {
       "id": "handelsblatt-9e6ba06529e94674",
@@ -1502,7 +1782,7 @@
       "image": "https://images.handelsblatt.com/tGOfg8UfBOSh/cover/900/506/0/0/107/106/0.5/0.5/bundesrat.jpg",
       "published": "2026-12-27T04:30:13+00:00",
       "category": "Politik",
-      "score": 77.05
+      "score": 72.96
     },
     {
       "id": "handelsblatt-e51392d1d130562f",
@@ -1514,7 +1794,7 @@
       "image": "https://images.handelsblatt.com/mrYfA-OW6Sas/cover/900/506/0/0/107/106/0.5/0.5/lage-in-kuba.jpg",
       "published": "2026-12-27T04:26:21+00:00",
       "category": "Wirtschaft",
-      "score": 60.97
+      "score": 56.88
     },
     {
       "id": "handelsblatt-324edced9cdf6a0d",
@@ -1526,7 +1806,7 @@
       "image": "https://images.handelsblatt.com/EpSlTfin8eoI/cover/900/506/0/0/0/0/0.5/0.5/chinesische-e-autos-vor-dem-export.jpg",
       "published": "2026-12-27T04:22:45+00:00",
       "category": "Wirtschaft",
-      "score": 65.67
+      "score": 61.58
     },
     {
       "id": "handelsblatt-563e3200846ab93b",
@@ -1538,7 +1818,7 @@
       "image": "https://images.handelsblatt.com/EZqvQapWf2Y8/cover/900/506/0/0/107/106/0.5/0.5/bundesaussenminister-johann-wadephul-cdu.jpg",
       "published": "2026-12-27T04:05:05+00:00",
       "category": "Politik",
-      "score": 68.67
+      "score": 85.98
     },
     {
       "id": "handelsblatt-499ae2364fc1ef08",
@@ -1550,7 +1830,7 @@
       "image": "https://images.handelsblatt.com/7RbT901sv5Xf/cover/900/506/0/0/107/106/0.5/0.5/niedrigwasser-im-rhein.jpg",
       "published": "2026-12-27T03:30:12+00:00",
       "category": "Wirtschaft",
-      "score": 52.19
+      "score": 48.1
     },
     {
       "id": "handelsblatt-74a822224499c60a",
@@ -1562,7 +1842,7 @@
       "image": "https://images.handelsblatt.com/47BCjRcVNXff/cover/900/506/0/0/69/68/0.5/0.5/bus-und-bahnfahrten-werden-2027-vielerorts-wieder-teurer.jpg",
       "published": "2026-12-27T03:15:06+00:00",
       "category": "Wirtschaft",
-      "score": 51.98
+      "score": 47.89
     },
     {
       "id": "handelsblatt-214cbed03b868a09",
@@ -1574,7 +1854,7 @@
       "image": "https://images.handelsblatt.com/8h7ra9UDeDpz/cover/900/506/0/0/107/106/0.5/0.5/kleiner-csu-parteitag.jpg",
       "published": "2026-12-27T03:00:43+00:00",
       "category": "Technologie",
-      "score": 66.02
+      "score": 44.69
     },
     {
       "id": "handelsblatt-b704acb3fc39c3dc",
@@ -1586,7 +1866,7 @@
       "image": "https://images.handelsblatt.com/gMYrr9tvgura/cover/900/506/0/0/63/63/0.5/0.5/richterbank.jpg",
       "published": "2026-12-27T03:00:41+00:00",
       "category": "Politik",
-      "score": 59.78
+      "score": 55.69
     },
     {
       "id": "handelsblatt-967489a829ec42ac",
@@ -1598,7 +1878,7 @@
       "image": "https://images.handelsblatt.com/bVx-4YTXMSm9/cover/900/506/0/0/125/125/0.5/0.5/spritpreisdeckel-soll-ab-januar-aktiviert-werden.jpg",
       "published": "2026-12-27T03:00:04+00:00",
       "category": "Politik",
-      "score": 51.77
+      "score": 47.68
     },
     {
       "id": "handelsblatt-44cdff015f751602",
@@ -1610,7 +1890,7 @@
       "image": "https://images.handelsblatt.com/hFa0VOvkfomO/cover/900/506/0/0/107/106/0.5/0.5/e-scooter-fahrer-auf-dem-fahrradweg.jpg",
       "published": "2026-12-27T02:59:04+00:00",
       "category": "Wirtschaft",
-      "score": 51.76
+      "score": 47.67
     },
     {
       "id": "tagesschau-adfd778fc361c869",
@@ -1622,7 +1902,7 @@
       "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
       "published": "2026-12-27T02:45:48+01:00",
       "category": "Politik",
-      "score": 91.51,
+      "score": 91.66,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -1649,31 +1929,7 @@
       "image": "https://images.handelsblatt.com/ZSICTrZIEErt/cover/900/506/0/0/107/107/0.5/0.5/demonstration-von-regierungsgegnern-in-tel-aviv.jpg",
       "published": "2026-12-26T22:13:19+00:00",
       "category": "Politik",
-      "score": 86.83
-    },
-    {
-      "id": "handelsblatt-e5b90f47cbea298c",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Konflikt im Libanon: Hisbollah-Proteste im Libanon - Flüge werden gestrichen",
-      "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-hisbollah-proteste-im-libanon-fluege-werden-gestrichen/100280325.html",
-      "summary": "Reisende müssen sich zu Fuß zum Flughafen durchschlagen, von brennenden Reifen steigen Rauchwolken auf. Wegen Protestaktionen der Hisbollah müssen nun auch Flüge gestrichen werden.",
-      "image": "https://images.handelsblatt.com/Xj27G3RGFwMF/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-libanon.jpg",
-      "published": "2026-12-26T21:59:01+00:00",
-      "category": "Wirtschaft",
-      "score": 68.37
-    },
-    {
-      "id": "handelsblatt-53cec0c9799b11fa",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Israel-Hisbollah-Konflikt: Erstmals seit Monaten greift Israel wieder nahe Beirut an",
-      "link": "https://www.handelsblatt.com/politik/international/israel-hisbollah-konflikt-erstmals-seit-monaten-greift-israel-wieder-nahe-beirut-an/100280344.html",
-      "summary": "Während die Hisbollah im Libanon zentrale Zufahrtswege mit Protestaktionen blockiert, greift das israelische Militär ein hochrangiges Mitglied der Miliz an. Wie geht es im Libanon weiter?",
-      "image": "https://images.handelsblatt.com/A6uWHTIZDorS/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-libanon.jpg",
-      "published": "2026-12-26T21:54:23+00:00",
-      "category": "Politik",
-      "score": 68.37
+      "score": 86.98
     },
     {
       "id": "tagesschau-b41b6ecbe3eefbc9",
@@ -1685,7 +1941,7 @@
       "image": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1920",
       "published": "2026-12-26T20:45:20+01:00",
       "category": "Nachrichten",
-      "score": 52.73
+      "score": 48.65
     },
     {
       "id": "tagesschau-069f87da6fd2de17",
@@ -1697,7 +1953,7 @@
       "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
       "published": "2026-12-26T20:15:12+01:00",
       "category": "Politik",
-      "score": 55.31
+      "score": 78.98
     },
     {
       "id": "tagesschau-b7b8aa4a73c7bacd",
@@ -1709,7 +1965,7 @@
       "image": "https://images.tagesschau.de/image/75828850-c87d-4584-af30-36ee6d2ecb7c/AAABorL7Qdc/AAABnSSvrFg/16x9-big/kataib-hisbollah-soldaten-waffen-100.jpg?width=1920",
       "published": "2026-12-26T18:01:02+01:00",
       "category": "Politik",
-      "score": 45.45
+      "score": 41.36
     },
     {
       "id": "golem-820a4c5787022c19",
@@ -1721,7 +1977,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216706&amp;page=1&amp;ts=1798304402",
       "published": "2026-12-26T18:00:02+01:00",
       "category": "Technologie",
-      "score": 39.44
+      "score": 35.35
     },
     {
       "id": "tagesschau-901d750aaed3a20e",
@@ -1733,7 +1989,7 @@
       "image": "https://images.tagesschau.de/image/16625c07-7f01-4079-a301-4656c43ad25f/AAABorLGZvg/AAABnSSvrFg/16x9-big/tel-aviv-polizei-nacht-100.jpg?width=1920",
       "published": "2026-12-26T17:43:58+01:00",
       "category": "Politik",
-      "score": 86.83
+      "score": 86.98
     },
     {
       "id": "tagesschau-eef0a5b212e573a0",
@@ -1745,7 +2001,7 @@
       "image": "https://images.tagesschau.de/image/30145592-a6db-4f7b-b392-0ac253e9c540/AAABopjzLus/AAABnSSvrFg/16x9-big/arzt-messung-100.jpg?width=1920",
       "published": "2026-12-26T17:33:47+01:00",
       "category": "Nachrichten",
-      "score": 42.07
+      "score": 37.99
     },
     {
       "id": "deutsche-welle-78d38734b31c4558",
@@ -1757,7 +2013,7 @@
       "image": "https://static.dw.com/image/80248429_6.jpg",
       "published": "2026-12-26T17:22:00+00:00",
       "category": "Nachrichten",
-      "score": 40.74
+      "score": 36.66
     },
     {
       "id": "golem-28db0ecb20299c35",
@@ -1769,19 +2025,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216737&amp;page=1&amp;ts=1798301761",
       "published": "2026-12-26T17:16:01+01:00",
       "category": "Technologie",
-      "score": 38.83
-    },
-    {
-      "id": "handelsblatt-50528df01527c61c",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Gastkommentar: KI-Erträge dürfen nicht nur den Unternehmen zugutekommen",
-      "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-ki-ertraege-duerfen-nicht-nur-den-unternehmen-zugutekommen/100278033.html",
-      "summary": "Wenn Maschinen Arbeit ersetzen, dürfen Menschen nicht weniger wert werden. Sie müssen einen fairen Anteil am technischen Fortschritt erhalten, meint Familienunternehmer Florian Schörghuber.",
-      "image": "https://images.handelsblatt.com/eg9LrMCN2u07/cover/900/506/0/0/0/0/0.5/0.5/gast-familienunternehmer-florian-schoerghuber..jpg",
-      "published": "2026-12-26T17:09:40+00:00",
-      "category": "Wirtschaft",
-      "score": 43.57
+      "score": 34.74
     },
     {
       "id": "tagesschau-08f571816518e307",
@@ -1793,43 +2037,7 @@
       "image": "https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1920",
       "published": "2026-12-26T16:45:43+01:00",
       "category": "Technologie",
-      "score": 41.4
-    },
-    {
-      "id": "handelsblatt-c6674670c853bce5",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Insight Innovation: Die Jensen-Huang-Affäre zeigt: Gründern in den USA wird zu viel zugetraut – jenen in Deutschland zu wenig",
-      "link": "https://www.handelsblatt.com/technik/ki/ki-gruendern-in-den-usa-wird-zu-viel-zugetraut/100277778.html",
-      "summary": "In den USA glaubt man unbeirrt an die „Great Man Theory“, laut der einzelne Helden die Welt bewegen. In Deutschland widerlegt man sie zu häufig. Ein Essay über zwei Irrwege.",
-      "image": "https://images.handelsblatt.com/1kBn9mCk3K5E/cover/900/506/0/0/0/0/0.5/0.5/insight-innovationbezos-huang-musk.jpg",
-      "published": "2026-12-26T16:20:16+00:00",
-      "category": "Wirtschaft",
-      "score": 42.88
-    },
-    {
-      "id": "handelsblatt-7d75ec3ba5de3356",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "IT-Sicherheit: Deutschlands bekannteste Hacker werden selbst zum Angriffsziel",
-      "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
-      "summary": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten aber den Versand von Zehntausenden Nachrichten verhindern.",
-      "image": "https://images.handelsblatt.com/tQnFpurhfcrI/cover/900/506/0/0/209/208/0.5/0.5/file-photo-hacker-code-is-seen-in-this-illustration-taken-october-30-2026.-reuters-dado-ruvic-illu.jpg",
-      "published": "2026-12-26T16:06:03+00:00",
-      "category": "Wirtschaft",
-      "score": 42.69
-    },
-    {
-      "id": "handelsblatt-7b94fd213633c146",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Flughafen-Transit in München: Mutter und Tochter nach Wochen am Flughafen zurück in Syrien",
-      "link": "https://www.handelsblatt.com/politik/deutschland/flughafen-transit-in-muenchen-mutter-und-tochter-nach-wochen-am-flughafen-zurueck-in-syrien/100280307.html",
-      "summary": "Sechs Wochen lebten eine Mutter und ihre kleine Tochter im Münchner Airport-Transitbereich und durften nicht nach Deutschland einreisen. Selbst ein UN-Ausschuss schaltete sich ein – ohne Erfolg.",
-      "image": "https://images.handelsblatt.com/1rTTDZ1OXlR9/cover/900/506/0/0/121/121/0.5/0.5/bundespolizei.jpg",
-      "published": "2026-12-26T16:04:23+00:00",
-      "category": "Wirtschaft",
-      "score": 58.16
+      "score": 37.32
     },
     {
       "id": "heise-734d60087d2f0a90",
@@ -1841,7 +2049,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/4/7/online-shopping-681c817b6d84bf2d.jpeg",
       "published": "2026-12-26T16:02:00+01:00",
       "category": "Technologie",
-      "score": 38.8
+      "score": 34.71
     },
     {
       "id": "tagesschau-97afd9b96b8c3ef3",
@@ -1853,7 +2061,7 @@
       "image": "https://images.tagesschau.de/image/eaee1260-864e-4a98-a876-41bc927ce775/AAABorJk2V0/AAABnSSvrFg/16x9-big/rbb-560338511-100.jpg?width=1920",
       "published": "2026-12-26T14:26:46+01:00",
       "category": "Nachrichten",
-      "score": 39.47
+      "score": 35.39
     },
     {
       "id": "deutsche-welle-ed6116d178388f28",
@@ -1865,7 +2073,7 @@
       "image": "https://static.dw.com/image/80297122_6.jpg",
       "published": "2026-12-26T13:42:00+00:00",
       "category": "Politik",
-      "score": 40.69
+      "score": 36.6
     },
     {
       "id": "tagesschau-989b0c897c01d542",
@@ -1877,7 +2085,7 @@
       "image": "https://images.tagesschau.de/image/16630ac9-32a5-4b92-801e-8db23c4ff97d/AAABorHIAVY/AAABnSSvrFg/16x9-big/ebola-kongo-210.jpg?width=1920",
       "published": "2026-12-26T13:10:16+01:00",
       "category": "Nachrichten",
-      "score": 38.41
+      "score": 34.33
     },
     {
       "id": "golem-e0f5033583343826",
@@ -1889,7 +2097,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216732&amp;page=1&amp;ts=1798285201",
       "published": "2026-12-26T12:40:01+01:00",
       "category": "Technologie",
-      "score": 34.99
+      "score": 30.91
     },
     {
       "id": "tagesschau-3c8e95606cecb692",
@@ -1901,7 +2109,7 @@
       "image": "https://images.tagesschau.de/image/4b6c638e-a2c3-4786-bb27-359a67ab2b40/AAABorJZUfM/AAABnSSvrFg/16x9-big/kuba-weichnachten-100.jpg?width=1920",
       "published": "2026-12-26T12:27:32+01:00",
       "category": "Politik",
-      "score": 64.82
+      "score": 60.73
     },
     {
       "id": "deutsche-welle-bc6da9a4f9e31de8",
@@ -1913,7 +2121,7 @@
       "image": "https://static.dw.com/image/80297758_6.jpg",
       "published": "2026-12-26T11:42:00+00:00",
       "category": "Nachrichten",
-      "score": 46.02
+      "score": 41.93
     },
     {
       "id": "golem-4228e2f6a2ef620d",
@@ -1925,7 +2133,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216736&amp;page=1&amp;ts=1798281062",
       "published": "2026-12-26T11:31:02+01:00",
       "category": "Technologie",
-      "score": 34.03
+      "score": 29.95
     },
     {
       "id": "golem-5be62deffe4783f2",
@@ -1937,7 +2145,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216735&amp;page=1&amp;ts=1798279742",
       "published": "2026-12-26T11:09:02+01:00",
       "category": "Wirtschaft",
-      "score": 36.73
+      "score": 32.64
     },
     {
       "id": "golem-a81b01292b3fcbe8",
@@ -1949,7 +2157,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216734&amp;page=1&amp;ts=1798278842",
       "published": "2026-12-26T10:54:02+01:00",
       "category": "Technologie",
-      "score": 33.52
+      "score": 29.43
     },
     {
       "id": "golem-4a12cf2d4534d162",
@@ -1961,7 +2169,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216733&amp;page=1&amp;ts=1798277942",
       "published": "2026-12-26T10:39:02+01:00",
       "category": "Technologie",
-      "score": 33.31
+      "score": 29.23
     },
     {
       "id": "deutsche-welle-d1bbc2ffaa7acdb9",
@@ -1973,7 +2181,7 @@
       "image": "https://static.dw.com/image/80297302_6.jpg",
       "published": "2026-12-26T10:36:00+00:00",
       "category": "Politik",
-      "score": 64.82
+      "score": 60.73
     },
     {
       "id": "tagesschau-acbcc0c900f1236b",
@@ -1985,7 +2193,7 @@
       "image": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920",
       "published": "2026-12-26T10:18:59+01:00",
       "category": "Politik",
-      "score": 55.31
+      "score": 42.95
     },
     {
       "id": "tagesschau-0d5fa954184d5f92",
@@ -1997,7 +2205,7 @@
       "image": "https://images.tagesschau.de/image/92aa4083-14f0-414b-b746-d36522b85101/AAABorGXNoI/AAABnSSvrFg/16x9-big/ecuador-ueberflutung-100.jpg?width=1920",
       "published": "2026-12-26T10:03:27+01:00",
       "category": "Nachrichten",
-      "score": 35.82
+      "score": 31.73
     },
     {
       "id": "deutsche-welle-336d343a73427de9",
@@ -2009,7 +2217,7 @@
       "image": "https://static.dw.com/image/73571859_6.jpg",
       "published": "2026-12-26T10:02:00+00:00",
       "category": "Nachrichten",
-      "score": 34.63
+      "score": 30.54
     },
     {
       "id": "golem-07b16b32e7898061",
@@ -2021,7 +2229,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216688&amp;page=1&amp;ts=1798275602",
       "published": "2026-12-26T10:00:02+01:00",
       "category": "Technologie",
-      "score": 32.77
+      "score": 28.68
     },
     {
       "id": "tagesschau-e40a9211dfe5ccf3",
@@ -2033,7 +2241,7 @@
       "image": "https://images.tagesschau.de/image/2b7a7354-98de-4945-8a28-ee4edc0e9fab/AAABorIncV0/AAABnSSvrFg/16x9-big/karte-tschad-102.jpg?width=1920",
       "published": "2026-12-26T09:38:19+01:00",
       "category": "Nachrichten",
-      "score": 46.02
+      "score": 41.93
     },
     {
       "id": "netzpolitik-7451ebb1ba3d3d74",
@@ -2045,7 +2253,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/26-10-5.jpg",
       "published": "2026-12-26T09:37:57+00:00",
       "category": "Technologie",
-      "score": 31.3
+      "score": 27.21
     },
     {
       "id": "tagesschau-6e5583b5ab189154",
@@ -2057,7 +2265,7 @@
       "image": "https://images.tagesschau.de/image/5c2bcac3-c84d-4cc1-af48-ffb07a817f65/AAABoq4QDqc/AAABnSSvrFg/16x9-big/argentinien-sandabbau-100.jpg?width=1920",
       "published": "2026-12-26T08:49:44+01:00",
       "category": "Technologie",
-      "score": 34.79
+      "score": 30.71
     },
     {
       "id": "tagesschau-8b68d611b1586d7a",
@@ -2069,7 +2277,7 @@
       "image": "https://images.tagesschau.de/image/442b9370-07f9-4dee-af04-94b55a7c4398/AAABlgq8RWw/AAABnSSvrFg/16x9-big/wein-glas-alkohol-101.jpg?width=1920",
       "published": "2026-12-26T08:31:31+01:00",
       "category": "Nachrichten",
-      "score": 34.54
+      "score": 30.45
     },
     {
       "id": "deutsche-welle-5367550c930a751b",
@@ -2081,7 +2289,7 @@
       "image": "https://static.dw.com/image/80297247_6.jpg",
       "published": "2026-12-26T08:28:00+00:00",
       "category": "Politik",
-      "score": 44.33
+      "score": 40.24
     },
     {
       "id": "tagesschau-81a805c1f5eb4980",
@@ -2093,7 +2301,7 @@
       "image": "https://images.tagesschau.de/image/d2b4a089-ce97-4c77-9008-550b884a91b4/AAABoq-L_CA/AAABnSSvrFg/16x9-big/oesterreich-schnee-106.jpg?width=1920",
       "published": "2026-12-26T08:21:56+01:00",
       "category": "Technologie",
-      "score": 34.41
+      "score": 30.32
     },
     {
       "id": "golem-6625640bf5144b56",
@@ -2105,7 +2313,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216569&amp;page=1&amp;ts=1798266601",
       "published": "2026-12-26T07:30:01+01:00",
       "category": "Technologie",
-      "score": 30.69
+      "score": 26.6
     },
     {
       "id": "tagesschau-f9b460e61ad286aa",
@@ -2117,7 +2325,7 @@
       "image": "https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1920",
       "published": "2026-12-26T07:21:22+01:00",
       "category": "Technologie",
-      "score": 33.57
+      "score": 29.48
     },
     {
       "id": "deutsche-welle-e2378ceef380306b",
@@ -2129,7 +2337,7 @@
       "image": "https://static.dw.com/image/80297025_6.jpg",
       "published": "2026-12-26T06:53:00+00:00",
       "category": "Politik",
-      "score": 51.01
+      "score": 46.92
     },
     {
       "id": "netzpolitik-9d57e7b8df410707",
@@ -2141,7 +2349,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/unaushorchbra-scaled-e1796294900740.jpg",
       "published": "2026-12-26T06:13:21+00:00",
       "category": "Politik",
-      "score": 31.46
+      "score": 27.37
     },
     {
       "id": "tagesschau-3e0121dffae02e5d",
@@ -2153,7 +2361,7 @@
       "image": "https://images.tagesschau.de/image/0218edf3-e4bd-4829-8957-0c80f2a571b3/AAABoq_iZhQ/AAABnSSvrFg/16x9-big/chile-kupfermine-102.jpg?width=1920",
       "published": "2026-12-26T03:51:34+01:00",
       "category": "Nachrichten",
-      "score": 30.65
+      "score": 26.57
     },
     {
       "id": "tagesschau-dbe41472e637f2f1",
@@ -2165,7 +2373,7 @@
       "image": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
       "published": "2026-12-26T03:51:00+01:00",
       "category": "Politik",
-      "score": 75.51
+      "score": 65.86
     },
     {
       "id": "heise-a8ab129603ac3ba0",
@@ -2177,7 +2385,7 @@
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/1/6/40c3-logo-0186de2d69d0dc45.png",
       "published": "2026-12-26T01:39:00+01:00",
       "category": "Technologie",
-      "score": 26.81
+      "score": 22.72
     },
     {
       "id": "tagesschau-389cd43c0bfca4c4",
@@ -2189,7 +2397,7 @@
       "image": "https://images.tagesschau.de/image/117bc881-8d77-40af-aeca-428f8cf387d5/AAABoq8d_hw/AAABnSSvrFg/16x9-big/ukraine-kiew-220.jpg?width=1920",
       "published": "2026-12-25T22:40:36+01:00",
       "category": "Politik",
-      "score": 45.33
+      "score": 41.25
     },
     {
       "id": "tagesschau-4c740925a4ede6d3",
@@ -2201,19 +2409,7 @@
       "image": "https://images.tagesschau.de/image/b3b8af1f-e41e-4a60-82a9-43b1b7b7c613/AAABop31GJo/AAABnSSvrFg/16x9-big/costa-vdl-100.jpg?width=1920",
       "published": "2026-12-25T20:21:23+01:00",
       "category": "Politik",
-      "score": 35.4
-    },
-    {
-      "id": "tagesschau-f6cfc7d4bb00dd97",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-      "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-      "summary": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/892e5b74-7dbb-4f3d-a758-5b8a1c12a82e/AAABoq3mmBk/AAABnSSvrFg/16x9-big/koenig-charles-750.jpg?width=1920",
-      "published": "2026-12-25T19:41:30+01:00",
-      "category": "Technologie",
-      "score": 23.85
+      "score": 31.31
     },
     {
       "id": "deutsche-welle-1bc25c847c3ec38f",
@@ -2225,151 +2421,7 @@
       "image": "https://static.dw.com/image/80038396_6.jpg",
       "published": "2026-12-25T19:40:00+00:00",
       "category": "Nachrichten",
-      "score": 22.66
-    },
-    {
-      "id": "tagesschau-8ee4da773a3eae76",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-      "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. V on C. Stichler. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1920",
-      "published": "2026-12-25T19:09:04+01:00",
-      "category": "Nachrichten",
-      "score": 75.51
-    },
-    {
-      "id": "golem-7c479cb0a0e7044d",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
-      "link": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
-      "summary": "Die neue Strategie des US-Verteidigungsministeriums setzt stärker auf offensive Cyberoperationen. Private Unternehmen sollen dabei eine größere Rolle spielen. ( Cyberwar , Security )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216731&amp;page=1&amp;ts=1798218302",
-      "published": "2026-12-25T18:05:02+01:00",
-      "category": "Politik",
-      "score": 30.51
-    },
-    {
-      "id": "golem-55c900ff9723aee6",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "(g+) Milliardengeschäfte mit KI-Chips: Warum Elon Musk und Jensen Huang nicht ohne einander können",
-      "link": "https://www.golem.de/news/milliardengeschaefte-mit-ki-chips-warum-elon-musk-und-jensen-huang-nicht-ohne-einander-koennen-2612-216721.html",
-      "summary": "Als Nvidias Chef Jensen Huang seinen Posten verlor, sprang Elon Musk ihm zur Seite. Die New York Times hat die Gründe recherchiert. Von Grace Kay und Kalley Huang ( Elon Musk , Wirtschaft )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216721&amp;page=1&amp;ts=1798218001",
-      "published": "2026-12-25T18:00:01+01:00",
-      "category": "Wirtschaft",
-      "score": 22.44
-    },
-    {
-      "id": "deutsche-welle-a9744bde2b79a609",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "AfD in Sachsen-Anhalt: Widerstand gegen den Rechtsruck",
-      "link": "https://www.dw.com/de/afd-in-sachsen-anhalt-widerstand-gegen-den-rechtsruck/a-80254653?maca=de-rss-de-all-1119-rdf",
-      "summary": "Mit der AfD übernimmt eine rechtsextreme Partei erstmals die Regierung eines deutschen Bundeslandes. Wie können freie Medien, Kirchen und lokale Initiativen einer autoritären Politik entgegentreten?",
-      "image": "https://static.dw.com/image/80164706_6.jpg",
-      "published": "2026-12-25T17:53:00+00:00",
-      "category": "Politik",
-      "score": 24.17
-    },
-    {
-      "id": "golem-4ffbc8a59637d3fb",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
-      "link": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
-      "summary": "Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. ( Energie , Rechenzentrum )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216730&amp;page=1&amp;ts=1798216502",
-      "published": "2026-12-25T17:35:02+01:00",
-      "category": "Technologie",
-      "score": 19.09
-    },
-    {
-      "id": "golem-47a70eefdf3add18",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
-      "link": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
-      "summary": "US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. ( Nvidia , Server )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216728&amp;page=1&amp;ts=1798214641",
-      "published": "2026-12-25T17:04:01+01:00",
-      "category": "Technologie",
-      "score": 18.66
-    },
-    {
-      "id": "tagesschau-a2100abd23dc72cc",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Kirchen rufen zu mehr Mitgefühl auf",
-      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-      "summary": "Mehr Zusammenhalt, weniger Ausgrenzung - dazu haben die Kirchen zu Weihnachten aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz beklagte gesellschaftliche Kälte und zunehmende sprachliche Verrohung.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/85741db4-86d6-4b6f-ae1d-137c96b5a7d3/AAABoq3LCV4/AAABnSSvrFg/16x9-big/muenchen-dom-102.jpg?width=1920",
-      "published": "2026-12-25T17:02:39+01:00",
-      "category": "Technologie",
-      "score": 21.64
-    },
-    {
-      "id": "golem-51506517dd79ca52",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus",
-      "link": "https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
-      "summary": "Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. ( Supercomputer , Computer )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216729&amp;page=1&amp;ts=1798212841",
-      "published": "2026-12-25T16:34:01+01:00",
-      "category": "Technologie",
-      "score": 18.24
-    },
-    {
-      "id": "tagesschau-c81ead431ee09875",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
-      "link": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
-      "summary": "Am Weihnachtstag spendet Papst Leo XIV. den Segen \"Urbi et Orbi\". In seiner Ansprache erinnert er an das Leid von Kindern, die in Konflikten aufwachsen - und erklärt, was es aus seiner Sicht für Frieden braucht. Von Anna Giordano. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/766385e2-e564-44dc-8d9e-7c048999634b/AAABoq16XJg/AAABnSSvrFg/16x9-big/papst-1222.jpg?width=1920",
-      "published": "2026-12-25T15:57:35+01:00",
-      "category": "Technologie",
-      "score": 20.74
-    },
-    {
-      "id": "golem-205a26c9d7b7b62c",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern",
-      "link": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
-      "summary": "Mehrere KI-Unternehmen wollen sich offenbar für bis zu sieben Jahre Speicherchips sichern. Einige erwägen sogar Zehnjahresverträge. ( Hynix , KI )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216727&amp;page=1&amp;ts=1798208942",
-      "published": "2026-12-25T15:29:02+01:00",
-      "category": "Wirtschaft",
-      "score": 20.34
-    },
-    {
-      "id": "tagesschau-4a52a71157de54ad",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/03a815ed-cfae-4cb2-9862-a61bfd37898a/AAABoq0hEGA/AAABnSSvrFg/16x9-big/finnland-238.jpg?width=1920",
-      "published": "2026-12-25T15:09:48+01:00",
-      "category": "Nachrichten",
-      "score": 75.51
-    },
-    {
-      "id": "deutsche-welle-e62a04a14b6be545",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Über Finnland abgeschossene Rakete kam wohl aus Russland",
-      "link": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf",
-      "summary": "Der finnische Präsident Alexander Stubb spricht von einem ernsten Vorfall. Eine direkte militärische Bedrohung seines Landes sieht er aber aktuell nicht.",
-      "image": "https://static.dw.com/image/80296010_6.jpg",
-      "published": "2026-12-25T14:07:00+00:00",
-      "category": "Nachrichten",
-      "score": 18.03
+      "score": 18.57
     }
   ]
 }

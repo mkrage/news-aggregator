@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:04:34.608590+00:00",
+  "generatedAt": "2026-12-27T18:58:48.999332+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
       "published": "2026-12-27T02:45:48+01:00",
       "category": "Politik",
-      "score": 91.51,
+      "score": 91.66,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -39,19 +39,14 @@
       "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
       "published": "2026-12-27T11:11:58+01:00",
       "category": "Politik",
-      "score": 89.4,
+      "score": 86.98,
       "coverage": {
-        "sourceCount": 5,
+        "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen",
             "link": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
-            "link": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss"
           },
           {
             "source": "handelsblatt",
@@ -76,14 +71,14 @@
       "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
       "published": "2026-12-27T10:37:45+01:00",
       "category": "Politik",
-      "score": 86.83,
+      "score": 86.98,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
-            "link": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html"
+            "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+            "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html"
           },
           {
             "source": "deutsche-welle",
@@ -108,39 +103,61 @@
       "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
       "published": "2026-12-27T10:38:33+01:00",
       "category": "Politik",
-      "score": 83.31,
+      "score": 86.28,
       "coverage": {
         "sourceCount": 4,
         "others": [
           {
             "source": "spiegel",
-            "title": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
-            "link": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-            "link": "https://www.handelsblatt.com/politik/international/kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280406.html"
+            "title": "US-Politiker warnen vor möglichem Militäreinsatz gegen Kuba",
+            "link": "https://www.spiegel.de/ausland/us-politiker-warnen-vor-moeglichem-militaereinsatz-gegen-kuba-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
           },
           {
             "source": "deutsche-welle",
             "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
             "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+            "link": "https://www.handelsblatt.com/politik/international/kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280406.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-0323d36eaddbfa5a",
+      "id": "deutschlandfunk-3a6dc12c0741c739",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Nach Ende der Waffenruhe - Ukraine meldet zehn Tote nach russischen Angriffen",
-      "link": "https://www.deutschlandfunk.de/ukraine-meldet-zehn-tote-nach-russischen-angriffen-102.html",
-      "summary": "Nach Ende der Waffenruhe sind bei russischen Angriffen in der Ukraine mindestens zehn Menschen getötet worden.",
-      "image": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "title": "Gazastreifen - Außenminister Wadephul fordert von Israel mehr Hilfslieferungen für die Bevölkerung",
+      "link": "https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-israel-mehr-hilfslieferungen-fuer-die-bevoelkerung-100.html",
+      "summary": "Außenminister Wadephul hat die neue israelische Regierung aufgefordert, ihre Zusagen für mehr humanitäre Hilfe im Gazastreifen schnell umzusetzen.",
+      "image": "https://bilder.deutschlandfunk.de/4b/f8/f3/85/4bf8f385-e322-4100-beac-4be7647a4720/bundesaussenminister-wadephul-102-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
       "category": "Politik",
-      "score": 77.83,
+      "score": 85.98,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Israel mit neuer Regierung: Wadephul an Israels Regierung: Gaza-Hilfe schnell umsetzen",
+            "link": "https://www.handelsblatt.com/politik/deutschland/israel-mit-neuer-regierung-wadephul-an-israels-regierung-gaza-hilfe-schnell-umsetzen/100280378.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutschlandfunk-a81c2ed5024459f8",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Moldau protestiert gegen Luftraumverletzungen durch russische Drohnen",
+      "link": "https://www.deutschlandfunk.de/moldau-protestiert-gegen-luftraumverletzungen-durch-russische-drohnen-100.html",
+      "summary": "Die Republik Moldau hat gegen das wiederholte Eindringen russischer Kampfdrohnen in ihren Luftraum protestiert.",
+      "image": "https://bilder.deutschlandfunk.de/79/6e/3e/86/796e3e86-e9d3-4fe4-9441-01c7d63fe8d5/flagge-moldau-100-1280x1280.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 85.98,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -153,16 +170,40 @@
       }
     },
     {
+      "id": "handelsblatt-d47b39f61d7b03d2",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
+      "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
+      "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation.",
+      "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
+      "published": "2026-12-27T17:54:59+00:00",
+      "category": "Politik",
+      "score": 76.11
+    },
+    {
+      "id": "spiegel-42b728219953d3c6",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
+      "link": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss",
+      "summary": "Die Ukraine hat erneut eine im eigenen Land entwickelte ballistische Rakete vom Typ FP-7 eingesetzt – diesmal angeblich im russischen Hinterland.",
+      "image": "https://cdn.prod.www.spiegel.de/images/df5c334e-2b8e-4bf5-8e10-04ff6b461028_w1200_r1.778_fpx60.67_fpy54.99.jpg",
+      "published": "2026-12-27T16:40:00+01:00",
+      "category": "Politik",
+      "score": 75.24
+    },
+    {
       "id": "spiegel-df71b37d0a752bb7",
       "source": "spiegel",
       "sourceWeight": 0.95,
       "title": "Belastungstest für Koalition: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
       "link": "https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss",
-      "summary": "Die Grünen wollen die Prüfung eines AfD-Verbots zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
+      "summary": "Die Grünen wollen die Prüfung eines AfD-Verbotsantrags zur Gewissensfrage machen: Die Bundestagsabgeordneten sollen jenseits von Fraktionslinien abstimmen. Das könnte das Bündnis aus CDU und SPD belasten.",
       "image": "https://cdn.prod.www.spiegel.de/images/a6bfb8ca-eec2-411c-806c-09b30e124ad8_w1200_r1.778_fpx46.54_fpy51.jpg",
       "published": "2026-12-27T13:56:00+01:00",
       "category": "Politik",
-      "score": 77.05,
+      "score": 72.96,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -175,55 +216,52 @@
       }
     },
     {
-      "id": "handelsblatt-d47b39f61d7b03d2",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
-      "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-      "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. Die US-Demokraten warnen Präsident Trump vor einer Eskalation.",
-      "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
-      "published": "2026-12-27T11:29:33+00:00",
-      "category": "Politik",
-      "score": 74.85
-    },
-    {
-      "id": "handelsblatt-8e56d1e2de970443",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Krieg: Ukrainische Firmen stellen private Flugabwehreinheiten auf",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukrainische-firmen-stellen-private-flugabwehreinheiten-auf/100278901.html",
-      "summary": "Die Abwehr russischer Luftangriffe ist für die Ukraine eine der größten Herausforderungen des Krieges. Seit einem Jahr können auch private Akteure zum Kampf gegen Drohnen beitragen.",
-      "image": "https://images.handelsblatt.com/rsevmIplxeW9/cover/900/506/0/0/261/261/0.5/0.5/ukrainische-soldaten-in-charkiw-bereiten-drohne-vor-auf-beiden-seiten-der-front-wichtiges-kampfmaterial..jpg",
-      "published": "2026-12-27T08:33:01+00:00",
-      "category": "Politik",
-      "score": 72.4
-    },
-    {
-      "id": "deutschlandfunk-1807f34c586f5d07",
+      "id": "deutschlandfunk-1ac6b5fdf4199db3",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Massenpanik - Mindestens 21 Tote bei Gedränge vor Konzert in Kamerun",
-      "link": "https://www.deutschlandfunk.de/mindestens-21-tote-bei-gedraenge-vor-konzert-in-kamerun-106.html",
-      "summary": "In Kameruns Hauptstadt Jaunde sind bei einer Massenpanik vor einem Konzert mindestens 21 Menschen ums Leben gekommen.",
-      "image": "https://bilder.deutschlandfunk.de/ea/aa/04/85/eaaa0485-822a-4346-a494-3263e75900a0/rapper-tiakola-frankreich-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
+      "title": "Parteien - SPD-Politiker kündigen Kurswechsel bei Außenpolitik an",
+      "link": "https://www.deutschlandfunk.de/spd-politiker-kuendigen-kurswechsel-bei-aussenpolitik-an-100.html",
+      "summary": "Die SPD will ihre Positionen ‌in der Außen- und ⁠Sicherheitspolitik schärfen. Sowohl SPD-Generalsekretär ⁠Klüssendorf als auch der außenpolitische Sprecher der SPD, Ahmetovic, betonten, dass es eine Neujustierung brauche - ohne aber die Unterstützung der Ukraine aufzugeben.",
+      "image": "https://bilder.deutschlandfunk.de/e3/35/58/e6/e33558e6-86d1-4d8d-96a1-2f523a94cf63/kluessendorf-spd-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 69.98
+    },
+    {
+      "id": "deutschlandfunk-aa305e88608d2f0f",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen",
+      "link": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
+      "summary": "Rund 6,4 Millionen Menschen in Serbien sind heute dazu aufgerufen, einen neuen Staatspräsidenten zu wählen. Als klarer Favorit gilt der Chemieprofessor Saicic, den die bei der Parlamentswahl im Oktober erfolgreiche Studentenbewegung aufgestellt hat. Seine Wahl würde den Machtwechsel nach der Niederlage der nationalistischen SNS-Partei des Langzeitherrschers Vucic weiter festigen.",
+      "image": "https://bilder.deutschlandfunk.de/4b/95/3b/64/4b953b64-d639-4ca9-88ef-ad39d804643f/wahl-serbien-stimmabgabe-saicic-100-1920x1920.jpg",
+      "published": "2026-12-27T19:57:06+01:00",
+      "category": "Politik",
+      "score": 69.98
+    },
+    {
+      "id": "spiegel-08b548b6dc092db8",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
+      "link": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss",
+      "summary": "Unter Gadi Eisenkot zeigt Israel ein freundlicheres Gesicht. Aber wird die Welt das Land nun mit anderen Augen sehen?",
+      "image": "https://cdn.prod.www.spiegel.de/images/bc266402-d6da-4a07-8091-40bf16248e9d_w1200_r1.778_fpx63_fpy62.jpg",
+      "published": "2026-12-27T17:00:00+01:00",
+      "category": "Politik",
+      "score": 67.52
+    },
+    {
+      "id": "spiegel-f65c9311f80dab40",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Krieg gegen Iran: U.S. Air Force war offenbar schlecht vorbereitet",
+      "link": "https://www.spiegel.de/ausland/krieg-gegen-iran-u-s-air-force-war-offenbar-schlecht-vorbereitet-a-c0c37dd9-4b41-467b-a22b-83d0ebd443bb#ref=rss",
+      "summary": "Zu wenig Personal, zu hoher Munitionsverbrauch: Ein neuer Report zeigt, wie die USA in den Irankrieg gestolpert sind. Die Autoren warnen, man sei »auf einen Krieg mit einem mächtigeren Rivalen wie China« nicht vorbereitet.",
+      "image": "https://cdn.prod.www.spiegel.de/images/3fb9110e-46b0-4032-a4ec-072e3d9d1153_w1200_r1.778_fpx61.98_fpy55.01.jpg",
+      "published": "2026-12-27T19:48:00+01:00",
       "category": "Nachrichten",
-      "score": 71.51,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Kamerun: Tote bei Massenpanik vor Konzert von Rapper Tiakola",
-            "link": "https://www.spiegel.de/ausland/kamerun-tote-bei-massenpanik-vor-konzert-von-rapper-tiakola-a-3401610e-a110-4623-b002-8fd42a4ce748#ref=rss"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Neun Tote bei Massenpanik in Kamerun",
-            "link": "https://www.dw.com/de/neun-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
+      "score": 66.85
     },
     {
       "id": "handelsblatt-4fac9f31c96704ed",
@@ -235,77 +273,19 @@
       "image": "https://images.handelsblatt.com/XiKaVASY5h-l/cover/900/506/0/0/107/107/0.5/0.5/marine-le-pen.jpg",
       "published": "2026-12-27T06:30:08+00:00",
       "category": "Politik",
-      "score": 70.69
+      "score": 66.6
     },
     {
-      "id": "deutschlandfunk-aa305e88608d2f0f",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Studentenbewegung - Präsidentenwahl in Serbien soll den Machtwechsel festigen",
-      "link": "https://www.deutschlandfunk.de/praesidentenwahl-in-serbien-soll-den-machtwechsel-festigen-100.html",
-      "summary": "Rund 6,4 Millionen Menschen in Serbien sind heute dazu aufgerufen, einen neuen Staatspräsidenten zu wählen. Als klarer Favorit gilt der Chemieprofessor Saicic, den die bei der Parlamentswahl im Oktober erfolgreiche Studentenbewegung aufgestellt hat. Seine Wahl würde den Machtwechsel nach der Niederlage der nationalistischen SNS-Partei des Langzeitherrschers Vucic weiter festigen.",
-      "image": "https://bilder.deutschlandfunk.de/4b/95/3b/64/4b953b64-d639-4ca9-88ef-ad39d804643f/wahl-serbien-stimmabgabe-saicic-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Politik",
-      "score": 69.83
-    },
-    {
-      "id": "deutschlandfunk-e24e376e2cf95b78",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Erscheinungsbild von Schwarz-Rot - Kretschmer: Koalitionsbruch im Bund wäre \"Harakiri\"",
-      "link": "https://www.deutschlandfunk.de/kretschmer-koalitionsbruch-im-bund-waere-harakiri-100.html",
-      "summary": "Sachsens Ministerpräsident Kretschmer sorgt sich um einen Vertrauensverlust der aktuellen Bundesregierung. Ein größerer Teil der Bevölkerung traue es der schwarz-roten Koalition nicht mehr zu, das Notwendige zu tun, sagte der CDU-Politiker dem Kölner Stadt-Anzeiger.",
-      "image": "https://bilder.deutschlandfunk.de/0f/59/38/01/0f593801-669f-4f7b-ba68-9ab4d880626a/michael-kretschmer-cdu-100-1920x1920.jpg",
-      "published": "2026-12-27T14:52:09+01:00",
-      "category": "Politik",
-      "score": 69.83,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Bundespolitik +++: Koalitionsbruch im Bund wäre laut Kretschmer „Harakiri“",
-            "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-koalitionsbruch-im-bund-waere-lautkretschmer-harakiri/100137034.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-eeef991f9379e7af",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Deutscher Baggersee in »Lake Ontario« umbenannt",
-      "link": "https://www.spiegel.de/panorama/deutscher-baggersee-in-lake-ontario-umbenannt-a-99a07048-ce2c-4ee1-b869-d7b9742d6688#ref=rss",
-      "summary": "Nachdem US-Präsident Trump den Ontariosee in »Lake America« umbenannt hat, gibt es jetzt einen neuen: im Schwarzwald.",
-      "image": "https://cdn.prod.www.spiegel.de/images/130fb7cd-a990-4e27-a681-c6dbfe695ba5_w1200_r1.778_fpx41.34_fpy50.jpg",
-      "published": "2026-12-27T14:32:00+01:00",
-      "category": "Politik",
-      "score": 69.55
-    },
-    {
-      "id": "spiegel-c0d84fa563d9f864",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Ukraine: Ich war in der Stadt, die Russland seit Monaten fast ununterbrochen bombardiert",
-      "link": "https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss",
-      "summary": "Tote, Trümmer, abgemagerte Hunde: Es ist ein Wunder, dass in Slowjansk im Osten der Ukraine der Strom noch funktioniert. Was hält die Bewohner in der Stadt?",
-      "image": "https://cdn.prod.www.spiegel.de/images/e05716f0-cabc-442e-b0c7-19544a47f313_w1200_r1.778_fpx47_fpy83.jpg",
-      "published": "2026-12-27T13:47:00+01:00",
-      "category": "Politik",
-      "score": 68.92
-    },
-    {
-      "id": "deutsche-welle-273bd4f5a13544c2",
-      "source": "deutsche-welle",
+      "id": "handelsblatt-abc800ae427a54a9",
+      "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "Golfstaaten: Immer mehr Frauen in Führungspositionen",
-      "link": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-all-1119-rdf",
-      "summary": "Trotz monatelanger Spannungen in der Region und der wirtschaftlichen Folgen des Iran-Krieges können Unternehmerinnen in den Golfstaaten auf ein erfolgreiches Jahr zurückblicken. Was treibt ihren Erfolg an?",
-      "image": "https://static.dw.com/image/80058605_6.jpg",
-      "published": "2026-12-27T07:03:00+00:00",
-      "category": "Wirtschaft",
-      "score": 63.14
+      "title": "Konflikt im Libanon: Israel tötet Hisbollah-Militärchef - Libanon unter Druck",
+      "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-israel-toetet-hisbollah-militaerchef-libanon-unter-druck/100280388.html",
+      "summary": "Straßenblockaden, Hisbollah-Proteste und israelische Luftangriffe: Der Libanon kommt nicht zur Ruhe. Droht eine weitere Eskalation?",
+      "image": "https://images.handelsblatt.com/ckbym6P1xWbW/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-libanon.jpg",
+      "published": "2026-12-27T15:02:14+00:00",
+      "category": "Politik",
+      "score": 65.71
     }
   ]
 }
