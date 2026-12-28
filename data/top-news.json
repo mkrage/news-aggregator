@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:58:50.864120+00:00",
+  "generatedAt": "2026-12-28T03:36:00.078647+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
       "published": "2026-12-27T10:37:45+01:00",
       "category": "Politik",
-      "score": 86.86,
+      "score": 86.93,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -35,23 +35,23 @@
       }
     },
     {
-      "id": "handelsblatt-6f002c7591c829ae",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-will-an-neujahrs-waffenruhe-festhalten/100280487.html",
-      "summary": "Russland bereitet sich auf die nächste Feuerpause im Krieg gegen die Ukraine vor. Derweil bekräftigt Außenminister Lawrow den Wunsch auf einen „ewigen“ Frieden - allerdings zu seinen Bedingungen.",
-      "image": "https://images.handelsblatt.com/5fV2zUwu64vi/cover/900/506/0/0/106/105/0.5/0.5/winter-in-kiew-archivbild.jpg",
-      "published": "2026-12-28T01:31:35+00:00",
+      "id": "spiegel-f7ddeb2cba760e30",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben",
+      "link": "https://www.spiegel.de/ausland/donald-trump-soll-wegen-chipgesetz-vor-drittem-weltkrieg-gewarnt-haben-a-08c1beae-1d73-4645-9538-70cb583f43c3#ref=rss",
+      "summary": "Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China zerrütten, fürchtet Donald Trump. Ein chinesischer Angriff auf Taiwan sei »unvermeidlich«, erklärte er laut Medienberichten. Gestoppt hat er das Gesetz jedoch nicht.",
+      "image": "https://cdn.prod.www.spiegel.de/images/5efe4dae-59b7-49b6-98b0-f2c33b7a907e_w1200_r1.778_fpx59.99_fpy49.99.jpg",
+      "published": "2026-12-28T04:28:00+01:00",
       "category": "Politik",
-      "score": 83.79,
+      "score": 85.89,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "deutsche-welle",
-            "title": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
-            "link": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+            "source": "handelsblatt",
+            "title": "Streit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
+            "link": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html"
           }
         ]
       }
@@ -66,7 +66,7 @@
       "image": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920",
       "published": "2026-12-28T03:05:24+01:00",
       "category": "Politik",
-      "score": 83.53,
+      "score": 83.61,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -84,6 +84,28 @@
       }
     },
     {
+      "id": "handelsblatt-6f002c7591c829ae",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-will-an-neujahrs-waffenruhe-festhalten/100280487.html",
+      "summary": "Russland bereitet sich auf die nächste Feuerpause im Krieg gegen die Ukraine vor. Derweil bekräftigt Außenminister Lawrow den Wunsch auf einen „ewigen“ Frieden - allerdings zu seinen Bedingungen.",
+      "image": "https://images.handelsblatt.com/5fV2zUwu64vi/cover/900/506/0/0/106/105/0.5/0.5/winter-in-kiew-archivbild.jpg",
+      "published": "2026-12-28T01:31:35+00:00",
+      "category": "Politik",
+      "score": 83.27,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
+            "link": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
       "id": "tagesschau-a62e6f04e59d57d2",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -93,7 +115,7 @@
       "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
       "published": "2026-12-27T10:38:33+01:00",
       "category": "Politik",
-      "score": 79.61,
+      "score": 79.1,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -123,9 +145,9 @@
       "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-doch-nicht-unterschreiben-102.html",
       "summary": "US-Präsident Trump verweigert seine Unterschrift unter das Exportkontrollgesetz für Hochleistungs-Computerchips.",
       "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg",
-      "published": "2026-12-28T03:48:25+01:00",
+      "published": "2026-12-28T04:30:42+01:00",
       "category": "Politik",
-      "score": 77.86,
+      "score": 77.93,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -138,18 +160,6 @@
       }
     },
     {
-      "id": "handelsblatt-e5964c8aa587ccfa",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Streit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
-      "link": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html",
-      "summary": "Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China zerrütten, fürchtet Donald Trump. Intern soll der US-Präsident sogar vor einem dritten Weltkrieg gewarnt haben.",
-      "image": "https://images.handelsblatt.com/hnnYft-niQnB/cover/900/506/0/0/0/585/0.5/0.5/us-praesident-donald-trump.jpg",
-      "published": "2026-12-28T02:09:43+00:00",
-      "category": "Politik",
-      "score": 76.32
-    },
-    {
       "id": "tagesschau-adfd778fc361c869",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -159,7 +169,7 @@
       "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
       "published": "2026-12-27T02:45:48+01:00",
       "category": "Politik",
-      "score": 73.05,
+      "score": 72.53,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -181,7 +191,7 @@
       "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
       "published": "2026-12-27T20:28:23+00:00",
       "category": "Politik",
-      "score": 71.58
+      "score": 71.06
     },
     {
       "id": "deutschlandfunk-1381c14c438e363a",
@@ -189,11 +199,11 @@
       "sourceWeight": 0.95,
       "title": "CDU - Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor",
       "link": "https://www.deutschlandfunk.de/wahlforscher-jung-wirft-kanzler-merz-schwere-fuehrungsfehler-vor-100.html",
-      "summary": "CDU/Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor",
+      "summary": "Der Wahlforscher Matthias Jung hat Bundeskanzler Merz schwere Fehler bei der Regierungsführung und der politischen Ausrichtung der CDU vorgeworfen.",
       "image": "https://bilder.deutschlandfunk.de/bc/a2/b8/b0/bca2b8b0-ad10-4215-9b04-1774cb917c70/merz-208-1920x1920.jpg",
-      "published": "2026-12-28T03:48:25+01:00",
+      "published": "2026-12-28T04:30:42+01:00",
       "category": "Politik",
-      "score": 69.86
+      "score": 69.93
     },
     {
       "id": "deutschlandfunk-1a6debfe7cb501bd",
@@ -203,9 +213,9 @@
       "link": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html",
       "summary": "Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der Zeitpunkt gekommen sei, ein \"Gruppenverfahren\" zu starten.",
       "image": "https://bilder.deutschlandfunk.de/62/13/94/8a/6213948a-329b-49b9-9aac-ebdbd3869153/katharina-droege-108-1920x1920.jpg",
-      "published": "2026-12-28T03:48:25+01:00",
+      "published": "2026-12-28T04:30:42+01:00",
       "category": "Politik",
-      "score": 69.86
+      "score": 69.93
     },
     {
       "id": "deutschlandfunk-29e89e2959712d56",
@@ -215,9 +225,9 @@
       "link": "https://www.deutschlandfunk.de/ausschreitungen-vor-geplanter-rueckkehr-hasinas-nach-bangladesch-102.html",
       "summary": "Die zum Tode verurteilte frühere Regierungschefin von Bangladesch, Hasina, will heute aus dem indischen Exil in ihre Heimat zurückkehren.",
       "image": "https://bilder.deutschlandfunk.de/4e/c5/f2/f7/4ec5f2f7-2c53-453e-ad12-62c60aff1e52/bangladesch-ex-regierungschefin-hasina-100-1920x1920.jpg",
-      "published": "2026-12-28T03:48:25+01:00",
+      "published": "2026-12-28T04:30:42+01:00",
       "category": "Politik",
-      "score": 69.86,
+      "score": 69.93,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -230,6 +240,18 @@
       }
     },
     {
+      "id": "handelsblatt-570423f1bdeea848",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
+      "link": "https://www.handelsblatt.com/politik/deutschland/waffenlieferungen-deutsche-ruestungsexporte-erreichen-rekordwert/100280498.html",
+      "summary": "Die Waffenlieferungen in die Ukraine treiben die deutsche Rüstungsexport-Bilanz in die Höhe. Besonders heikel sind aber die Genehmigungen für ein anderes Land unter den zehn wichtigsten Empfängern.",
+      "image": "https://images.handelsblatt.com/mubgOAnDJUxO/cover/900/506/0/0/106/106/0.5/0.5/klausurtagung-der-bundesregierung.jpg",
+      "published": "2026-12-28T03:00:28+00:00",
+      "category": "Politik",
+      "score": 68.51
+    },
+    {
       "id": "spiegel-3933d431f176b91c",
       "source": "spiegel",
       "sourceWeight": 0.95,
@@ -239,7 +261,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/4666ccc4-c35f-4fd6-bb0f-27e61d72e11f_w1200_r1.778_fpx61.36_fpy50.jpg",
       "published": "2026-12-28T02:25:00+01:00",
       "category": "Politik",
-      "score": 68.7
+      "score": 68.18
     },
     {
       "id": "spiegel-a73e2f3f056a8a06",
@@ -251,7 +273,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/4b95bd74-8e25-4eaa-a86c-74a82b72e5a6_w1200_r1.778_fpx40_fpy36.jpg",
       "published": "2026-12-27T22:18:00+01:00",
       "category": "Politik",
-      "score": 65.27
+      "score": 64.75
     },
     {
       "id": "golem-31036fcfb981e849",
@@ -263,7 +285,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216754&amp;page=1&amp;ts=1798417321",
       "published": "2026-12-28T01:22:01+01:00",
       "category": "Technologie",
-      "score": 62.82,
+      "score": 62.31,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -274,18 +296,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "spiegel-08b548b6dc092db8",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird",
-      "link": "https://www.spiegel.de/ausland/israel-warum-der-hass-mit-der-neuen-regierung-nicht-einfach-verschwinden-wird-a-ed38aeea-29b8-4974-8c6b-a1d31bf8a933#ref=rss",
-      "summary": "Unter Gadi Eisenkot zeigt Israel ein freundlicheres Gesicht. Aber wird die Welt das Land nun mit anderen Augen sehen?",
-      "image": "https://cdn.prod.www.spiegel.de/images/bc266402-d6da-4a07-8091-40bf16248e9d_w1200_r1.778_fpx63_fpy62.jpg",
-      "published": "2026-12-27T17:00:00+01:00",
-      "category": "Politik",
-      "score": 60.85
     }
   ]
 }
