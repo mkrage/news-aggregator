@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:21:25.639166+00:00",
+  "generatedAt": "2026-12-28T02:58:50.864120+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
       "published": "2026-12-27T10:37:45+01:00",
       "category": "Politik",
-      "score": 86.97,
+      "score": 86.86,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -22,29 +22,51 @@
             "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-112.html"
           },
           {
+            "source": "handelsblatt",
+            "title": "Konflikt im Libanon: Explosionen in Beirut - erneut Hisbollah-Proteste",
+            "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-explosionen-in-beirut-erneut-hisbollah-proteste/100280484.html"
+          },
+          {
             "source": "deutsche-welle",
             "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
             "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Demonstrationen: Ausschreitungen bei Protesten gegen Regierung in Israel",
-            "link": "https://www.handelsblatt.com/politik/international/demonstrationen-ausschreitungen-bei-protesten-gegen-regierung-in-israel/100280356.html"
           }
         ]
       }
     },
     {
-      "id": "tagesschau-a41901d41dbd7587",
+      "id": "handelsblatt-6f002c7591c829ae",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-russland-will-an-neujahrs-waffenruhe-festhalten/100280487.html",
+      "summary": "Russland bereitet sich auf die nächste Feuerpause im Krieg gegen die Ukraine vor. Derweil bekräftigt Außenminister Lawrow den Wunsch auf einen „ewigen“ Frieden - allerdings zu seinen Bedingungen.",
+      "image": "https://images.handelsblatt.com/5fV2zUwu64vi/cover/900/506/0/0/106/105/0.5/0.5/winter-in-kiew-archivbild.jpg",
+      "published": "2026-12-28T01:31:35+00:00",
+      "category": "Politik",
+      "score": 83.79,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "Kurze Waffenruhe im Ukraine-Krieg vorbei - Kyjiw unter Beschuss",
+            "link": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-9f1a06680d69990f",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-      "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1920",
-      "published": "2026-12-27T22:56:32+01:00",
+      "title": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl in Serbien gewonnen, nun siegte ihr Kandidat Saičić bei der Präsidentschaftswahl. Nach vielen Jahren unter Machthaber Vucic hoffen viele Serben nun auf einen Neuanfang. Von Verena Fücker. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920",
+      "published": "2026-12-28T03:05:24+01:00",
       "category": "Politik",
-      "score": 83.65,
+      "score": 83.53,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -62,60 +84,6 @@
       }
     },
     {
-      "id": "deutschlandfunk-1a6debfe7cb501bd",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Parteienverbot - Grüne planen Abstimmung zu AfD-Prüfung im Bundestag - Union und SPD droht Belastungstest",
-      "link": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html",
-      "summary": "Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der Zeitpunkt gekommen sei, ein \"Gruppenverfahren\" zu starten.",
-      "image": "https://bilder.deutschlandfunk.de/62/13/94/8a/6213948a-329b-49b9-9aac-ebdbd3869153/katharina-droege-108-1920x1920.jpg",
-      "published": "2026-12-28T00:19:08+01:00",
-      "category": "Politik",
-      "score": 82.65,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "AfD: Die Grünen bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-            "link": "https://www.spiegel.de/politik/deutschland/afd-die-gruenen-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Abgeordnete sollen entscheiden: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
-            "link": "https://www.handelsblatt.com/politik/deutschland/abgeordnete-sollen-entscheiden-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor/100280382.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-7bccfa5fb7182f81",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-      "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
-      "published": "2026-12-27T20:19:57+01:00",
-      "category": "Politik",
-      "score": 80.33,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "spiegel",
-            "title": "Ukraine-Krieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
-            "link": "https://www.spiegel.de/ausland/ukrainekrieg-selenskyj-meldet-treffer-mit-neuer-ballistischer-rakete-in-russland-a-f7fc82d5-503b-463e-af1a-3c6711797cca#ref=rss"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "+++ Ukraine-Krieg +++: Ukraine – Tote und Verletzte nach russischen Angriffen",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-tote-und-verletzte-nach-russischen-angriffen/27982126.html"
-          }
-        ]
-      }
-    },
-    {
       "id": "tagesschau-a62e6f04e59d57d2",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -125,10 +93,15 @@
       "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
       "published": "2026-12-27T10:38:33+01:00",
       "category": "Politik",
-      "score": 77.48,
+      "score": 79.61,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 4,
         "others": [
+          {
+            "source": "spiegel",
+            "title": "Kuba: US-Politiker warnen vor möglichem Militäreinsatz",
+            "link": "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
+          },
           {
             "source": "deutsche-welle",
             "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
@@ -136,30 +109,64 @@
           },
           {
             "source": "handelsblatt",
-            "title": "+++ Newsblog USA +++: Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
-            "link": "https://www.handelsblatt.com/politik/international/usa-trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen/29669594.html"
+            "title": "+++ Newsblog USA +++: Trump lässt Gesetz zu Chip-Exporten ohne seine Unterschrift in Kraft treten",
+            "link": "https://www.handelsblatt.com/politik/international/usa-trump-laesst-gesetz-zu-chip-exporten-ohne-seine-unterschrift-in-kraft-treten/29669594.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-734f64f0f284487a",
+      "id": "deutschlandfunk-b97ec6ff278bfcac",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
-      "link": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-102.html",
-      "summary": "In den USA mehren sich die Stimmen, die vor einem möglichen US-Einsatz gegen Kuba warnen. Wie die britische Zeitung \"The Guardian\" berichtet, gibt es aus den Reihen sowohl der Republikaner als auch der Demokraten kritische Stimmen. Zuletzt hatte die Armee Tankflugzeuge nach Florida verlegt. Außerdem war ein US-Kriegsschiff vor Kuba gesichtet worden.",
-      "image": "https://bilder.deutschlandfunk.de/5f/9c/96/49/5f9c9649-5097-4411-ae21-dc4795ca7861/515875901-100-1920x1920.jpg",
-      "published": "2026-12-28T00:19:08+01:00",
-      "category": "Nachrichten",
-      "score": 74.97,
+      "title": "Wirtschaft - Trump will Exportkontrollgesetz doch nicht unterschreiben",
+      "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-doch-nicht-unterschreiben-102.html",
+      "summary": "US-Präsident Trump verweigert seine Unterschrift unter das Exportkontrollgesetz für Hochleistungs-Computerchips.",
+      "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg",
+      "published": "2026-12-28T03:48:25+01:00",
+      "category": "Politik",
+      "score": 77.86,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "spiegel",
-            "title": "Kuba: US-Politiker warnen vor möglichem Militäreinsatz",
-            "link": "https://www.spiegel.de/ausland/kuba-us-politiker-warnen-vor-moeglichem-militaereinsatz-a-b450f5c6-f1f9-40f9-a11e-83166b0c9183#ref=rss"
+            "title": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt in Kraft",
+            "link": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "handelsblatt-e5964c8aa587ccfa",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Streit mit China: Trump will Chipgesetz weder unterzeichnen noch stoppen",
+      "link": "https://www.handelsblatt.com/politik/international/streit-mit-china-trump-will-chipgesetz-weder-unterzeichnen-noch-stoppen/100280490.html",
+      "summary": "Die neuen Exportregeln für KI-Chips könnten das Verhältnis zu China zerrütten, fürchtet Donald Trump. Intern soll der US-Präsident sogar vor einem dritten Weltkrieg gewarnt haben.",
+      "image": "https://images.handelsblatt.com/hnnYft-niQnB/cover/900/506/0/0/0/585/0.5/0.5/us-praesident-donald-trump.jpg",
+      "published": "2026-12-28T02:09:43+00:00",
+      "category": "Politik",
+      "score": 76.32
+    },
+    {
+      "id": "tagesschau-adfd778fc361c869",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+      "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+      "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
+      "published": "2026-12-27T02:45:48+01:00",
+      "category": "Politik",
+      "score": 73.05,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Diplomatie: OSZE einigt sich für vier Jahre auf Vorsitzstaaten",
+            "link": "https://www.handelsblatt.com/politik/international/diplomatie-osze-einigt-sich-fuer-vier-jahre-auf-vorsitzstaaten/100280418.html"
           }
         ]
       }
@@ -170,11 +177,11 @@
       "sourceWeight": 0.9,
       "title": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
       "link": "https://www.handelsblatt.com/politik/international/usa-wird-keine-kapitulation-geben-kuba-wartet-auf-trumps-angriff/100280412.html",
-      "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. US-Demokraten und einzelne Republikaner warnen Präsident Trump vor einer Eskalation.",
+      "summary": "Die USA planen offenbar einen Angriff auf Kubas Drohnenflotte und entsenden ein Kriegsschiff und Tankflugzeuge. US-Demokraten und einzelne Republikaner warnen Trump vor einer Eskalation.",
       "image": "https://images.handelsblatt.com/8Jxmf02nHxlB/cover/900/506/0/0/0/625/0.5/0.5/combo-this-combination-of-pictures-created-on-december-26-2026-shows-us-president-donald-trump.jpg",
       "published": "2026-12-27T20:28:23+00:00",
       "category": "Politik",
-      "score": 74.6
+      "score": 71.58
     },
     {
       "id": "deutschlandfunk-1381c14c438e363a",
@@ -184,9 +191,21 @@
       "link": "https://www.deutschlandfunk.de/wahlforscher-jung-wirft-kanzler-merz-schwere-fuehrungsfehler-vor-100.html",
       "summary": "CDU/Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor",
       "image": "https://bilder.deutschlandfunk.de/bc/a2/b8/b0/bca2b8b0-ad10-4215-9b04-1774cb917c70/merz-208-1920x1920.jpg",
-      "published": "2026-12-28T00:19:08+01:00",
+      "published": "2026-12-28T03:48:25+01:00",
       "category": "Politik",
-      "score": 69.97
+      "score": 69.86
+    },
+    {
+      "id": "deutschlandfunk-1a6debfe7cb501bd",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Parteienverbot - Grüne planen Abstimmung zu AfD-Prüfung im Bundestag - Union und SPD droht Belastungstest",
+      "link": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html",
+      "summary": "Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der Zeitpunkt gekommen sei, ein \"Gruppenverfahren\" zu starten.",
+      "image": "https://bilder.deutschlandfunk.de/62/13/94/8a/6213948a-329b-49b9-9aac-ebdbd3869153/katharina-droege-108-1920x1920.jpg",
+      "published": "2026-12-28T03:48:25+01:00",
+      "category": "Politik",
+      "score": 69.86
     },
     {
       "id": "deutschlandfunk-29e89e2959712d56",
@@ -196,9 +215,9 @@
       "link": "https://www.deutschlandfunk.de/ausschreitungen-vor-geplanter-rueckkehr-hasinas-nach-bangladesch-102.html",
       "summary": "Die zum Tode verurteilte frühere Regierungschefin von Bangladesch, Hasina, will heute aus dem indischen Exil in ihre Heimat zurückkehren.",
       "image": "https://bilder.deutschlandfunk.de/4e/c5/f2/f7/4ec5f2f7-2c53-453e-ad12-62c60aff1e52/bangladesch-ex-regierungschefin-hasina-100-1920x1920.jpg",
-      "published": "2026-12-28T00:19:08+01:00",
+      "published": "2026-12-28T03:48:25+01:00",
       "category": "Politik",
-      "score": 69.97,
+      "score": 69.86,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -211,6 +230,18 @@
       }
     },
     {
+      "id": "spiegel-3933d431f176b91c",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Oberstes Gericht bestätigt Verwaltungshaft für palästinensischen Aktivisten",
+      "link": "https://www.spiegel.de/ausland/oberstes-gericht-bestaetigt-verwaltungshaft-fuer-palaestinensischen-aktivisten-a-efd9c14c-924c-464d-90ca-0c3bed95c798#ref=rss",
+      "summary": "Der Palästinenser Mahdi Tunsi soll sechs Monate im Gefängnis bleiben. Laut Oberstem Gericht stellt der 26-jährige Student eine Gefahr für die Sicherheit Israels dar. Menschenrechtsorganisationen halten seine Inhaftierung für unrechtmäßig.",
+      "image": "https://cdn.prod.www.spiegel.de/images/4666ccc4-c35f-4fd6-bb0f-27e61d72e11f_w1200_r1.778_fpx61.36_fpy50.jpg",
+      "published": "2026-12-28T02:25:00+01:00",
+      "category": "Politik",
+      "score": 68.7
+    },
+    {
       "id": "spiegel-a73e2f3f056a8a06",
       "source": "spiegel",
       "sourceWeight": 0.95,
@@ -220,19 +251,29 @@
       "image": "https://cdn.prod.www.spiegel.de/images/4b95bd74-8e25-4eaa-a86c-74a82b72e5a6_w1200_r1.778_fpx40_fpy36.jpg",
       "published": "2026-12-27T22:18:00+01:00",
       "category": "Politik",
-      "score": 68.29
+      "score": 65.27
     },
     {
-      "id": "handelsblatt-8e56d1e2de970443",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Krieg: Ukrainische Firmen stellen private Flugabwehreinheiten auf",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-ukrainische-firmen-stellen-private-flugabwehreinheiten-auf/100278901.html",
-      "summary": "Die Abwehr russischer Luftangriffe ist für die Ukraine eine der größten Herausforderungen des Krieges. Seit einem Jahr können auch private Akteure zum Kampf gegen Drohnen beitragen.",
-      "image": "https://images.handelsblatt.com/rsevmIplxeW9/cover/900/506/0/0/261/261/0.5/0.5/ukrainische-soldaten-in-charkiw-bereiten-drohne-vor-auf-beiden-seiten-der-front-wichtiges-kampfmaterial..jpg",
-      "published": "2026-12-27T08:33:01+00:00",
-      "category": "Politik",
-      "score": 64.66
+      "id": "golem-31036fcfb981e849",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen",
+      "link": "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
+      "summary": "Die geplante digitale Brieftasche D-You lässt sich auch von Kriminellen übernehmen. Das ist nach Ansicht des CCC ohne großen Aufwand möglich. Ein Bericht von Friedhelm Greis ( EUDI-Wallet , Datenschutz )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216754&amp;page=1&amp;ts=1798417321",
+      "published": "2026-12-28T01:22:01+01:00",
+      "category": "Technologie",
+      "score": 62.82,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "netzpolitik",
+            "title": "Digitale Brieftasche „d‑you“: Von gebrochenen Versprechen und „faktischem Nutzungszwang“",
+            "link": "https://netzpolitik.org/2026/digitale-brieftasche-dyou-von-gebrochenen-versprechen-und-faktischem-nutzungszwang/"
+          }
+        ]
+      }
     },
     {
       "id": "spiegel-08b548b6dc092db8",
@@ -244,43 +285,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/bc266402-d6da-4a07-8091-40bf16248e9d_w1200_r1.778_fpx63_fpy62.jpg",
       "published": "2026-12-27T17:00:00+01:00",
       "category": "Politik",
-      "score": 63.87
-    },
-    {
-      "id": "spiegel-9384e1d772d210c4",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Iran-Krieg offenbart Schwächen des US-Militärs – die China ausnutzen könnte",
-      "link": "https://www.spiegel.de/ausland/iran-krieg-offenbart-schwaechen-des-us-militaers-die-china-ausnutzen-koennte-a-c0c37dd9-4b41-467b-a22b-83d0ebd443bb#ref=rss",
-      "summary": "Zu wenig Personal, zu hoher Munitionsverbrauch: Ein neuer Report zeigt, wie die USA in den Irankrieg gestolpert sind. Die Autoren warnen, man sei »auf einen Krieg mit einem mächtigeren Rivalen wie China« nicht vorbereitet.",
-      "image": "https://cdn.prod.www.spiegel.de/images/3fb9110e-46b0-4032-a4ec-072e3d9d1153_w1200_r1.778_fpx61.98_fpy55.01.jpg",
-      "published": "2026-12-27T19:48:00+01:00",
-      "category": "Nachrichten",
-      "score": 63.2
-    },
-    {
-      "id": "handelsblatt-4fac9f31c96704ed",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Kampf um die Zukunft der EU: Superwahljahr 2027: Wohin steuert Europa?",
-      "link": "https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html",
-      "summary": "Wahlen in Frankreich, Italien und Polen: Für Europa könnte 2027 zum Schicksalsjahr werden. Besonders viel steht für die von Russland angegriffene Ukraine auf dem Spiel.",
-      "image": "https://images.handelsblatt.com/XiKaVASY5h-l/cover/900/506/0/0/107/107/0.5/0.5/marine-le-pen.jpg",
-      "published": "2026-12-27T06:30:08+00:00",
-      "category": "Politik",
-      "score": 62.95
-    },
-    {
-      "id": "spiegel-100ebef0f5e4d8af",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Jeffrey Epstein: Bill Gates, Bill Clinton, Donald Trump - Warum wollten all diese Männer zu ihm?",
-      "link": "https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-warum-wollten-all-diese-maenner-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss",
-      "summary": "Trump, Clinton, Gates und Royals: Die Epstein-Files zeigen, wie bereitwillig sich die Weltelite mit einem verurteilten Sexualstraftäter einließ. Geschenke, Gefälligkeiten, Geschäfte – und keiner will etwas gewusst haben.",
-      "image": "https://cdn.prod.www.spiegel.de/images/64f7fe74-49a3-47bc-b2d0-a1f8716c3010_w1200_r1.778_fpx50_fpy52.jpg",
-      "published": "2026-12-27T15:27:00+01:00",
-      "category": "Politik",
-      "score": 62.58
+      "score": 60.85
     }
   ]
 }
