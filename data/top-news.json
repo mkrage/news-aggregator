@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:35:54.892644+00:00",
+  "generatedAt": "2026-12-28T22:47:08.174604+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,22 +12,29 @@
       "image": "https://images.tagesschau.de/image/111b78e7-3422-40fa-912b-8ad5110bea53/AAABoruUjGw/AAABnSSvrFg/16x9-big/montage-marder-apc-100.jpg?width=1920",
       "published": "2026-12-28T08:54:52+01:00",
       "category": "Politik",
-      "score": 91.64,
+      "score": 86.72,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Anfrage der Linken - Deutsche Rüstungsexporte erreichen 2026 Rekordwert",
             "link": "https://www.deutschlandfunk.de/deutsche-ruestungsexporte-erreichen-2026-rekordwert-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Rüstung: Exporte übersteigen Wert von 20 Milliarden Euro – neuer Rekord",
-            "link": "https://www.spiegel.de/politik/deutschland/deutsche-ruestungsexporte-uebersteigen-wert-von-20-milliarden-euro-neuer-rekord-a-0ed4a5b6-2a98-469c-b21b-5645d2fc5e4b#ref=rss"
           }
         ]
       }
+    },
+    {
+      "id": "spiegel-c8922ccf45561fc8",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
+      "link": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
+      "summary": "Kritiker prangern Israels KI-Kriegsführung in Gaza an. Nun hat die Armee einen neuen Robotik-Zweig aufgebaut, Kommandeur wird ein bekannter Topmilitär. Das Ziel sind Spezialeinsätze autonomer Einheiten tief im Feindesland.",
+      "image": "https://cdn.prod.www.spiegel.de/images/b5ed4df9-a20d-41b8-96e2-824029c67517_w1200_r1.778_fpx46.72_fpy54.98.jpg",
+      "published": "2026-12-28T22:14:00+01:00",
+      "category": "Politik",
+      "score": 84.71
     },
     {
       "id": "tagesschau-9f1a06680d69990f",
@@ -39,19 +46,14 @@
       "image": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920",
       "published": "2026-12-28T03:05:24+01:00",
       "category": "Politik",
-      "score": 86.96,
+      "score": 83.4,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
             "link": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-116.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "Klarer Wahlsieger: Machtwechsel in Serbien geht weiter: Saicic wird Präsident",
-            "link": "https://www.handelsblatt.com/politik/international/klarer-wahlsieger-machtwechsel-in-serbien-geht-weiter-saicic-wird-praesident/100280472.html"
           },
           {
             "source": "deutsche-welle",
@@ -62,85 +64,60 @@
       }
     },
     {
-      "id": "tagesschau-7bccfa5fb7182f81",
+      "id": "tagesschau-58a0c72c6e2ee6ac",
       "source": "tagesschau",
       "sourceWeight": 1.0,
-      "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-      "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
-      "published": "2026-12-27T20:19:57+01:00",
+      "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+      "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+      "summary": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/5ff340e4-c77e-4827-ae0f-e333f7d03157/AAABori1qnM/AAABnSSvrFg/16x9-big/proteste-israel-198.jpg?width=1920",
+      "published": "2026-12-27T19:14:03+01:00",
       "category": "Politik",
-      "score": 83.64,
+      "score": 78.72,
       "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
           {
             "source": "deutschlandfunk",
-            "title": "Angriffskrieg - 3 Tote durch russische Angriffe in Saporischschja in der Südukraine",
-            "link": "https://www.deutschlandfunk.de/3-tote-durch-russische-angriffe-in-saporischschja-in-der-suedukraine-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Ukraine: Moskau will Neujahrswaffenruhe, Kyjiw meldet Tote nach Drohnenangriffen",
-            "link": "https://www.spiegel.de/ausland/ukraine-krieg-moskau-bekennt-sich-zu-neujahrswaffenruhe-kyjiw-meldet-tote-bei-russischem-drohnenangriff-a-3595b2de-bde7-4ab5-858e-5c6f64a4da37#ref=rss"
+            "title": "Israel - Premier Eisenkot setzt nach erneuten Ausschreitungen Arbeitsgruppe gegen Gewalt ein",
+            "link": "https://www.deutschlandfunk.de/premier-eisenkot-setzt-nach-erneuten-ausschreitungen-arbeitsgruppe-gegen-gewalt-ein-100.html"
           }
         ]
       }
     },
     {
-      "id": "tagesschau-7d9db43844715f1d",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Erneut Proteste gegen Regierung in Israel",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-      "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
-      "published": "2026-12-27T10:37:45+01:00",
+      "id": "deutschlandfunk-6c03fa656dc08fb6",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung",
+      "link": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-100.html",
+      "summary": "Rund einen Monat nach der Parlamentswahl in Spanien hat dort König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.",
+      "image": "https://bilder.deutschlandfunk.de/5c/08/d9/2d/5c08d92d-8b87-4aec-aac2-512e1bb2e005/spanien-koenig-felipe-regierungsbildung-parlament-100-1920x1920.jpg",
+      "published": "2026-12-28T23:27:10+01:00",
       "category": "Politik",
-      "score": 83.64,
+      "score": 77.72,
       "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
-            "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-112.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
-            "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-bc921232b5760a17",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Angriffe der USA: Was Trump von Kuba verlangt",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
-      "summary": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch. [ mehr ]",
-      "image": "https://images.tagesschau.de/image/85d130a0-a2de-475b-a80d-15b8a4a6f0d5/AAABoryFvi8/AAABnSSvrFg/16x9-big/flaggen-usa-kuba-100.jpg?width=1920",
-      "published": "2026-12-28T13:20:38+01:00",
-      "category": "Politik",
-      "score": 83.5,
-      "coverage": {
-        "sourceCount": 3,
+        "sourceCount": 2,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "Raketen auf Havanna: US-Militär hat Kuba angegriffen – Sorge vor weiteren Schritten",
-            "link": "https://www.handelsblatt.com/politik/international/usa-us-militaer-hat-kuba-angegriffen-sorge-vor-weiteren-schritten/100280550.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "News kompakt: Trump meldet US-Angriff auf Ziele in Kuba",
-            "link": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-rdf"
+            "title": "Nach der vorgezogenen Wahl: Spaniens König beginnt Gespräche zur Regierungsbildung",
+            "link": "https://www.handelsblatt.com/politik/international/nach-der-vorgezogenen-wahl-spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung/100280674.html"
           }
         ]
       }
+    },
+    {
+      "id": "deutschlandfunk-7fca0eb99f82bc13",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Nach Verhandlungen - Ukraine-Krieg: Neuer Gefangenenaustausch noch vor Jahresende",
+      "link": "https://www.deutschlandfunk.de/ukraine-krieg-neuer-gefangenenaustausch-noch-vor-jahresende-102.html",
+      "summary": "Russland und die Ukraine wollen am Mittwoch erneut Kriegsgefangene austauschen.",
+      "image": "https://bilder.deutschlandfunk.de/95/8b/f6/29/958bf629-73fd-4dc0-a18c-a91ff7e260bb/gefangenenaustausch-ukraine-russland-108-768x768.jpg",
+      "published": "2026-12-28T23:27:10+01:00",
+      "category": "Politik",
+      "score": 77.72
     },
     {
       "id": "deutschlandfunk-e37ef7ad68a7297a",
@@ -150,147 +127,125 @@
       "link": "https://www.deutschlandfunk.de/vier-tote-bei-israelischen-angriffen-im-gazastreifen-108.html",
       "summary": "Bei neuen israelischen Angriffen im Gazastreifen sind nach palästinensischen Angaben vier Menschen getötet worden.",
       "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
-      "published": "2026-12-28T13:32:51+01:00",
+      "published": "2026-12-28T23:27:10+01:00",
       "category": "Politik",
-      "score": 77.96
+      "score": 77.72
     },
     {
-      "id": "spiegel-1389f6edc79af210",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Donald Trump bezeichnet Taiwan als Teil von China",
-      "link": "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss",
-      "summary": "Donald Trump philosophiert über Chip-Produktion und bezeichnet den Inselstaat als »China (Taiwan)«. Taiwan widerspricht umgehend. Auch eine Äußerung des Präsidenten zum neuen Chip-Gesetz stößt auf Kritik.",
-      "image": "https://cdn.prod.www.spiegel.de/images/4f656010-93bf-4645-a1ae-f20c47eef089_w1200_r1.778_fpx65.38_fpy50.jpg",
-      "published": "2026-12-28T12:43:00+01:00",
+      "id": "tagesschau-d2b0ee4aeba1dc42",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+      "summary": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".[ mehr ]",
+      "image": "https://images.tagesschau.de/image/14b83a27-0cc1-4e2d-a5af-5d150de7c533/AAABor1S7zM/AAABnSSvrFg/16x9-big/trump-5524.jpg?width=1920",
+      "published": "2026-12-28T17:41:17+01:00",
       "category": "Politik",
-      "score": 77.27,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "golem",
-            "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
-            "link": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "deutsche-welle-1e50ac02c8f32645",
-      "source": "deutsche-welle",
-      "sourceWeight": 0.9,
-      "title": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
-      "link": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf",
-      "summary": "Noch vor einigen Tagen hatte US-Präsident Trump angekündigt, ein Gesetz zu schärferen Exportkontrollen bei KI-Chips zu unterzeichnen. Nach Drohungen aus China lässt er das Gesetz nun ohne seine Unterschrift passieren.",
-      "image": "https://static.dw.com/image/80303462_6.jpg",
-      "published": "2026-12-28T11:19:00+00:00",
-      "category": "Politik",
-      "score": 75.93,
+      "score": 75.24,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
             "source": "handelsblatt",
-            "title": "Handelsstreit mit China: Trump will Chipgesetz ohne Unterschrift passieren lassen",
-            "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-mit-china-trump-will-chipgesetz-ohne-unterschrift-passieren-lassen/100280492.html"
+            "title": "Angriff auf Kuba: „Direkte Bedrohung“ für die USA? Scharfe Kritik an Trump nach Militärschlag",
+            "link": "https://www.handelsblatt.com/politik/international/kuba-scharfe-us-kritik-an-trump-nach-militaerschlag/100280662.html"
           }
         ]
       }
     },
     {
-      "id": "spiegel-72f1a02449f09a61",
+      "id": "spiegel-6f6c00690baf7b64",
       "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
-      "link": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
-      "summary": "Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.",
-      "image": "https://cdn.prod.www.spiegel.de/images/4ffa943a-652a-4b34-8e4e-94ce9ad743be_w1200_r1.778_fpx38.67_fpy50.jpg",
-      "published": "2026-12-28T08:31:00+01:00",
+      "title": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
+      "link": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
+      "summary": "Elitesoldaten, Drohnenspezialisten, Geheimdienstler: Die Ukraine hat laut einem Bericht der »New York Times« aktiv beim Sturz der Assad-Diktatur mitgeholfen. Auch russische Stützpunkte haben sie demnach in Syrien angegriffen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/cb5fd3f8-57a4-48f6-a051-e93748a00950_w1200_r1.778_fpx56_fpy32.jpg",
+      "published": "2026-12-28T20:25:00+01:00",
       "category": "Politik",
-      "score": 73.77
+      "score": 75.19
     },
     {
-      "id": "handelsblatt-b1b1a4490a3295e8",
+      "id": "handelsblatt-faca974367333b2e",
       "source": "handelsblatt",
       "sourceWeight": 0.9,
-      "title": "US-Angriffe auf Karibikstaat: Fünf Dinge, die man über Kuba wissen sollte",
-      "link": "https://www.handelsblatt.com/politik/international/us-angriffe-auf-karibikstaat-fuenf-dinge-die-man-ueber-kuba-wissen-sollte/100280586.html",
-      "summary": "Im Kalten Krieg war die Karibikinsel der äußerste Vorposten der Kommunisten, die Raketenkrise brachte die Welt an den Rand eines Atomkriegs. Nun greifen die USA in Kuba an.",
-      "image": "https://images.handelsblatt.com/c9ntS5tiDfVC/cover/900/506/0/0/107/107/0.5/0.5/us-angriff-auf-kuba.jpg",
-      "published": "2026-12-28T09:14:38+00:00",
-      "category": "Technologie",
-      "score": 71.2
+      "title": "Ukraine-Krieg: Putin entschuldigt sich für russische Rakete über Finnland",
+      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html",
+      "summary": "Russlands Präsident hat seinem finnischen Amtskollegen versichert, bei der Luftraumverletzung habe es sich um ein Versehen gehandelt. Putin sei sich der Schwere des Vorfalls bewusst.",
+      "image": "https://images.handelsblatt.com/3Kjat-iiQaDW/cover/900/506/0/0/108/107/0.5/0.5/finnische-luftwaffe-schiesst-mutmassliche-drohne-ab.jpg",
+      "published": "2026-12-28T19:18:33+00:00",
+      "category": "Politik",
+      "score": 74.1
     },
     {
-      "id": "deutschlandfunk-1381c14c438e363a",
-      "source": "deutschlandfunk",
+      "id": "spiegel-0be3260c5baba274",
+      "source": "spiegel",
       "sourceWeight": 0.95,
-      "title": "CDU - Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor",
-      "link": "https://www.deutschlandfunk.de/wahlforscher-jung-wirft-kanzler-merz-schwere-fuehrungsfehler-vor-100.html",
-      "summary": "Der Wahlforscher Matthias Jung hat Bundeskanzler Merz schwere Fehler bei der Regierungsführung und der politischen Ausrichtung der CDU vorgeworfen.",
-      "image": "https://bilder.deutschlandfunk.de/bc/a2/b8/b0/bca2b8b0-ad10-4215-9b04-1774cb917c70/merz-208-1920x1920.jpg",
-      "published": "2026-12-28T13:32:51+01:00",
+      "title": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf",
+      "link": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
+      "summary": "Der israelische Inlandsgeheimdienst warnt, Iran versucht die angespannte innenpolitische Lage auszunutzen. Benjamin Netanyahu ficht das offenbar nicht an. Er ruft zu mehr Protest gegen Neu-Premier Gadi Eisenkot auf.",
+      "image": "https://cdn.prod.www.spiegel.de/images/66dc147b-cb2f-420d-9c30-05263c076388_w1200_r1.778_fpx31.32_fpy55.jpg",
+      "published": "2026-12-28T22:24:00+01:00",
       "category": "Politik",
-      "score": 69.96
+      "score": 68.85
     },
     {
-      "id": "deutschlandfunk-1a6debfe7cb501bd",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Parteienverbot - Grüne planen Abstimmung zu AfD-Prüfung im Bundestag - Union und SPD droht Belastungstest",
-      "link": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html",
-      "summary": "Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der Zeitpunkt gekommen sei, ein \"Gruppenverfahren\" zu starten.",
-      "image": "https://bilder.deutschlandfunk.de/62/13/94/8a/6213948a-329b-49b9-9aac-ebdbd3869153/katharina-droege-108-1920x1920.jpg",
-      "published": "2026-12-28T13:32:51+01:00",
+      "id": "deutsche-welle-28d3c20a89d0d679",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+      "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf",
+      "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+      "image": "https://static.dw.com/image/80218074_6.jpg",
+      "published": "2026-12-28T19:11:00+00:00",
       "category": "Politik",
-      "score": 69.96
+      "score": 66.0
     },
     {
-      "id": "deutschlandfunk-26a03bdcc1931145",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Nordrhein-Westfalen - Vierstöckiges Haus in Leverkusen eingestürzt - Suche nach Vermissten dauert an",
-      "link": "https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-suche-nach-vermissten-dauert-an-100.html",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen suchen Einsatzkräfte in den Trümmern weiter nach Vermissten. Nordrhein-Westfalens Innenminister Reul sagte am Unglücksort, ein Toter sei geborgen worden.",
-      "image": "https://bilder.deutschlandfunk.de/b2/63/fa/78/b263fa78-33ca-43b8-9399-8770f993e116/leverkusen-haus-einsturz-100-1920x1920.jpg",
-      "published": "2026-12-28T13:32:51+01:00",
+      "id": "handelsblatt-cd6183d400fca7a1",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Gerichtsurteil: Ex-Vorstandschef von Fresenius erringt Etappensieg im Streit um Millionen-Boni",
+      "link": "https://www.handelsblatt.com/unternehmen/industrie/fresenius-ex-vorstandschef-erringt-etappensieg-im-streit-um-millionen-boni/100280600.html",
+      "summary": "Fresenius wirft dem früheren Vorstand Stephan Sturm Pflichtverletzungen vor und behält Prämien ein. Nun gewinnt Sturm mit dem ersten Urteil. Das Unternehmen geht in Berufung.",
+      "image": "https://images.handelsblatt.com/5vrh4SKiHkuQ/cover/900/506/0/0/314/313/0.5/0.5/millionen-boni-einbehalten-pflichtverletzungen-vorgeworfen-der-ex-vorstandschef-setzt-sich-in-erster-instanz-durch..jpg",
+      "published": "2026-12-28T18:27:38+00:00",
+      "category": "Wirtschaft",
+      "score": 65.4
+    },
+    {
+      "id": "handelsblatt-b8df2248a975f7f1",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Geoengineering: Ein Start-up aus Israel will die Erde technisch abkühlen",
+      "link": "https://www.handelsblatt.com/politik/deutschland/klimaschutz-ein-start-up-aus-israel-will-die-erde-technisch-abkuehlen/100275460.html",
+      "summary": "Forschende diskutieren seit Jahrzehnten, wie sich Sonnenlicht von der Erde abweisen lässt. Nun treibt ein Unternehmen aus Israel die umstrittene Idee voran. Wo liegen die Chancen und Risiken?",
+      "image": "https://images.handelsblatt.com/MNOMCkDMEv3f/cover/900/506/0/0/282/283/0.5/0.5/techniker-von-stardust-solutions-haben-ein-verfahren-entwickelt-das-von-den-vorherigen-abweicht..jpg",
+      "published": "2026-12-28T17:35:38+00:00",
       "category": "Politik",
-      "score": 69.96,
+      "score": 64.67
+    },
+    {
+      "id": "heise-3901946b0d296517",
+      "source": "heise",
+      "sourceWeight": 0.9,
+      "title": "Kryptobörse Coinbase erleidet Cyberangriff",
+      "link": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag",
+      "summary": "Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/2/shutterstock_2283269045-7e1f70dfd0caf83b.jpeg",
+      "published": "2026-12-27T16:49:00+01:00",
+      "category": "Wirtschaft",
+      "score": 59.67,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "spiegel",
-            "title": "Leverkusen: Mehrfamilienhaus eingestürzt – Suche nach Vermissten läuft",
-            "link": "https://www.spiegel.de/panorama/leverkusen-mehrfamilienhaus-eingestuerzt-suche-nach-vermissten-laeuft-a-9a1ee6f0-0b78-4d13-a98e-23dd7d4d6fbc#ref=rss"
+            "source": "golem",
+            "title": "Hackerangriff: Coinbase verliert 80 Millionen Dollar in Kryptowährungen",
+            "link": "https://www.golem.de/news/hackerangriff-coinbase-verliert-80-millionen-dollar-in-kryptowaehrungen-2612-216769.html"
           }
         ]
       }
-    },
-    {
-      "id": "spiegel-aeb89fd77180e163",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "»Lake Ontario« in Lahr: Baggersee wird zum Medienspektakel – und soll bleiben",
-      "link": "https://www.spiegel.de/panorama/lake-ontario-in-lahr-baggersee-wird-zum-medienspektakel-und-soll-bleiben-a-0c703a59-09db-42ec-be3e-5f80d42f0929#ref=rss",
-      "summary": "Trump benennt den Ontariosee um, die Stadt Lahr schlägt mit satirischer Geste zurück. Aus Kanada kommt viel Zuspruch, in Deutschland sind Künstler und Amt gerührt. Seinen neuen Namen am Ufer soll der Baggersee wohl behalten.",
-      "image": "https://cdn.prod.www.spiegel.de/images/2402d9ed-911c-4571-9a80-96498ff3c801_w1200_r1.778_fpx49_fpy44.jpg",
-      "published": "2026-12-28T13:28:00+01:00",
-      "category": "Politik",
-      "score": 69.89
-    },
-    {
-      "id": "handelsblatt-4ce78e42b8379a50",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Energiewende: Der Iran-Krieg bremst den Ölverbrauch der Deutschen drastisch – ein langfristiger Trend?",
-      "link": "https://www.handelsblatt.com/unternehmen/energie/energie-iran-krieg-bremst-oel-und-gasverbrauch-in-deutschland/100273113.html",
-      "summary": "Die Bundesbürger haben 2026 elf Prozent weniger Mineralöl verbraucht, der Solarausbau übertraf die Ziele hingegen deutlich. Was Experten für 2027 erwarten.",
-      "image": "https://images.handelsblatt.com/cQgLX18Bt-LC/cover/900/506/1/1/0/0/0.5/0.5/oeltanker.jpg",
-      "published": "2026-12-28T12:04:13+00:00",
-      "category": "Wirtschaft",
-      "score": 68.56
     }
   ]
 }
