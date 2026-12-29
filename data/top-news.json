@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:46:08.189711+00:00",
+  "generatedAt": "2026-12-29T05:04:17.852068+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.handelsblatt.com/LRsetpmOriEi/cover/900/506/0/0/106/106/0.5/0.5/us-angriff-auf-kuba-us-praesident-trump.jpg",
       "published": "2026-12-29T04:01:12+00:00",
       "category": "Politik",
-      "score": 84.38
+      "score": 84.12
     },
     {
       "id": "spiegel-45eebdf9db994bb8",
@@ -24,7 +24,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/c766bccd-9e04-442f-bc4e-0c22585345f4_w1200_r1.778_fpx53.99_fpy45.jpg",
       "published": "2026-12-29T03:17:00+01:00",
       "category": "Politik",
-      "score": 83.93,
+      "score": 83.68,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -46,7 +46,7 @@
       "image": "https://images.tagesschau.de/image/cb64d0c4-6a64-49cb-8538-96242b8be875/AAABor8IOG4/AAABnSSvrFg/16x9-big/kaja-kallas-158.jpg?width=1920",
       "published": "2026-12-29T04:18:07+01:00",
       "category": "Politik",
-      "score": 83.41,
+      "score": 83.58,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -73,7 +73,29 @@
       "image": "https://cdn.prod.www.spiegel.de/images/b5ed4df9-a20d-41b8-96e2-824029c67517_w1200_r1.778_fpx46.72_fpy54.98.jpg",
       "published": "2026-12-28T22:14:00+01:00",
       "category": "Politik",
-      "score": 79.72
+      "score": 79.47
+    },
+    {
+      "id": "spiegel-660189e28e5fd564",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen",
+      "link": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss",
+      "summary": "Mit dem Angriff auf Havanna hat Trump die Annäherung an Kuba zerstört – und Putin und Xi ein Argument geliefert. Mit der KI-Apokalypse lässt sich gut abkassieren. Und: zehn digitale Last-Minute-Erledigungen. Das ist die Lage am Dienstagmorgen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/2ae93e2b-e7d1-4cc5-9934-fcff99dcb163_w1200_r1.778_fpx55.04_fpy50.jpg",
+      "published": "2026-12-29T05:47:00+01:00",
+      "category": "Politik",
+      "score": 77.76,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "News kompakt: Trump meldet US-Angriff auf Ziele in Kuba",
+            "link": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
     },
     {
       "id": "tagesschau-5f0dfefd4c1b0d7b",
@@ -85,7 +107,7 @@
       "image": "https://images.tagesschau.de/image/ebdd8cb8-d1ba-4258-bf27-98252052b760/AAABorzFOKE/AAABnSSvrFg/16x9-big/trummer-kuba-100.jpg?width=1920",
       "published": "2026-12-28T17:06:19+01:00",
       "category": "Politik",
-      "score": 75.41,
+      "score": 75.58,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -112,7 +134,7 @@
       "image": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
       "published": "2026-12-28T19:57:36+01:00",
       "category": "Nachrichten",
-      "score": 72.41,
+      "score": 72.58,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -139,7 +161,7 @@
       "image": "https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1920",
       "published": "2026-12-28T23:12:21+01:00",
       "category": "Nachrichten",
-      "score": 72.41,
+      "score": 72.58,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -157,18 +179,6 @@
       }
     },
     {
-      "id": "spiegel-6f6c00690baf7b64",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
-      "link": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
-      "summary": "Elitesoldaten, Drohnenspezialisten, Geheimdienstler: Die Ukraine hat laut einem Bericht der »New York Times« aktiv beim Sturz der Assad-Diktatur mitgeholfen. Auch russische Stützpunkte haben sie demnach in Syrien angegriffen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/cb5fd3f8-57a4-48f6-a051-e93748a00950_w1200_r1.778_fpx56_fpy32.jpg",
-      "published": "2026-12-28T20:25:00+01:00",
-      "category": "Politik",
-      "score": 70.21
-    },
-    {
       "id": "deutschlandfunk-355494c6134931b6",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
@@ -176,9 +186,9 @@
       "link": "https://www.deutschlandfunk.de/ehemaliger-ministerpraesident-netanjahu-ruft-zu-weiteren-protesten-gegen-neue-regierung-auf-102.html",
       "summary": "Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.",
       "image": "https://bilder.deutschlandfunk.de/c5/14/81/f8/c51481f8-4808-4934-88a5-c8f44cc8856d/tel-aviv-demonstration-104-1920x1920.jpg",
-      "published": "2026-12-29T05:26:23+01:00",
+      "published": "2026-12-29T05:57:05+01:00",
       "category": "Politik",
-      "score": 69.73
+      "score": 69.9
     },
     {
       "id": "deutschlandfunk-37ee1e07d9ecdced",
@@ -188,9 +198,9 @@
       "link": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-106.html",
       "summary": "Rund einen Monat nach der Parlamentswahl in Spanien hat König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.",
       "image": "https://bilder.deutschlandfunk.de/5c/08/d9/2d/5c08d92d-8b87-4aec-aac2-512e1bb2e005/spanien-koenig-felipe-regierungsbildung-parlament-100-1920x1920.jpg",
-      "published": "2026-12-29T05:26:23+01:00",
+      "published": "2026-12-29T05:57:05+01:00",
       "category": "Politik",
-      "score": 69.73
+      "score": 69.9
     },
     {
       "id": "deutschlandfunk-e2595cde568afdee",
@@ -200,9 +210,9 @@
       "link": "https://www.deutschlandfunk.de/sachsens-ministerpraesident-kretschmer-will-wieder-russisches-gas-und-oel-beziehen-100.html",
       "summary": "Sachsens Ministerpräsident Kretschmer hat erneut eine Änderung im wirtschaftlichen Umgang mit Russland gefordert.",
       "image": "https://bilder.deutschlandfunk.de/a2/0d/3f/0a/a20d3f0a-a8ea-46c2-b80a-c4373c9aa05f/ministerpraesidenten-konferenz-kretschmer-cdu-bundesrat-ausgleich-ssteuermindereinnahmen-100-1920x1920.jpg",
-      "published": "2026-12-29T05:26:23+01:00",
+      "published": "2026-12-29T05:57:05+01:00",
       "category": "Politik",
-      "score": 69.73,
+      "score": 69.9,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -224,7 +234,7 @@
       "image": "https://images.handelsblatt.com/3Kjat-iiQaDW/cover/900/506/0/0/108/107/0.5/0.5/finnische-luftwaffe-schiesst-mutmassliche-drohne-ab.jpg",
       "published": "2026-12-28T19:18:33+00:00",
       "category": "Politik",
-      "score": 69.12
+      "score": 68.86
     },
     {
       "id": "handelsblatt-cf704a8cc7f772cd",
@@ -236,7 +246,7 @@
       "image": "https://images.handelsblatt.com/0ujvi22DIc3z/cover/900/506/0/0/129/129/0.5/0.5/ilse-aigner-und-markus-soeder-beide-csu.jpg",
       "published": "2026-12-29T04:00:22+00:00",
       "category": "Politik",
-      "score": 68.36
+      "score": 68.11
     },
     {
       "id": "deutsche-welle-28d3c20a89d0d679",
@@ -248,7 +258,7 @@
       "image": "https://static.dw.com/image/80218074_6.jpg",
       "published": "2026-12-28T19:11:00+00:00",
       "category": "Politik",
-      "score": 61.01
+      "score": 60.76
     },
     {
       "id": "netzpolitik-45f07662c66f77bd",
@@ -260,7 +270,7 @@
       "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/sirene_comic_800.gif",
       "published": "2026-12-28T16:50:25+00:00",
       "category": "Politik",
-      "score": 56.06
+      "score": 55.81
     }
   ]
 }
