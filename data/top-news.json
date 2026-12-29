@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-29T05:04:17.852068+00:00",
+  "generatedAt": "2026-12-29T13:45:38.288256+00:00",
   "count": 15,
   "articles": [
+    {
+      "id": "deutschlandfunk-13aa512f1b0eb325",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Ukraine-Krieg - Weitere Tote bei russischen Angriffen",
+      "link": "https://www.deutschlandfunk.de/weitere-tote-bei-russischen-angriffen-102.html",
+      "summary": "Bei neuen russischen Luftangriffen auf die Ukraine sind mehrere Menschen getötet worden.",
+      "image": "https://bilder.deutschlandfunk.de/75/7d/8a/b9/757d8ab9-b821-43af-81a9-90ccdbafc213/ukraine-russischer-angriff-sumy-100-1280x1280.jpg",
+      "published": "2026-12-29T14:28:13+01:00",
+      "category": "Politik",
+      "score": 93.76,
+      "coverage": {
+        "sourceCount": 4,
+        "others": [
+          {
+            "source": "spiegel",
+            "title": "Ukraine-Krieg: Wolfgang Ischinger hält Lage für »gefährlicher denn je«",
+            "link": "https://www.spiegel.de/ausland/russland-plant-laut-selenskyj-weitere-grossangriffe-wolfgang-ischinger-haelt-lage-fuer-gefaehrlicher-denn-je-a-84655439-b84e-4e7c-bd94-19d0aa93c793#ref=rss"
+          },
+          {
+            "source": "handelsblatt",
+            "title": "+++ Ukraine-Krieg +++: Ukraine: Stromausfälle in neun Regionen nach russischen Angriffen",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-ukraine-stromausfaelle-in-neun-regionen-nach-russischen-angriffen/27982126.html"
+          },
+          {
+            "source": "deutsche-welle",
+            "title": "Ukraine: Drei Tote bei russischer Attacke auf Saporischschja",
+            "link": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
     {
       "id": "handelsblatt-3ea7e60a61927833",
       "source": "handelsblatt",
@@ -10,267 +42,215 @@
       "link": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-riskantes-spiel-um-kuba/100280746.html",
       "summary": "Trump versprach im Wahlkampf, keine Kriege mehr zu beginnen - und ordnet nun erneut Luftangriffe an. Der Militärschlag auf Kuba bringt ihm viel Kritik ein. Ein Gefolgsmann schweigt jedoch auffällig.",
       "image": "https://images.handelsblatt.com/LRsetpmOriEi/cover/900/506/0/0/106/106/0.5/0.5/us-angriff-auf-kuba-us-praesident-trump.jpg",
-      "published": "2026-12-29T04:01:12+00:00",
+      "published": "2026-12-29T10:09:52+00:00",
       "category": "Politik",
-      "score": 84.12
+      "score": 82.0
     },
     {
-      "id": "spiegel-45eebdf9db994bb8",
-      "source": "spiegel",
+      "id": "deutschlandfunk-324b4c12ab867079",
+      "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
-      "link": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss",
-      "summary": "Bislang wählt der Bundestag den Regierungschef in geheimer Abstimmung. Der SPD-Politiker Dirk Wiese meint: Bürger sollten wissen, wie ihre Abgeordneten bei dieser wichtigen Personalie abstimmen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/c766bccd-9e04-442f-bc4e-0c22585345f4_w1200_r1.778_fpx53.99_fpy45.jpg",
-      "published": "2026-12-29T03:17:00+01:00",
-      "category": "Politik",
-      "score": 83.68,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "Bundestag: SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen",
-            "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen/100280711.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-89243af20e596a10",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Liveblog zu US-Angriff: ++ EU-Staaten fordern Deeskalation ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "summary": "Die große Mehrheit der EU-Länder hat sich besorgt über das militärische Vorgehen der USA gegen Kuba gezeigt. Die Demokraten im US-Kongress fordern von der Trump-Regierung Aufklärung.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/cb64d0c4-6a64-49cb-8538-96242b8be875/AAABor8IOG4/AAABnSSvrFg/16x9-big/kaja-kallas-158.jpg?width=1920",
-      "published": "2026-12-29T04:18:07+01:00",
-      "category": "Politik",
-      "score": 83.58,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Nach US-Angriff auf Kuba - EU-Länder fordern Deeskalation",
-            "link": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-102.html"
-          },
-          {
-            "source": "handelsblatt",
-            "title": "+++ Newsblog USA +++: Bundesregierung erlässt nach US-Angriff Reisewarnung für Kuba",
-            "link": "https://www.handelsblatt.com/politik/international/usa-bundesregierung-erlaesst-nach-us-angriff-reisewarnung-fuer-kuba/29669594.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-c8922ccf45561fc8",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
-      "link": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
-      "summary": "Kritiker prangern Israels KI-Kriegsführung in Gaza an. Nun hat die Armee einen neuen Robotik-Zweig aufgebaut, Kommandeur wird ein bekannter Topmilitär. Das Ziel sind Spezialeinsätze autonomer Einheiten tief im Feindesland.",
-      "image": "https://cdn.prod.www.spiegel.de/images/b5ed4df9-a20d-41b8-96e2-824029c67517_w1200_r1.778_fpx46.72_fpy54.98.jpg",
-      "published": "2026-12-28T22:14:00+01:00",
-      "category": "Politik",
-      "score": 79.47
-    },
-    {
-      "id": "spiegel-660189e28e5fd564",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen",
-      "link": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss",
-      "summary": "Mit dem Angriff auf Havanna hat Trump die Annäherung an Kuba zerstört – und Putin und Xi ein Argument geliefert. Mit der KI-Apokalypse lässt sich gut abkassieren. Und: zehn digitale Last-Minute-Erledigungen. Das ist die Lage am Dienstagmorgen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/2ae93e2b-e7d1-4cc5-9934-fcff99dcb163_w1200_r1.778_fpx55.04_fpy50.jpg",
-      "published": "2026-12-29T05:47:00+01:00",
+      "title": "SPD - Fraktionsvorsitzender Miersch will erneut für das Amt kandidieren",
+      "link": "https://www.deutschlandfunk.de/fraktionsvorsitzender-miersch-will-erneut-fuer-das-amt-kandidieren-102.html",
+      "summary": "Der Vorsitzende der SPD-Fraktion im Bundestag, Miersch, will für eine weitere Amtszeit kandidieren.",
+      "image": "https://bilder.deutschlandfunk.de/00/c8/8f/58/00c88f58-9d35-4cd7-b2b8-ec131d69559d/spd-miersch-104-1920x1920.jpg",
+      "published": "2026-12-29T14:28:13+01:00",
       "category": "Politik",
       "score": 77.76,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "deutsche-welle",
-            "title": "News kompakt: Trump meldet US-Angriff auf Ziele in Kuba",
-            "link": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-5f0dfefd4c1b0d7b",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
-      "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
-      "summary": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/ebdd8cb8-d1ba-4258-bf27-98252052b760/AAABorzFOKE/AAABnSSvrFg/16x9-big/trummer-kuba-100.jpg?width=1920",
-      "published": "2026-12-28T17:06:19+01:00",
-      "category": "Politik",
-      "score": 75.58,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
-            "link": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html"
-          },
-          {
-            "source": "deutsche-welle",
-            "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
-            "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-8879f5011b4c75ae",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
-      "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
-      "summary": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
-      "published": "2026-12-28T19:57:36+01:00",
-      "category": "Nachrichten",
-      "score": 72.58,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein",
-            "link": "https://www.deutschlandfunk.de/putin-raeumt-eindringen-von-russischem-flugkoerper-in-finnischen-luftraum-ein-110.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Wladimir Putin räumt gegenüber Finnlands Präsident Stubb Luftraumverletzung ein",
-            "link": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss"
-          }
-        ]
-      }
-    },
-    {
-      "id": "tagesschau-8c583575eb6be26b",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "summary": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1920",
-      "published": "2026-12-28T23:12:21+01:00",
-      "category": "Nachrichten",
-      "score": 72.58,
-      "coverage": {
-        "sourceCount": 3,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Nach US-Angriff auf Kuba - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
-            "link": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html"
-          },
-          {
             "source": "handelsblatt",
-            "title": "Kuba-Krise: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-            "link": "https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html"
+            "title": "+++ Bundespolitik +++: Fast jeder zweite Bürger rechnet 2027 mit einem Kanzlerwechsel",
+            "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-fast-jeder-zweite-buerger-rechnet-2027-mit-einem-kanzlerwechsel/100137034.html"
           }
         ]
       }
     },
     {
-      "id": "deutschlandfunk-355494c6134931b6",
+      "id": "deutschlandfunk-5e379e33d58e90b9",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Israel - Ehemaliger Ministerpräsident Netanjahu ruft zu weiteren Protesten gegen neue Regierung auf",
-      "link": "https://www.deutschlandfunk.de/ehemaliger-ministerpraesident-netanjahu-ruft-zu-weiteren-protesten-gegen-neue-regierung-auf-102.html",
-      "summary": "Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.",
-      "image": "https://bilder.deutschlandfunk.de/c5/14/81/f8/c51481f8-4808-4934-88a5-c8f44cc8856d/tel-aviv-demonstration-104-1920x1920.jpg",
-      "published": "2026-12-29T05:57:05+01:00",
+      "title": "Spanien - Rechtspopulisten machen Weg für PP-Chef Feijóo als Regierungschef frei",
+      "link": "https://www.deutschlandfunk.de/rechtspopulisten-machen-weg-fuer-pp-chef-feij-o-als-regierungschef-frei-100.html",
+      "summary": "In Spanien steht der Wahl von Oppositionsführer Feijóo zum neuen Ministerpräsidenten nichts mehr im Wege.",
+      "image": "https://bilder.deutschlandfunk.de/17/70/35/d6/177035d6-0984-4422-8c63-abea485e4170/feijoo-spanien-regierungschef-100-1920x1920.jpg",
+      "published": "2026-12-29T14:28:13+01:00",
       "category": "Politik",
-      "score": 69.9
-    },
-    {
-      "id": "deutschlandfunk-37ee1e07d9ecdced",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung",
-      "link": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-106.html",
-      "summary": "Rund einen Monat nach der Parlamentswahl in Spanien hat König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.",
-      "image": "https://bilder.deutschlandfunk.de/5c/08/d9/2d/5c08d92d-8b87-4aec-aac2-512e1bb2e005/spanien-koenig-felipe-regierungsbildung-parlament-100-1920x1920.jpg",
-      "published": "2026-12-29T05:57:05+01:00",
-      "category": "Politik",
-      "score": 69.9
-    },
-    {
-      "id": "deutschlandfunk-e2595cde568afdee",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Wirtschaft - Sachsens Ministerpräsident Kretschmer will wieder russisches Gas und Öl beziehen",
-      "link": "https://www.deutschlandfunk.de/sachsens-ministerpraesident-kretschmer-will-wieder-russisches-gas-und-oel-beziehen-100.html",
-      "summary": "Sachsens Ministerpräsident Kretschmer hat erneut eine Änderung im wirtschaftlichen Umgang mit Russland gefordert.",
-      "image": "https://bilder.deutschlandfunk.de/a2/0d/3f/0a/a20d3f0a-a8ea-46c2-b80a-c4373c9aa05f/ministerpraesidenten-konferenz-kretschmer-cdu-bundesrat-ausgleich-ssteuermindereinnahmen-100-1920x1920.jpg",
-      "published": "2026-12-29T05:57:05+01:00",
-      "category": "Politik",
-      "score": 69.9,
+      "score": 77.76,
       "coverage": {
         "sourceCount": 2,
         "others": [
           {
-            "source": "spiegel",
-            "title": "Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
-            "link": "https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769#ref=rss"
+            "source": "handelsblatt",
+            "title": "Wahlen: Spaniens Rechtspopulisten machen Weg für Feijóo frei",
+            "link": "https://www.handelsblatt.com/politik/international/wahlen-spaniens-rechtspopulisten-machen-weg-fuer-feijoo-frei/100280853.html"
           }
         ]
       }
     },
     {
-      "id": "handelsblatt-faca974367333b2e",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Krieg: Putin entschuldigt sich für russische Rakete über Finnland",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-putin-entschuldigt-sich-fuer-russische-rakete-ueber-finnland/100280703.html",
-      "summary": "Russlands Präsident hat seinem finnischen Amtskollegen versichert, bei der Luftraumverletzung habe es sich um ein Versehen gehandelt. Putin sei sich der Schwere des Vorfalls bewusst.",
-      "image": "https://images.handelsblatt.com/3Kjat-iiQaDW/cover/900/506/0/0/108/107/0.5/0.5/finnische-luftwaffe-schiesst-mutmassliche-drohne-ab.jpg",
-      "published": "2026-12-28T19:18:33+00:00",
+      "id": "deutschlandfunk-8b4b4e53c998ac81",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Zeitungsbericht - Ukrainische Einheiten haben offenbar gegen Truppen des syrischen Machthabers Assad gekämpft",
+      "link": "https://www.deutschlandfunk.de/ukrainische-einheiten-haben-offenbar-gegen-truppen-des-syrischen-machthabers-assad-gekaempft-100.html",
+      "summary": "Die Ukraine hat offenbar aktiv in den syrischen Bürgerkrieg eingegriffen.",
+      "image": "https://bilder.deutschlandfunk.de/36/c1/61/d1/36c161d1-1279-4efa-bbc8-0a1cb4b5834c/syrien-168-1920x1920.jpg",
+      "published": "2026-12-29T14:28:13+01:00",
       "category": "Politik",
-      "score": 68.86
+      "score": 77.76
     },
     {
-      "id": "handelsblatt-cf704a8cc7f772cd",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Vor der Bundespräsidentenwahl: Hoffmann sieht Söder weiter als möglichen Kanzlerkandidaten",
-      "link": "https://www.handelsblatt.com/politik/deutschland/vor-der-bundespraesidentenwahl-hoffmann-sieht-soeder-weiter-als-moeglichen-kanzlerkandidaten/100280744.html",
-      "summary": "Die CSU wird in wenigen Wochen aller Voraussicht nach erstmals eine Bundespräsidentin stellen. Wird eine Wahl Ilse Aigners auch Weichen für die nächste Kanzlerkandidatur der Union stellen?",
-      "image": "https://images.handelsblatt.com/0ujvi22DIc3z/cover/900/506/0/0/129/129/0.5/0.5/ilse-aigner-und-markus-soeder-beide-csu.jpg",
-      "published": "2026-12-29T04:00:22+00:00",
+      "id": "tagesschau-d027bdd0510cd367",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
+      "summary": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/a5b7c746-4551-406a-a1a2-91fe0f655099/AAABor_dUf4/AAABnSSvrFg/16x9-big/dirk-wiese-112.jpg?width=1920",
+      "published": "2026-12-29T13:03:54+01:00",
       "category": "Politik",
-      "score": 68.11
+      "score": 77.59
     },
     {
-      "id": "deutsche-welle-28d3c20a89d0d679",
+      "id": "tagesschau-f612064ecee109ba",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+      "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+      "summary": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Insgesamt 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/79e16c97-c5c4-4131-be3f-d73d2af1dc96/AAABosGrUsk/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-152.jpg?width=1920",
+      "published": "2026-12-29T12:59:20+01:00",
+      "category": "Politik",
+      "score": 77.52
+    },
+    {
+      "id": "tagesschau-c0e3d02914439e92",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+      "summary": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/17454261-6764-4c0f-aa09-ef8f342a2c0d/AAABosDZVPA/AAABnSSvrFg/16x9-big/trump-5530.jpg?width=1920",
+      "published": "2026-12-29T07:23:56+01:00",
+      "category": "Politik",
+      "score": 77.13,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Kuba: Gefahr für die USA? So stark ist das kubanische Militär",
+            "link": "https://www.handelsblatt.com/politik/international/kuba-gefahr-fuer-die-usa-so-stark-ist-das-kubanische-militaer/100280655.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-7f0b83c23235dbb3",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Kuba: Nach dem Angriff der Amerikaner wächst der Druck auf Verhandlungen",
+      "link": "https://www.spiegel.de/ausland/kuba-nach-dem-angriff-der-amerikaner-waechst-der-druck-auf-verhandlungen-a-ba1d8a4b-bdeb-4995-ae38-ec5d7e5423e1#ref=rss",
+      "summary": "Nach dem US-Militärschlag strahlte das kubanische Staatsfernsehen eine Musikgala aus und verbreitete Zitate von US-Präsident Trump. Die Menschen im Land sind zutiefst verunsichert: Wer hat die Macht in Havanna?",
+      "image": "https://cdn.prod.www.spiegel.de/images/c03b7475-dcf3-49c6-bc96-feaacaa20508_w1200_r1.778_fpx59.94_fpy49.96.jpg",
+      "published": "2026-12-29T08:54:00+01:00",
+      "category": "Politik",
+      "score": 74.7,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "Trump nach US-Militärschlag gegen Kuba unter Druck",
+            "link": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spiegel-126c9e7be2401213",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Kuba: Demos gegen Trump in Berlin, Jubel bei Exilkubanern in Miami",
+      "link": "https://www.spiegel.de/ausland/kuba-demos-gegen-trump-in-berlin-jubel-bei-exilkubanern-in-miami-a-8955a673-fdf2-4c45-a48d-ef72aee67492#ref=rss",
+      "summary": "In Berlin demonstrieren Hunderte gegen Trump, in Miami feiern Exilkubaner – und in Havanna führt das Regime selbst einen Protestzug an. Nach dem Militärschlag gegen Kuba sind weltweit Menschen auf die Straße gegangen.",
+      "image": "https://cdn.prod.www.spiegel.de/images/7f7e2d21-5618-46cb-ae5e-7d0cb44175c3_w1080_r1.778_fpx51_fpy37.jpg",
+      "published": "2026-12-29T13:51:00+01:00",
+      "category": "Politik",
+      "score": 69.24
+    },
+    {
+      "id": "deutsche-welle-d5f4b1db483c5bb4",
       "source": "deutsche-welle",
       "sourceWeight": 0.9,
-      "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
-      "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf",
-      "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
-      "image": "https://static.dw.com/image/80218074_6.jpg",
-      "published": "2026-12-28T19:11:00+00:00",
-      "category": "Politik",
-      "score": 60.76
+      "title": "US-Angriffe auf Kuba: Eine Wirtschaft am Abgrund",
+      "link": "https://www.dw.com/de/us-angriffe-auf-kuba-eine-wirtschaft-am-abgrund/a-80312419?maca=de-rss-de-all-1119-rdf",
+      "summary": "Die US-Luftangriffe treffen Kuba inmitten der schwersten Wirtschaftskrise seit Jahrzehnten. Die US-Blockade und hausgemachte wirtschaftspolitische Fehler haben das Land in diese Lage gebracht.",
+      "image": "https://static.dw.com/image/80311569_6.jpg",
+      "published": "2026-12-29T11:29:00+00:00",
+      "category": "Wirtschaft",
+      "score": 67.1
     },
     {
-      "id": "netzpolitik-45f07662c66f77bd",
-      "source": "netzpolitik",
-      "sourceWeight": 0.75,
-      "title": "Der Countdown läuft: Uns fehlen noch rund 100.000 Euro!",
-      "link": "https://netzpolitik.org/2026/der-countdown-laeuft-uns-fehlen-noch-rund-100-000-euro/",
-      "summary": "Es sind nur noch wenige Tage bis zum Jahresende. Wir brauchen noch 100.000 Euro, um unser Spendenziel zu erreichen. Nur dann können wir unsere Arbeit wie gewohnt im kommenden Jahr fortsetzen. Die Unterstützung, die wir in den vergangenen Tagen und Wochen bereits von euch erhalten haben, ist schier unglaublich. Und auch für den vielen Zuspruch von euch sind wir sehr, sehr dankbar. Er zeigt uns, wie wichtig, ja, wie unentbehrlich unsere Arbeit für euch ist. Bis zum Jahresende – und bis dahin sind es nur noch vier Tage – fehlen uns aber noch 100.000 Euro. Eure Spende erreicht uns wegen der wenigen verbleibenden Bankarbeitstage nur noch vor Jahresende per: Echtzeit-Überweisung (IBAN: DE62 4306 0967 1149 2784 00) oder Paypal Eine Spendenquittung könnt ihr hier anfordern. Die vergangenen Tage zeigen einmal mehr, warum es eure Spende für netzpolitik.org dringend braucht: Der Bundestag hat die Vorratsdatenspeicherung beschlossen – mal wieder. Die Bundesregierung spricht von einem „Freiheitsgesetz“, die Zivilgesellschaft von Verfassungsbruch. Nächster Halt: Karlsruhe! Innenminister Dobrindt (CSU) verhandelt mit den USA über Zugriff auf deutsche Polizeidaten . …",
-      "image": "https://cdn.netzpolitik.org/wp-upload/2026/12/sirene_comic_800.gif",
-      "published": "2026-12-28T16:50:25+00:00",
+      "id": "handelsblatt-67efd564532de55d",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "+++ Nahost-Konflikt +++: Explosionen und Großbrand in Beirut – Erneute Proteste der Hisbollah",
+      "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-explosionen-und-grossbrand-in-beirut-erneut-hisbollah-proteste/100136895.html",
+      "summary": "Drei Öltanker in Straße von Hormus auf Seeminen gefahren +++ Palästinensisches Gesundheitsministerium zählt 75.000 Tote in Gaza-Konflikt +++ Der Newsblog.",
+      "image": "https://images.handelsblatt.com/hJ4MIP0mvwOo/cover/900/506/0/0/587/484/0.5/0.5/topshot-firefighters-douse-fires-at-the-site-of-a-large-explosion-in-beiruts-southern-suburbsapo.jpg",
+      "published": "2026-12-29T11:26:00+00:00",
       "category": "Politik",
-      "score": 55.81
+      "score": 67.06
+    },
+    {
+      "id": "handelsblatt-f833201d609dab12",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Spannungen: Hat Angriff auf Kuba Folgen für Taiwan? US-Politiker warnen",
+      "link": "https://www.handelsblatt.com/politik/international/spannungen-hat-angriff-auf-kuba-folgen-fuer-taiwan-us-politiker-warnen/100280828.html",
+      "summary": "Liefert Donald Trump China mit dem Angriff auf Kuba einen Vorwand für eine Invasion Taiwans? Selbst in der Partei des US-Präsidenten werden solche Sorgen laut.",
+      "image": "https://images.handelsblatt.com/UDCRvRfKSfIu/cover/900/506/0/0/268/253/0.5/0.5/a-taiwans-f-16-fighter-jets-launches-flares-during-a-testing-drill-in-pingtung-county-southern-tai.jpg",
+      "published": "2026-12-29T11:24:02+00:00",
+      "category": "Politik",
+      "score": 67.03
+    },
+    {
+      "id": "spiegel-93996765ceefa908",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Kuba-News: Bedrohung durch Kuba? Britischer Außenminister Ed Miliband hält US-Belege für ungenügend",
+      "link": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+      "summary": "Was die USA bislang an Gründen für ihren Angriff auf Kuba vorgelegt haben, überzeugt den britischen Außenminister Miliband nicht. Dessen US-Amtskollege Marco Rubio wird vom Kongress vorgeladen. Alle Entwicklungen in der Liveanalyse.",
+      "image": "https://cdn.prod.www.spiegel.de/images/b718713d-1eda-49e3-bacf-30182b7dc4ee_w1200_r1.778_fpx50_fpy50.png",
+      "published": "2026-12-29T10:23:00+01:00",
+      "category": "Politik",
+      "score": 66.35,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+            "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "golem-935e16dd7159f445",
+      "source": "golem",
+      "sourceWeight": 0.85,
+      "title": "US-Angriff auf Kuba: Trumps kubanische Drohnen sind teilweise Spielzeug",
+      "link": "https://www.golem.de/news/us-angriff-auf-kuba-trumps-kubanische-drohnen-sind-teilweise-spielzeug-2612-216786.html",
+      "summary": "Die US-Regierung will mit Bildern kubanischer Waffen den Angriff auf das Land rechtfertigen. Die Fotos zeigen praktisch nur teure Spielzeuge. Ein Bericht von Andreas Donath ( Drohne , Politik )",
+      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216786&amp;page=1&amp;ts=1798530541",
+      "published": "2026-12-29T08:49:01+01:00",
+      "category": "Politik",
+      "score": 63.05
     }
   ]
 }
