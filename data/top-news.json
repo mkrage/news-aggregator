@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:31:36.714880+00:00",
+  "generatedAt": "2026-12-31T07:30:28.690869+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,7 +12,7 @@
       "image": "https://images.tagesschau.de/image/1e4eea8b-ab66-4392-9284-d710dabb12dc/AAABosiS6HU/AAABnSSvrFg/16x9-big/ukraine-waffenruhe-154.jpg?width=1920",
       "published": "2026-12-30T22:17:57+01:00",
       "category": "Politik",
-      "score": 93.36,
+      "score": 86.49,
       "coverage": {
         "sourceCount": 4,
         "others": [
@@ -23,8 +23,8 @@
           },
           {
             "source": "handelsblatt",
-            "title": "Ukraine-Krieg: Zweite von drei Feuerpausen im Ukraine-Krieg läuft",
-            "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft/100280974.html"
+            "title": "+++ Ukraine-Krieg +++: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html"
           },
           {
             "source": "deutsche-welle",
@@ -38,13 +38,57 @@
       "id": "deutschlandfunk-0fce5542617de0c8",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
+      "title": "Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: Neue Beratungen in Abu Dhabi im Januar möglich",
       "link": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
       "summary": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
       "image": "https://bilder.deutschlandfunk.de/NO/VA/_8/03/NOVA_8030bbc3d71c396a7abac5c1aad3898d/craft-13589668-asset-100-1920x1920.jpg",
-      "published": "2026-12-30T23:43:41+01:00",
+      "published": "2026-12-31T08:27:57+01:00",
       "category": "Politik",
-      "score": 84.5
+      "score": 85.96
+    },
+    {
+      "id": "deutschlandfunk-c68ecc374275a044",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Krieg gegen die Ukraine - Nordkorea sichert Russland weitere Unterstützung zu",
+      "link": "https://www.deutschlandfunk.de/nordkorea-sichert-russland-weitere-unterstuetzung-zu-100.html",
+      "summary": "Nordkorea hat Russland Medienberichten zufolge seine weitere Unterstützung im russischen Angriffskrieg gegen die Ukraine zugesichert.",
+      "image": "https://bilder.deutschlandfunk.de/cd/21/1b/e5/cd211be5-8d01-4cbb-8a8e-f0ac069bf575/putin-kim-nordkorea-106-1920x1920.jpg",
+      "published": "2026-12-31T08:27:57+01:00",
+      "category": "Politik",
+      "score": 85.96,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Ukraine-Unterstützung: Geht Putins Rechnung doch auf? Wie Europa den Ukraine-Krieg verlieren kann",
+            "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tagesschau-25fd9728e879d7c2",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+      "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+      "summary": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch. [ mehr ]",
+      "image": "https://images.tagesschau.de/image/c6dbcf99-9f97-462c-bd1c-648eefe18e0d/AAABosX0h9M/AAABnSSvrFg/16x9-big/obst-gemueseabteilung-100.jpg?width=1920",
+      "published": "2026-12-30T13:14:26+01:00",
+      "category": "Wirtschaft",
+      "score": 78.85,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+            "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html"
+          }
+        ]
+      }
     },
     {
       "id": "deutschlandfunk-1d4f7c6df8b3385e",
@@ -54,77 +98,33 @@
       "link": "https://www.deutschlandfunk.de/nato-general-russland-will-bis-zu-4-000-weitere-soldaten-nach-kaliningrad-entsenden-104.html",
       "summary": "Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.",
       "image": "https://bilder.deutschlandfunk.de/07/01/21/2f/0701212f-74cf-4f08-98c3-9b9c1fc4a6b5/polen-russland-grenze-100-1920x1920.jpg",
-      "published": "2026-12-30T23:43:41+01:00",
+      "published": "2026-12-31T08:27:57+01:00",
       "category": "Politik",
-      "score": 76.5
+      "score": 77.96
     },
     {
-      "id": "deutschlandfunk-a25f7f78160c488b",
+      "id": "deutschlandfunk-3d11bdbcf5031969",
       "source": "deutschlandfunk",
       "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Zweitägige Waffenruhe in Kraft getreten - erneut Gefangene ausgetauscht",
-      "link": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-in-kraft-getreten-erneut-gefangene-ausgetauscht-100.html",
-      "summary": "Im Ukraine-Krieg ist eine zweitägige Waffenruhe zum Jahreswechsel in Kraft getreten. Sie begann am späten Abend um 22 Uhr und soll bis Freitag Abend gelten.",
-      "image": "https://bilder.deutschlandfunk.de/4d/76/25/7d/4d76257d-6de6-4e9e-923d-9f2d0db7a2ad/soldaten-ukraine-106-1920x1920.jpg",
-      "published": "2026-12-30T23:43:41+01:00",
+      "title": "Krise am Golf - Berichte: Trumps Sicherheitsberater berieten über weiteres Vorgehen gegen den Iran",
+      "link": "https://www.deutschlandfunk.de/berichte-trumps-sicherheitsberater-berieten-ueber-weiteres-vorgehen-gegen-den-iran-100.html",
+      "summary": "In den USA haben führende Sicherheitsberater von Präsident Trump das ‌weitere Vorgehen ⁠im Konflikt ⁠mit dem Iran erörtert.",
+      "image": "https://bilder.deutschlandfunk.de/64/36/3d/68/64363d68-607a-4d4a-bc96-6c35b58457a6/uss-theodore-roosevelt-kampfjet-100-1280x1280.jpg",
+      "published": "2026-12-31T08:27:57+01:00",
       "category": "Politik",
-      "score": 76.5
+      "score": 77.96
     },
     {
-      "id": "deutschlandfunk-c0ef4a96dcf4996f",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
-      "link": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
-      "summary": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
-      "image": "https://bilder.deutschlandfunk.de/1b/72/1c/75/1b721c75-cf6a-435c-adec-5a826499724c/tugan-sokhiev-100-1920x1920.jpg",
-      "published": "2026-12-30T23:43:41+01:00",
+      "id": "handelsblatt-b86d970b6d5e6717",
+      "source": "handelsblatt",
+      "sourceWeight": 0.9,
+      "title": "Die Lage im Überblick: Zweite Feuerpause im Ukraine-Krieg läuft",
+      "link": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-zweite-feuerpause-im-ukraine-krieg-laeuft/100281194.html",
+      "summary": "Die erste Feuerpause rund um Weihnachten hatte dem Hinterland Ruhe gebracht. Für zwei Tage sollen im Ukraine-Krieg nun erneut die Waffen schweigen.",
+      "image": "https://images.handelsblatt.com/BEVcBn4o0Ovw/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-kiew.jpg",
+      "published": "2026-12-31T03:03:05+00:00",
       "category": "Politik",
-      "score": 76.5
-    },
-    {
-      "id": "spiegel-2919be3e87d2f87a",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio",
-      "link": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss",
-      "summary": "Miguel Díaz-Canel attackiert die Trump-Regierung – und die kubanische Exilgemeinde in Miami um US-Außenminister Marco Rubio. Die bezeichnet er als »Mafia«.",
-      "image": "https://cdn.prod.www.spiegel.de/images/e24117ed-3f2a-4348-8818-fc849e936054_w1200_r1.778_fpx58_fpy42.jpg",
-      "published": "2026-12-30T22:35:00+01:00",
-      "category": "Politik",
-      "score": 75.55,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "handelsblatt",
-            "title": "+++ Newsblog USA +++: Kubas Präsident: Werden nicht „vor dem Imperium in die Knie gehen“",
-            "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-werden-nicht-vor-dem-imperium-in-die-knie-gehen/29669594.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "spiegel-0ee8f4e8ee4a4dd6",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Kuba: Donald Trump begründet Militärschlag gegen Havanna mit Kampf gegen den Kommunismus",
-      "link": "https://www.spiegel.de/ausland/kuba-donald-trump-begruendet-militaerschlag-gegen-havanna-mit-kampf-gegen-den-kommunismus-a-5ad395e2-7019-4d8f-a5f4-992093c05261#ref=rss",
-      "summary": "»Wir werden weitermachen, wir werden ein freies Kuba haben«: Bei seinem Dinner mit Staatschefs aus ganz Lateinamerika hat Donald Trump einen neuen Grund für den Angriff auf das Regime in Havanna geliefert.",
-      "image": "https://cdn.prod.www.spiegel.de/images/cd64d31d-569c-412e-a737-c637e5a5a331_w1200_r1.778_fpx45_fpy52.jpg",
-      "published": "2026-12-30T19:12:00+01:00",
-      "category": "Politik",
-      "score": 72.73,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutsche-welle",
-            "title": "Von Sanktionen zu Bomben: Was bezweckt Trump mit dem Angriff auf Kuba?",
-            "link": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-rdf"
-          }
-        ]
-      }
+      "score": 73.29
     },
     {
       "id": "tagesschau-db76abf96cfb19a1",
@@ -136,7 +136,7 @@
       "image": "https://images.tagesschau.de/image/f70d0722-1039-4b7c-99d6-5f81876b27a8/AAABoshpNJw/AAABnSSvrFg/16x9-big/wdr-ein-stuhl-steht-in-den-truemmern-des-eingestuerztes-hauses-in-leverkusen-100.jpg?width=1920",
       "published": "2026-12-30T19:09:00+01:00",
       "category": "Nachrichten",
-      "score": 71.18,
+      "score": 72.64,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -154,6 +154,86 @@
       }
     },
     {
+      "id": "tagesschau-fe7e2074a9dff3df",
+      "source": "tagesschau",
+      "sourceWeight": 1.0,
+      "title": "Kalifornien kämpft mit Sturzfluten und Sturmböen",
+      "link": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+      "summary": "Ein Wintersturm mit heftigem Regen und Schneefall zieht über den US-Bundesstaat Kalifornien. Haushalte sind ohne Strom, einige Viertel wurden evakuiert. In Pasadena wurde die traditionsreiche Neujahrsparade verschoben.[ mehr ]",
+      "image": "https://images.tagesschau.de/image/447ac85c-e99d-49c0-b7a4-92b493444615/AAABosnd1C8/AAABnSSvrFg/16x9-big/kalifornien-unwetter-130.jpg?width=1920",
+      "published": "2026-12-31T03:44:43+01:00",
+      "category": "Nachrichten",
+      "score": 72.03
+    },
+    {
+      "id": "spiegel-2919be3e87d2f87a",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Kuba wird nicht »vor dem Imperium knien«, schwört der Präsident im Radio",
+      "link": "https://www.spiegel.de/ausland/kuba-wird-nicht-vor-dem-imperium-knien-schwoert-der-praesident-im-radio-a-c162db71-58fe-4e2e-898b-385c44c0ebfd#ref=rss",
+      "summary": "Miguel Díaz-Canel attackiert die Trump-Regierung – und die kubanische Exilgemeinde in Miami um US-Außenminister Marco Rubio. Die bezeichnet er als »Mafia«.",
+      "image": "https://cdn.prod.www.spiegel.de/images/e24117ed-3f2a-4348-8818-fc849e936054_w1200_r1.778_fpx58_fpy42.jpg",
+      "published": "2026-12-30T22:35:00+01:00",
+      "category": "Politik",
+      "score": 69.73,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "handelsblatt",
+            "title": "+++ Newsblog USA +++: Kubas Präsident: Werden nicht „vor dem Imperium in die Knie gehen“",
+            "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-werden-nicht-vor-dem-imperium-in-die-knie-gehen/29669594.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deutsche-welle-3587b16db6e72339",
+      "source": "deutsche-welle",
+      "sourceWeight": 0.9,
+      "title": "Koalitionsstreit, Wahlen, AfD - 2027 Schicksalsjahr für Kanzler Merz?",
+      "link": "https://www.dw.com/de/koalitionsstreit-wahlen-afd-2027-schicksalsjahr-für-kanzler-merz/a-80186909?maca=de-rss-de-all-1119-rdf",
+      "summary": "2026 war für Kanzler Merz ein schlimmes Jahr: Die AfD hat seine CDU längst überholt, stellt erstmals einen Ministerpräsidenten. 2027 warten weitere Wahlen - und erneut viel Streit in der Koalitionsregierung mit der SPD.",
+      "image": "https://static.dw.com/image/80181508_6.jpg",
+      "published": "2026-12-31T07:01:00+00:00",
+      "category": "Politik",
+      "score": 68.59
+    },
+    {
+      "id": "spiegel-14e952944326d9a7",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Trump erwägt Berichten zufolge neue Angriffe gegen Iran",
+      "link": "https://www.spiegel.de/ausland/trump-soll-neue-angriffe-gegen-iran-erwaegen-a-f15c1aec-c083-4892-9294-f7839c1a9190#ref=rss",
+      "summary": "Der US-Präsident ist offenbar verärgert: Iran greift immer wieder Schiffe in der Straße von Hormus an – und die Gespräche mit Teheran kommen nicht voran. Nun denkt Donald Trump laut Medienberichten über neue Militärschläge nach.",
+      "image": "https://cdn.prod.www.spiegel.de/images/679760fe-d214-4de7-91fd-d5d8b36beba0_w1200_r1.778_fpx56.3_fpy50.jpg",
+      "published": "2026-12-31T06:11:00+01:00",
+      "category": "Politik",
+      "score": 68.06
+    },
+    {
+      "id": "spiegel-f71e591f011758c5",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
+      "link": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
+      "summary": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
+      "image": "https://cdn.prod.www.spiegel.de/images/438caa46-8ee0-4c8e-9333-58db55457a98_w1200_r1.778_fpx7_fpy48.jpg",
+      "published": "2026-12-31T00:07:00+01:00",
+      "category": "Nachrichten",
+      "score": 64.95,
+      "coverage": {
+        "sourceCount": 2,
+        "others": [
+          {
+            "source": "deutsche-welle",
+            "title": "Merz zum Jahreswechsel: \"Vertrauen wir uns selbst\"",
+            "link": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-rdf"
+          }
+        ]
+      }
+    },
+    {
       "id": "deutsche-welle-253fe4b80727b610",
       "source": "deutsche-welle",
       "sourceWeight": 0.9,
@@ -163,41 +243,7 @@
       "image": "https://static.dw.com/image/75800988_6.jpg",
       "published": "2026-12-30T16:56:00+00:00",
       "category": "Politik",
-      "score": 70.67
-    },
-    {
-      "id": "tagesschau-818958223680c7b7",
-      "source": "tagesschau",
-      "sourceWeight": 1.0,
-      "title": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht\t ++",
-      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
-      "summary": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.[ mehr ]",
-      "image": "https://images.tagesschau.de/image/b0a12b68-877f-4ab6-92b2-6d9e03eb7389/AAABosbVg9o/AAABnSSvrFg/16x9-big/sebastian-hille-100.jpg?width=1920",
-      "published": "2026-12-30T16:40:45+01:00",
-      "category": "Politik",
-      "score": 69.5,
-      "coverage": {
-        "sourceCount": 2,
-        "others": [
-          {
-            "source": "deutschlandfunk",
-            "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
-            "link": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-102.html"
-          }
-        ]
-      }
-    },
-    {
-      "id": "handelsblatt-1f5e78054596a847",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Ukraine-Unterstützung: Geht Putins Rechnung doch auf? Wie Europa den Ukraine-Krieg verlieren kann",
-      "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-geht-putins-rechnung-doch-auf-wie-europa-verlieren-kann/100279012.html",
-      "summary": "Russlands Präsident hofft, dass die EU die Unterstützung Kiews aufgibt. Mit dem Vormarsch der Rechten in Europa und dem möglichen Scheitern des EU-Haushalts rückt dieses Szenario näher.",
-      "image": "https://images.handelsblatt.com/DpVTinEj2QgN/cover/900/506/0/0/210/210/0.5/0.5/russian-president-vladimir-putin-right-raises-a-toast-with-decorated-russian-servicemen-after-a-me.jpg",
-      "published": "2026-12-30T15:03:03+00:00",
-      "category": "Politik",
-      "score": 69.1
+      "score": 64.85
     },
     {
       "id": "handelsblatt-4f519a779d5eb82a",
@@ -209,43 +255,7 @@
       "image": "https://images.handelsblatt.com/RjjavJvnTZg0/cover/900/506/0/0/313/312/0.5/0.5/archiv-16.06.2026-oman-im-golf-von-oman-entlang-der-schifffahrtsrouten-zwischen-der-strasse.jpg",
       "published": "2026-12-30T14:58:33+00:00",
       "category": "Wirtschaft",
-      "score": 69.04
-    },
-    {
-      "id": "handelsblatt-e5a8ff44e1fa5843",
-      "source": "handelsblatt",
-      "sourceWeight": 0.9,
-      "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
-      "link": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
-      "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna spricht Donald Trump von „äußerst guten Gesprächen“ mit Kuba. Havanna hat eine andere Sicht.",
-      "image": "https://images.handelsblatt.com/w1YFiKMQj87e/cover/900/506/0/0/170/170/0.5/0.5/carlos-fernandez-de-cossio.jpg",
-      "published": "2026-12-31T00:14:09+00:00",
-      "category": "Politik",
-      "score": 68.76
-    },
-    {
-      "id": "spiegel-c508c1b85ffc657a",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Iran wirft Israel Ermordung von Wissenschaftlern vor - beide waren wohl Chemiewaffen-Experten",
-      "link": "https://www.spiegel.de/ausland/iran-wirft-israel-ermordung-von-wissenschaftlern-vor-beide-waren-wohl-chemiewaffen-experten-a-a75e1e19-a5fd-4d17-9468-00d288611a87#ref=rss",
-      "summary": "Am Stadtrand von Teheran ist vor einigen Tagen ein Auto explodiert. Darin saßen offenbar zwei regimetreue Wissenschaftler. Einer war wohl maßgeblich verantwortlich für die Entwicklung von C-Waffen.",
-      "image": "https://cdn.prod.www.spiegel.de/images/fb93d5b2-d830-4fcc-b9f9-51ee1d3ad7c0_w1200_r1.778_fpx69.99_fpy54.99.jpg",
-      "published": "2026-12-30T19:31:00+01:00",
-      "category": "Politik",
-      "score": 64.99
-    },
-    {
-      "id": "golem-935134208aa770d5",
-      "source": "golem",
-      "sourceWeight": 0.85,
-      "title": "Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt",
-      "link": "https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
-      "summary": "Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. ( 40C3 , CCC )",
-      "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216845&amp;page=1&amp;ts=1798644181",
-      "published": "2026-12-30T16:23:01+01:00",
-      "category": "Politik",
-      "score": 60.38
+      "score": 63.22
     }
   ]
 }
