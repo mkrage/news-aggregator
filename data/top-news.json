@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T20:22:45.969882+00:00",
+  "generatedAt": "2027-01-02T21:44:05.783173+00:00",
   "count": 15,
   "articles": [
     {
@@ -12,19 +12,14 @@
       "image": "https://images.tagesschau.de/image/cd7fa0ff-30e7-485a-bdc0-45b7122b891c/AAABoteHrUM/AAABnSSvrFg/16x9-big/chamenei-194.jpg?width=1920",
       "published": "2027-01-02T19:58:08+01:00",
       "category": "Politik",
-      "score": 102.85,
+      "score": 99.45,
       "coverage": {
-        "sourceCount": 4,
+        "sourceCount": 3,
         "others": [
           {
             "source": "deutschlandfunk",
             "title": "Krieg gegen den Iran - Trump und Eisenkot erklären Irans geistliches Oberhaupt Modschtaba Chamenei für tot",
             "link": "https://www.deutschlandfunk.de/trump-und-eisenkot-erklaeren-irans-geistliches-oberhaupt-modschtaba-chamenei-fuer-tot-100.html"
-          },
-          {
-            "source": "spiegel",
-            "title": "Mojtaba Khamenei: Hat Israel einen bereits Toten abermals getötet?",
-            "link": "https://www.spiegel.de/ausland/mojtaba-khamenei-hat-israel-einen-bereits-toten-abermals-getoetet-a-cdf28a03-7149-437f-83f6-b65cdf180fec#ref=rss"
           },
           {
             "source": "handelsblatt",
@@ -42,9 +37,9 @@
       "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
       "summary": "Nach dem Ende der Neujahrs-Waffenruhe zwischen dem ukrainischen und russischen Militär ist in der Ukraine umgehend Luftalarm ausgelöst worden.",
       "image": "https://bilder.deutschlandfunk.de/0e/ff/06/cb/0eff06cb-692b-4481-ac1b-33c14b9abba0/ukraine-kiew-120-1920x1920.jpg",
-      "published": "2027-01-02T21:11:48+01:00",
+      "published": "2027-01-02T22:27:30+01:00",
       "category": "Politik",
-      "score": 90.53,
+      "score": 90.45,
       "coverage": {
         "sourceCount": 3,
         "others": [
@@ -62,6 +57,18 @@
       }
     },
     {
+      "id": "spiegel-9b396db74693a111",
+      "source": "spiegel",
+      "sourceWeight": 0.95,
+      "title": "Iran-Krieg Live-Ticker: Mojtaba Khamenei laut Donald Trump bei Angriff getötet",
+      "link": "https://www.spiegel.de/ausland/iran-krieg-live-ticker-mojtaba-khamenei-laut-donald-trump-bei-angriff-getoetet-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+      "summary": "Israel fliegt neue Angriffe auf die Islamische Republik. Irans Botschafter in Berlin ist sauer auf Friedrich Merz. Und Frankreich hat Drohnen in Kuwait und Emiraten abgeschossen. Die Liveanalyse.",
+      "image": "https://cdn.prod.www.spiegel.de/images/b3b33d79-69be-418f-8023-12b99c75ffa9_w1200_r1.778_fpx52_fpy47.jpg",
+      "published": "2027-01-02T21:32:00+01:00",
+      "category": "Politik",
+      "score": 85.0
+    },
+    {
       "id": "tagesschau-ffe3e29043bc033c",
       "source": "tagesschau",
       "sourceWeight": 1.0,
@@ -71,7 +78,7 @@
       "image": "https://images.tagesschau.de/image/e7fbd727-c7b2-4aef-83d9-ce81cc88f7ed/AAABotfVz2w/AAABnSSvrFg/16x9-big/teheran-316.jpg?width=1920",
       "published": "2027-01-02T20:17:23+01:00",
       "category": "Politik",
-      "score": 86.09,
+      "score": 84.96,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -93,7 +100,7 @@
       "image": "https://images.tagesschau.de/image/a3af8a27-5663-4899-b44c-068c39865352/AAABotcSoLc/AAABnSSvrFg/16x9-big/israel-1460.jpg?width=1920",
       "published": "2027-01-02T19:28:36+01:00",
       "category": "Politik",
-      "score": 85.41,
+      "score": 84.28,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -115,7 +122,7 @@
       "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
       "published": "2027-01-01T20:52:14+01:00",
       "category": "Nachrichten",
-      "score": 83.85,
+      "score": 83.77,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -128,18 +135,6 @@
       }
     },
     {
-      "id": "spiegel-37c99fece4d28be4",
-      "source": "spiegel",
-      "sourceWeight": 0.95,
-      "title": "Iran-Krieg Live-Ticker: Khamenei laut Trump bei Angriff getötet",
-      "link": "https://www.spiegel.de/ausland/iran-krieg-live-ticker-khamenei-laut-trump-bei-angriff-getoetet-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
-      "summary": "Israel fliegt neue Angriffe auf die Islamische Republik. Irans Botschafter in Berlin ist sauer auf Friedrich Merz. Und Frankreich hat Drohnen in Kuwait und Emiraten abgeschossen. Die Liveanalyse.",
-      "image": "https://cdn.prod.www.spiegel.de/images/b3b33d79-69be-418f-8023-12b99c75ffa9_w1200_r1.778_fpx52_fpy47.jpg",
-      "published": "2027-01-02T18:40:00+01:00",
-      "category": "Politik",
-      "score": 83.74
-    },
-    {
       "id": "spiegel-c7a6b80587074440",
       "source": "spiegel",
       "sourceWeight": 0.95,
@@ -149,7 +144,19 @@
       "image": "https://cdn.prod.www.spiegel.de/images/9a77c718-e8f2-4a6c-b5cc-3683467bcc46_w1200_r1.778_fpx46_fpy38.jpg",
       "published": "2027-01-02T12:56:00+01:00",
       "category": "Politik",
-      "score": 78.96
+      "score": 77.83
+    },
+    {
+      "id": "deutschlandfunk-218ad9a66facdac9",
+      "source": "deutschlandfunk",
+      "sourceWeight": 0.95,
+      "title": "Iran-Krieg - Merz und weitere Staats- und Regierungschefs rufen zu Deeskalation auf",
+      "link": "https://www.deutschlandfunk.de/merz-und-weitere-staats-und-regierungschefs-rufen-zu-deeskalation-auf-102.html",
+      "summary": "Nach den Angriffen Israels und der USA auf den Iran dringen Bundeskanzler Merz und zehn weitere Staats- und Regierungschefs auf eine Rückkehr zu Verhandlungen.",
+      "image": "https://bilder.deutschlandfunk.de/38/4f/7f/fa/384f7ffa-1a90-48df-86a8-5d7823c1d64d/639542491-100-1920x1920.jpg",
+      "published": "2027-01-02T22:27:30+01:00",
+      "category": "Politik",
+      "score": 77.77
     },
     {
       "id": "deutschlandfunk-33e1321f57fd3a70",
@@ -159,9 +166,9 @@
       "link": "https://www.deutschlandfunk.de/wirtschaftsweise-schnitzer-neuer-energiepreisschock-droht-100.html",
       "summary": "Die Vorsitzende des Wirtschafts-Sachverständigenrats, Schnitzer, warnt vor einem Energiepreisschock. Eine solche Entwicklung infolge der erneuten Eskalation im Iran-Krieg würde Deutschland und die Wirtschaft hierzulande doppelt hart treffen, sagte die Ökonomin der Deutschen Presse-Agentur.",
       "image": "https://bilder.deutschlandfunk.de/80/4c/29/a2/804c29a2-7195-4e51-99cd-5409d6bbfef9/monika-schnitzer-wirtschaftsweise-100-1920x1920.jpg",
-      "published": "2027-01-02T21:11:48+01:00",
+      "published": "2027-01-02T22:27:30+01:00",
       "category": "Wirtschaft",
-      "score": 77.85,
+      "score": 77.77,
       "coverage": {
         "sourceCount": 2,
         "others": [
@@ -183,7 +190,7 @@
       "image": "https://cdn.prod.www.spiegel.de/images/c3d06083-afb3-4c68-9ec3-8f4343b9e2cb_w1200_r1.778_fpx35.32_fpy54.99.jpg",
       "published": "2027-01-02T20:33:00+01:00",
       "category": "Politik",
-      "score": 77.31
+      "score": 76.18
     },
     {
       "id": "handelsblatt-6f805fd8fef92c74",
@@ -195,7 +202,7 @@
       "image": "https://images.handelsblatt.com/MvFljl0JlvI7/cover/900/506/0/0/107/106/0.5/0.5/regierung-in-israel.jpg",
       "published": "2027-01-02T19:02:10+00:00",
       "category": "Politik",
-      "score": 75.88
+      "score": 74.75
     },
     {
       "id": "handelsblatt-1d5877c38133f39b",
@@ -207,31 +214,19 @@
       "image": "https://images.handelsblatt.com/FGgz0zz8cbr6/cover/900/506/0/0/313/312/0.5/0.5/topshot-us-president-donald-trump-speaks-during-a-press-conference-about-us-military-operations-in.jpg",
       "published": "2027-01-02T18:35:48+00:00",
       "category": "Politik",
-      "score": 75.51
+      "score": 74.38
     },
     {
-      "id": "deutsche-welle-360e1b8171988a52",
+      "id": "deutsche-welle-d9650052709aa2bb",
       "source": "deutsche-welle",
       "sourceWeight": 0.9,
-      "title": "Trump says Ayatollah Khamenei dead after US-Israeli strikes on Iran",
-      "link": "https://www.dw.com/de/trump-says-ayatollah-khamenei-dead-after-us-israeli-strikes-on-iran/live-80333504?maca=de-rss-de-all-1119-rdf",
+      "title": "Trump says Mojtaba Khamenei dead after US-Israeli strikes on Iran",
+      "link": "https://www.dw.com/de/trump-says-mojtaba-khamenei-dead-after-us-israeli-strikes-on-iran/live-80333504?maca=de-rss-de-all-1119-rdf",
       "summary": "Donald Trump hailed Mojtaba Khamenei's death as \"a colossal military victory, and a win for the world.\" The US president also said many of Iran's top generals have been killed in the US-Israeli strikes. DW has more.",
       "image": null,
       "published": "2027-01-02T18:35:00+00:00",
       "category": "Politik",
-      "score": 75.5
-    },
-    {
-      "id": "deutschlandfunk-f744a239d623f4a7",
-      "source": "deutschlandfunk",
-      "sourceWeight": 0.95,
-      "title": "Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
-      "link": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
-      "summary": "In Baden-Württemberg sorgen Auswirkungen eines Sturmtiefs für Probleme.",
-      "image": "https://bilder.deutschlandfunk.de/dc/ae/35/fe/dcae35fe-40cd-4b91-9446-9dbcd9015129/polizei-blaulicht-102-1920x1920.jpg",
-      "published": "2027-01-02T21:11:48+01:00",
-      "category": "Nachrichten",
-      "score": 74.85
+      "score": 74.37
     },
     {
       "id": "handelsblatt-814fab0c08244303",
@@ -243,7 +238,7 @@
       "image": "https://images.handelsblatt.com/NsTuiEkJ5xb6/cover/900/506/0/0/0/0/0.5/0.5/j.jpg",
       "published": "2027-01-02T16:29:42+00:00",
       "category": "Politik",
-      "score": 73.76
+      "score": 72.63
     },
     {
       "id": "golem-0ad734e0f45dcd24",
@@ -255,7 +250,7 @@
       "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216875&amp;page=1&amp;ts=1798901522",
       "published": "2027-01-02T15:52:02+01:00",
       "category": "Politik",
-      "score": 71.41
+      "score": 70.28
     }
   ]
 }
